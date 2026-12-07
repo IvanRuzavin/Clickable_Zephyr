@@ -1,0 +1,12 @@
+# West workspace (Zephyr + modules are fetched by `west update`)
+/.west/
+/deps/
+# Build output
+build*/
+# Click libraries fetched on demand by scripts/fetch_click.py
+/clicks/*
+!/clicks/README.md
+# Python
+__pycache__/
+*.pyc
+.venv/

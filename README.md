@@ -25,6 +25,10 @@ use only the APIs implemented so far.
 
 **Supported boards:** `mikroe_clicker_4_stm32f407vg` (Clicker 4 for STM32F407VG)
 
+**Verified on hardware (2026-12-07):** Clicker 4 for STM32F407VG with IPS Display 2 Click
+(mikroBUS 1) and USB UART click (mikroBUS 4, console). The official, unmodified click example
+runs, flashed with the on-board CODEGRIP through `west codegrip`.
+
 ---
 
 ## 1. Zephyr in 2 minutes (for mikroSDK / NECTO users)
@@ -102,11 +106,11 @@ west build -b mikroe_clicker_4_stm32f407vg samples/hello_world -p
 `-b` selects the board and `-p` does a pristine (clean) build. Output goes to `build/zephyr/zephyr.{elf,hex,bin}`.
 
 ### Flash
-Clicker 4 has no on-board debugger. Connect a programmer to the **SWD/JTAG header**:
+Use Clicker 4's built-in CODEGRIP (USB), or connect an external programmer to the **SWD/JTAG header**:
 
 | Programmer | Command |
 |---|---|
-| **CODEGRIP** (USB) | `west codegrip` (finds the CODEGRIP and its serial automatically) |
+| **CODEGRIP** (USB, also the one built into Clicker 4) | `west codegrip` (finds the CODEGRIP and its serial automatically). For the on-board CODEGRIP, set it to the **on-board target, not External**, first |
 | **SEGGER J-Link** | `west flash` (J-Link is the default runner) |
 | ST-LINK / others via OpenOCD | `west flash -r openocd` |
 | ST-LINK via STM32CubeProgrammer | `west flash -r stm32cubeprogrammer` |

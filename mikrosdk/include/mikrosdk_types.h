@@ -1,0 +1,28 @@
+/*
+ * mikroSDK 2.0 base types, re-implemented for Zephyr.
+ * SPDX-License-Identifier: Apache-2.0
+ */
+#ifndef _MIKROSDK_TYPES_H_
+#define _MIKROSDK_TYPES_H_
+
+#include <stdint.h>
+#include <stddef.h>
+#include <stdbool.h>
+#include <string.h>  /* mikroSDK headers pull this in transitively; clicks rely on it */
+
+typedef int32_t   err_t;
+typedef uintptr_t handle_t;
+
+typedef uint16_t hal_pin_name_t;
+typedef uint8_t  hal_port_name_t;
+typedef uint16_t hal_port_size_t;
+
+#define HAL_PIN_NC  ((hal_pin_name_t)0xFFFF)
+#define HAL_PORT_NC ((hal_port_name_t)0xFF)
+
+#define MIKROSDK_PIN_PORT(_pin) ((uint8_t)((_pin) / 16U))
+#define MIKROSDK_PIN_NUM(_pin)  ((uint8_t)((_pin) % 16U))
+
+#include "pin_names.h"
+
+#endif /* _MIKROSDK_TYPES_H_ */

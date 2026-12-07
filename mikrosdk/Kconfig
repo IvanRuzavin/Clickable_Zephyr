@@ -1,4 +1,45 @@
-config MIKROSDK
-	bool "mikroSDK 2.0 compatibility layer"
+# SPDX-License-Identifier: Apache-2.0
+
+menuconfig MIKROSDK
+	bool "mikroSDK 2.0 compatibility layer (MIKROE Click libraries)"
+	select GPIO
 	help
-	  Placeholder, implemented in the next step.
+	  Implements the mikroSDK 2.0 driver API (drv_digital_out, drv_spi_master,
+	  drv_i2c_master, drv_uart, drv_analog_in, delays, log) on top of Zephyr
+	  drivers, so MIKROE Click libraries build unmodified.
+
+if MIKROSDK
+
+config MIKROSDK_SPI
+	bool "SPI master support"
+	default y
+	select SPI
+
+config MIKROSDK_SPI_MAX_OBJECTS
+	int "Max open spi_master_t objects"
+	depends on MIKROSDK_SPI
+	default 4
+
+config MIKROSDK_I2C
+	bool "I2C master support"
+	default y
+	select I2C
+
+config MIKROSDK_UART
+	bool "UART support"
+	default y
+	select SERIAL
+	select UART_INTERRUPT_DRIVEN
+	select UART_USE_RUNTIME_CONFIGURE
+
+config MIKROSDK_UART_MAX_OBJECTS
+	int "Max open uart_t objects"
+	depends on MIKROSDK_UART
+	default 2
+
+config MIKROSDK_ADC
+	bool "Analog input support"
+	default y
+	select ADC
+
+endif

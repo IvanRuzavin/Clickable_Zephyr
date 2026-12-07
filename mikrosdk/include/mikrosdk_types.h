@@ -17,6 +17,13 @@ typedef uint16_t hal_pin_name_t;
 typedef uint8_t  hal_port_name_t;
 typedef uint16_t hal_port_size_t;
 
+/* From mikroSDK hal_target.h; a few click libraries compare against these. */
+typedef enum {
+	ACQUIRE_SUCCESS = 0,
+	ACQUIRE_INIT,
+	ACQUIRE_FAIL = (-1)
+} acquire_t;
+
 #define HAL_PIN_NC  ((hal_pin_name_t)0xFFFF)
 #define HAL_PORT_NC ((hal_port_name_t)0xFF)
 

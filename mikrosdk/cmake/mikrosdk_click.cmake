@@ -38,8 +38,11 @@ function(mikrosdk_click name)
   add_library(click_${name} STATIC ${srcs})
   target_include_directories(click_${name} PUBLIC ${root}/lib_${name}/include)
   target_link_libraries(click_${name} PUBLIC zephyr_interface)
-  # Third-party code: do not fail the build on its warnings.
-  target_compile_options(click_${name} PRIVATE -Wno-unused-variable -Wno-unused-but-set-variable)
+  # Third-party code written for NECTO's compilers: keep GCC 14's stricter
+  # legacy checks as warnings instead of errors, and silence noise.
+  target_compile_options(click_${name} PRIVATE
+    -Wno-unused-variable -Wno-unused-but-set-variable
+    -Wno-error=incompatible-pointer-types -Wno-error=int-conversion)
   target_link_libraries(app PRIVATE click_${name})
 
   if(ARG_EXAMPLE)

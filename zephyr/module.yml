@@ -1,0 +1,9 @@
+# Makes this repository a Zephyr module: Zephyr picks up our boards,
+# devicetree bindings, and the mikroSDK compatibility layer automatically.
+name: clickable_zephyr
+build:
+  cmake: .
+  kconfig: Kconfig
+  settings:
+    board_root: .
+    dts_root: .

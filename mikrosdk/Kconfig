@@ -1,0 +1,4 @@
+config MIKROSDK
+	bool "mikroSDK 2.0 compatibility layer"
+	help
+	  Placeholder, implemented in the next step.

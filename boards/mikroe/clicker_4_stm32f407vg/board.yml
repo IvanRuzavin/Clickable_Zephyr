@@ -1,0 +1,6 @@
+board:
+  name: mikroe_clicker_4_stm32f407vg
+  full_name: Clicker 4 for STM32F407VG
+  vendor: mikroe
+  socs:
+    - name: stm32f407xx

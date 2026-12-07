@@ -1,0 +1,2 @@
+# Kconfig for the clickable_zephyr Zephyr module.
+rsource "mikrosdk/Kconfig"

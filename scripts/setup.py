@@ -231,7 +231,7 @@ def print_next_steps() -> None:
 
    {act}
    west build -b mikroe_clicker_4_stm32f407vg samples/hello_world -p
-   west flash
+   west codegrip          (CODEGRIP)   or   west flash   (J-Link)
 
  See README.md for flashing/debugging details.
 ============================================================================""")

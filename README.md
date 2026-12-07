@@ -1,5 +1,256 @@
 # Clickable Zephyr
 
-MIKROE Click board support for Zephyr RTOS, reusing the mikroSDK 2.0 click libraries unchanged.
+Use **MIKROE Click boards on [Zephyr RTOS](https://zephyrproject.org)** with the
+existing **mikroSDK 2.0 click libraries, unmodified**.
 
-(Work in progress — see below.)
+```
+ ┌──────────────────────────────┐
+ │ Click example  (main.c)      │  ← official mikroSDK example, untouched
+ │ Click library  (lib_xxx)     │  ← from github.com/MikroElektronika/mikrosdk_click_v2
+ ├──────────────────────────────┤
+ │ mikroSDK compatibility layer │  ← THIS REPO: drv_spi_master, drv_i2c_master,
+ │  (mikrosdk/)                 │    drv_uart, drv_digital_in/out, drv_analog_in,
+ │                              │    delays, log, board.h/mikroBUS mapping
+ ├──────────────────────────────┤
+ │ Zephyr drivers + kernel      │  ← SPI/I2C/UART/GPIO/ADC, threads, shell, logging…
+ ├──────────────────────────────┤
+ │ Board definition (boards/)   │  ← devicetree: pins, clocks, peripherals
+ └──────────────────────────────┘
+```
+
+Zephyr owns the hardware (clocks, pin muxing, drivers, threads), and the
+mikroSDK API is a thin translation layer on top. A sample of 17 clicks
+(I2C, SPI, UART and ADC) builds unmodified. About 1,500 of the 2,025 clicks
+use only the APIs implemented so far.
+
+**Supported boards:** `mikroe_clicker_4_stm32f407vg` (Clicker 4 for STM32F407VG)
+
+---
+
+## 1. Zephyr in 2 minutes (for mikroSDK / NECTO users)
+
+| Zephyr concept | What it is | NECTO / mikroSDK equivalent |
+|---|---|---|
+| **west** | Meta-tool: fetches repos, builds, flashes, debugs | NECTO project manager + programmer |
+| **west.yml** (manifest) | Which Zephyr version + modules to fetch | Installed packages |
+| **Board** (`boards/mikroe/...`) | Devicetree + Kconfig describing a PCB | Board setup + `board.h` |
+| **Devicetree** (`.dts`) | Hardware description: pins, clocks, which peripherals are on | Clock scheme + `board.h` + core package |
+| **Kconfig** (`prj.conf`) | Software features to compile in (`CONFIG_SPI=y` …) | Library manager checkboxes |
+| **Module** (`zephyr/module.yml`) | External code Zephyr picks up automatically | Package |
+| **Snippet** (`-S rtt-console`) | Reusable config bundle added at build time | – |
+| **SDK** | GCC toolchains for every arch | Compiler |
+
+Everything is built with CMake + Ninja; `west build` drives it.
+
+---
+
+## 2. Install (Windows, Linux, macOS)
+
+You need Python 3.10+ and an internet connection. Everything else is installed by the script.
+
+**Windows:** double-click `setup.bat`, or run it in a terminal. It installs Python, Git,
+CMake and Ninja through `winget` if they are missing.
+
+**Linux / macOS:**
+```bash
+./setup.sh            # asks before installing missing packages with apt/dnf/pacman/brew
+./setup.sh --yes      # don't ask
+```
+
+It runs these steps. Each one is safe to re-run:
+1. checks/installs host tools (git, cmake, ninja, dtc)
+2. creates a Python virtual environment in `.venv/`
+3. installs `west`
+4. makes this repository a west workspace (`.west/config`)
+5. `west update`: clones Zephyr v4.5.0 and only the needed modules into `deps/`
+6. installs Zephyr's Python requirements
+7. installs the Zephyr SDK (ARM toolchain only, ~100 MB)
+8. registers Zephyr with CMake
+
+Every new terminal needs the virtual environment activated:
+```bash
+source .venv/bin/activate        # Linux/macOS
+.venv\Scripts\activate           # Windows
+```
+
+### Folder layout
+```
+Clickable_Zephyr/            ← git repo AND west workspace root
+├── west.yml                 ← Zephyr version + modules
+├── boards/mikroe/clicker_4_stm32f407vg/   ← Zephyr board definition
+├── mikrosdk/                ← mikroSDK 2.0 API implemented on Zephyr
+│   ├── include/             ← drv_*.h, log.h, delays.h, … (same names as mikroSDK)
+│   ├── src/                 ← implementations on Zephyr drivers
+│   └── boards/<board>/      ← board.h (mikroBUS pins) + peripheral map
+├── samples/
+│   ├── hello_world/         ← printk + LED chaser
+│   ├── zephyr_tour/         ← threads, msgq, timer, logging, shell, tracing
+│   └── click_example/       ← builds ANY click's official example
+├── scripts/                 ← setup, fetch_click, `west codegrip`
+├── clicks/                  ← (git-ignored) click sources fetched on demand
+└── deps/                    ← (git-ignored) zephyr + modules
+```
+
+---
+
+## 3. Hello world on Clicker 4
+
+### Build
+```bash
+west build -b mikroe_clicker_4_stm32f407vg samples/hello_world -p
+```
+`-b` selects the board and `-p` does a pristine (clean) build. Output goes to `build/zephyr/zephyr.{elf,hex,bin}`.
+
+### Flash
+Clicker 4 has no on-board debugger. Connect a programmer to the **SWD/JTAG header**:
+
+| Programmer | Command |
+|---|---|
+| **CODEGRIP** (USB) | `west codegrip` (finds the CODEGRIP and its serial automatically) |
+| **SEGGER J-Link** | `west flash` (J-Link is the default runner) |
+| ST-LINK / others via OpenOCD | `west flash -r openocd` |
+| ST-LINK via STM32CubeProgrammer | `west flash -r stm32cubeprogrammer` |
+
+`west codegrip -d <build dir>` flashes a different build. `--serial` picks a specific CODEGRIP.
+
+All six LEDs run a "knight rider" pattern, so you can see it works even without a console.
+
+### See the output: pick one console
+| Option | Hardware | Build | View |
+|---|---|---|---|
+| **A. USB UART click on mikroBUS 4** (USART3, PD8/PD9) | USB UART click | default | any serial terminal at 115200 (`python -m serial.tools.miniterm /dev/ttyUSB0 115200`) |
+| **B. SEGGER RTT** (through the debug probe) | J-Link | add `-S rtt-console` | `west rtt` or J-Link RTT Viewer |
+| **C. USB CDC on the Clicker's USB-C** *(unverified: depends on USB-C being wired to PA11/PA12)* | none | add `-S cdc-acm-console` | new `/dev/ttyACM*` / COM port |
+
+Example with RTT:
+```bash
+west build -b mikroe_clicker_4_stm32f407vg samples/hello_world -p -S rtt-console
+west flash && west rtt
+```
+
+---
+
+## 4. Tracing and exploring Zephyr: `samples/zephyr_tour`
+
+This sample runs 3 threads, a message queue, a kernel timer, the buttons (as input
+events), logging, and an **interactive shell**.
+
+```bash
+west build -b mikroe_clicker_4_stm32f407vg samples/zephyr_tour -p
+west flash          # or: west codegrip
+```
+Open the console (option A above) and try:
+```
+uart:~$ help
+uart:~$ kernel threads          # all threads, priorities, state, stack usage
+uart:~$ kernel stacks           # stack high-water marks for every thread
+uart:~$ kernel uptime
+uart:~$ device list             # every driver instance and whether it's ready
+uart:~$ gpio get gpioe 10       # read button T1
+uart:~$ gpio set gpioc 8 1      # LED1 on
+uart:~$ tour speed 30           # custom command: LED chase speed
+uart:~$ log status
+```
+Press buttons T1 to T6: the worker thread logs each event and changes the LED speed.
+Every 30 s the thread analyzer logs CPU and stack usage per thread.
+
+**Shell over J-Link only** (no UART click):
+```bash
+west build -b mikroe_clicker_4_stm32f407vg samples/zephyr_tour -p -- -DEXTRA_CONF_FILE=rtt-shell.conf
+west flash && west rtt
+```
+
+**SEGGER SystemView timeline** (every context switch, ISR, and kernel call, live):
+```bash
+west build -b mikroe_clicker_4_stm32f407vg samples/zephyr_tour -p -S rtt-tracing
+west flash
+```
+Then open **SEGGER SystemView**, choose *Target → Start Recording*, device `STM32F407VG`, SWD.
+
+**Step-through debugging** with GDB (J-Link):
+```bash
+west debug                       # flashes, starts GDB, stops at main
+west debugserver                 # just the GDB server, attach from VS Code / Ozone
+```
+CODEGRIP also ships `CodegripGdbServer`, which a GDB client can attach to in the same way.
+
+---
+
+## 5. MIKROE Click on Zephyr: IPS Display 2 Click
+
+**Hardware:** IPS Display 2 Click in **mikroBUS 1**. For logs, add a USB UART click in
+mikroBUS 4, or use RTT (option B).
+
+```bash
+west build -b mikroe_clicker_4_stm32f407vg samples/click_example -p -- -DCLICK=ipsdisplay2
+west codegrip        # or west flash
+```
+This compiles the **official `example/main.c`** of the click (the same file NECTO uses).
+The display shows the text demo, RGB fills, lines, rectangles and circles.
+
+What happens behind the scenes:
+1. `mikrosdk_click(ipsdisplay2 EXAMPLE)` in CMake fetches only `clicks/ipsdisplay2`
+   from GitHub (sparse clone; the full repo is 600+ MB).
+2. `IPSDISPLAY2_MAP_MIKROBUS(cfg, MIKROBUS_1)` resolves the pins through
+   `mikrosdk/boards/<board>/board.h`, the same mapping mikroSDK uses.
+3. `spi_master_open()` finds the Zephyr SPI controller for SCK=PA5 (`spi1`).
+   `digital_out_*` becomes `gpio_pin_set()`, `Delay_ms()` becomes `k_msleep()`, so other
+   threads keep running. `log_printf()` becomes the Zephyr console.
+
+**Any other click** works the same way:
+```bash
+python scripts/fetch_click.py --list | grep -i temp     # find the folder name
+west build -b mikroe_clicker_4_stm32f407vg samples/click_example -p -- -DCLICK=temphum5
+```
+To use a click library in your own Zephyr app instead of its example:
+```cmake
+# CMakeLists.txt of your app
+find_package(Zephyr REQUIRED HINTS $ENV{ZEPHYR_BASE})
+project(my_app)
+target_sources(app PRIVATE src/main.c)
+mikrosdk_click(ipsdisplay2)              # library only
+```
+```
+# prj.conf
+CONFIG_MIKROSDK=y
+```
+If you already have a local clone of `mikrosdk_click_v2`, set
+`MIKROSDK_CLICKS_DIR=/path/to/mikrosdk_click_v2` to skip the download.
+
+---
+
+## 6. Adding another board
+
+1. **Zephyr board**: copy `boards/mikroe/clicker_4_stm32f407vg`, then change the SoC,
+   clocks and pinctrl. Enable every SPI/I2C/UART/ADC the mikroBUS sockets use.
+   If Zephyr already supports the board, skip this step.
+2. **mikroSDK mapping**: add `mikrosdk/boards/<zephyr board name>/`:
+   - `board.h`: copy it from mikroSDK (`bsp/board/include/boards/<board>/board.h`)
+   - `mikrosdk_board_map.h`: which devicetree node serves which pins
+     (`X(GPIO_PA5, spi1)` = "SCK on PA5 → spi1")
+3. Add the MCU to `BOARD_MCU` in `scripts/west_commands/codegrip.py` for CODEGRIP flashing.
+
+Pin names (`GPIO_PA0`…`GPIO_PK15`) are encoded as `port × 16 + pin` and resolve to
+Zephyr's `gpioa`…`gpiok` nodes. That fits STM32 today; other vendors need a different
+port table in `mikrosdk/src/pins.c`.
+
+---
+
+## 7. Status and roadmap
+
+| mikroSDK API | Status |
+|---|---|
+| `drv_digital_out` / `drv_digital_in` | ✅ |
+| `drv_spi_master` | ✅ (CS driven by mikroSDK, as in NECTO) |
+| `drv_i2c_master` | ✅ |
+| `drv_uart` | ✅ (IRQ-driven RX ring buffer, synchronous TX) |
+| `drv_analog_in` | ✅ |
+| `delays.h`, `log.h`, `board.h`, `mikrobus.h` | ✅ |
+| `drv_pwm` (96 clicks) | ⏳ next: Zephyr PWM needs timer channels in devicetree |
+| `conversions.h` (174 clicks) | ⏳ next: build mikroSDK's portable `platform/conversions` |
+| `drv_one_wire`, `drv_port`, CAN | ⏳ |
+
+Other ideas:
+- Generate `board.h` and the board maps for all MIKROE boards from the mikroSDK BSP
+- CI that builds every click example against every board
+- Upstream the Clicker 4 board to Zephyr

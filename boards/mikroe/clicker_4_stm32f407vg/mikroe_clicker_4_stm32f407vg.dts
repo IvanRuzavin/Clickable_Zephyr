@@ -187,6 +187,15 @@
 	status = "okay";
 };
 
+/* USB OTG FS (PA11/PA12). Lets `-S cdc-acm-console` put the console on USB.
+ * PLL Q = 336/7 = 48 MHz USB clock. (Not yet verified on hardware.)
+ */
+zephyr_udc0: &usbotg_fs {
+	pinctrl-0 = <&usb_otg_fs_dm_pa11 &usb_otg_fs_dp_pa12>;
+	pinctrl-names = "default";
+	status = "okay";
+};
+
 &iwdg {
 	status = "okay";
 };

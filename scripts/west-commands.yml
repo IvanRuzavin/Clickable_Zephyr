@@ -1,0 +1,7 @@
+# West extension commands provided by this repository.
+west-commands:
+  - file: scripts/west_commands/codegrip.py
+    commands:
+      - name: codegrip
+        class: Codegrip
+        help: flash a Zephyr build with a MIKROE CODEGRIP programmer

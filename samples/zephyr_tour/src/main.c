@@ -7,7 +7,7 @@
  *  - an interactive shell with a custom "tour" command
  *
  * Try at the uart:~$ prompt:
- *   kernel threads      kernel stacks      kernel uptime
+ *   kernel thread list  kernel thread stacks  kernel uptime
  *   device list         gpio get gpioc 8   tour speed 30
  *
  * SPDX-License-Identifier: Apache-2.0
@@ -114,6 +114,6 @@ int main(void)
 	k_thread_name_set(worker_tid, "button_worker");
 	k_timer_start(&hb_timer, K_SECONDS(10), K_SECONDS(10));
 
-	LOG_INF("Zephyr tour on %s. Type 'help' or 'kernel threads'.", CONFIG_BOARD_TARGET);
+	LOG_INF("Zephyr tour on %s. Type 'help' or 'kernel thread list'.", CONFIG_BOARD_TARGET);
 	return 0;  /* main thread exits; everything else keeps running */
 }

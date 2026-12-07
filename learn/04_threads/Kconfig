@@ -1,0 +1,3 @@
+config APP_STARVE
+	bool "Make the high-priority thread busy-wait instead of sleeping"
+source "Kconfig.zephyr"

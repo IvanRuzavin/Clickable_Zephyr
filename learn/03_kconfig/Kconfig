@@ -1,0 +1,24 @@
+# Lesson 03: your application can define its own Kconfig options.
+# They appear in menuconfig under "Lesson 03 options".
+
+menu "Lesson 03 options"
+
+config APP_BLINK_MS
+	int "LED blink period in ms"
+	range 10 5000
+	default 500
+	help
+	  How long each LED stays on.
+
+config APP_USE_ALL_LEDS
+	bool "Blink all six LEDs instead of only LED1"
+	default n
+
+config APP_GREETING
+	string "Text printed at boot"
+	default "Hello Kconfig"
+
+endmenu
+
+# Pull in all of Zephyr's own Kconfig options (must stay at the end).
+source "Kconfig.zephyr"

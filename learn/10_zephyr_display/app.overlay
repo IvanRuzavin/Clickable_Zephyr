@@ -1,0 +1,62 @@
+/*
+ * Lesson 10: describe the IPS Display 2 Click (ST7789V, 240x240) on
+ * mikroBUS 1 to ZEPHYR'S OWN display driver. No mikroSDK code at all.
+ *
+ *  mikroBUS 1:  SCK/MISO/MOSI = SPI1   CS = PA4   RST = PC15
+ *               INT (D/C)     = PD0    AN (backlight) = PC4
+ * Panel register values copied from the click library's default_cfg().
+ */
+#include <zephyr/dt-bindings/display/panel.h>
+#include <zephyr/dt-bindings/mipi_dbi/mipi_dbi.h>
+
+/ {
+	chosen {
+		zephyr,display = &ips_display;
+	};
+
+	/* Backlight pin for the application to switch on */
+	zephyr,user {
+		backlight-gpios = <&gpioc 4 GPIO_ACTIVE_HIGH>;
+	};
+
+	mipi_dbi_mikrobus1 {
+		compatible = "zephyr,mipi-dbi-spi";
+		spi-dev = <&spi1>;
+		dc-gpios = <&gpiod 0 GPIO_ACTIVE_HIGH>;
+		reset-gpios = <&gpioc 15 GPIO_ACTIVE_LOW>;
+		write-only;
+		#address-cells = <1>;
+		#size-cells = <0>;
+
+		ips_display: st7789v@0 {
+			compatible = "sitronix,st7789v";
+			reg = <0>;                          /* index into spi1's cs-gpios */
+			mipi-max-frequency = <20000000>;
+			mipi-mode = "MIPI_DBI_MODE_SPI_4WIRE";
+			width = <240>;
+			height = <240>;
+			x-offset = <0>;
+			y-offset = <0>;
+			mdac = <0x00>;
+			pixel-format = <PANEL_PIXEL_FORMAT_RGB_565>;
+			vcom = <0x3a>;
+			gctrl = <0x35>;
+			vrhs = <0x19>;
+			vdvs = <0x20>;
+			gamma = <0x01>;
+			lcm = <0x2c>;
+			porch-param = [0c 0c 00 33 33];
+			cmd2en-param = [5a 69 02 01];
+			pwctrl1-param = [a4 a1];
+			pvgam-param = [d0 08 0e 09 09 05 31 33 48 17 14 15 31 34];
+			nvgam-param = [d0 08 0e 09 09 15 31 33 48 17 14 15 31 34];
+			ram-param = [00 f0];
+			rgb-param = [40 02 14];
+		};
+	};
+};
+
+/* The display's chip select is PA4 (mikroBUS 1 CS) */
+&spi1 {
+	cs-gpios = <&gpioa 4 GPIO_ACTIVE_LOW>;
+};

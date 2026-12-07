@@ -10,3 +10,6 @@ build*/
 __pycache__/
 *.pyc
 .venv/
+
+# Your own course exercises
+/my_apps/

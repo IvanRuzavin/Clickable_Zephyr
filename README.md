@@ -29,6 +29,10 @@ use only the APIs implemented so far.
 (mikroBUS 1) and USB UART click (mikroBUS 4, console). The official, unmodified click example
 runs, flashed with the on-board CODEGRIP through `west codegrip`.
 
+> 📘 **New to Zephyr?** Follow the hands-on course **[docs/LEARN_ZEPHYR.md](docs/LEARN_ZEPHYR.md)**:
+> 11 lessons on the Clicker 4, from blinky to threads, interrupts, debugging, and clicks
+> with native Zephyr drivers. Solutions are in [`learn/`](learn/).
+
 ---
 
 ## 1. Zephyr in 2 minutes (for mikroSDK / NECTO users)
@@ -146,8 +150,8 @@ west flash          # or: west codegrip
 Open the console (option A above) and try:
 ```
 uart:~$ help
-uart:~$ kernel threads          # all threads, priorities, state, stack usage
-uart:~$ kernel stacks           # stack high-water marks for every thread
+uart:~$ kernel thread list          # all threads, priorities, state, stack usage
+uart:~$ kernel thread stacks           # stack high-water marks for every thread
 uart:~$ kernel uptime
 uart:~$ device list             # every driver instance and whether it's ready
 uart:~$ gpio get gpioe 10       # read button T1

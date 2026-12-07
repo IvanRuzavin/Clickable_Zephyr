@@ -1,0 +1,22 @@
+/* Lesson 02: an overlay is merged on top of the board devicetree.
+ * Everything here is added/changed only for THIS application.
+ */
+/ {
+	aliases {
+		heartbeat-led = &led_6;            /* new alias: LED6 */
+	};
+
+	/* zephyr,user is a free-form node for application-specific settings */
+	zephyr,user {
+		blink-ms = <250>;
+		greeting = "Hello from the devicetree!";
+		chase-gpios = <&gpioc 8 GPIO_ACTIVE_HIGH>,   /* LED1 */
+			      <&gpioa 8 GPIO_ACTIVE_HIGH>,   /* LED2 */
+			      <&gpiob 13 GPIO_ACTIVE_HIGH>;  /* LED3 */
+	};
+};
+
+/* Change a property of an existing node, by label: */
+&usart3 {
+	current-speed = <115200>;   /* try 9600 and see what your terminal prints! */
+};

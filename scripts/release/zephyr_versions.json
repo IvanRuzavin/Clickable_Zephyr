@@ -1,0 +1,4 @@
+{
+  "comment": "Zephyr versions the zephyr-packages workflow publishes for the MikroBUS VS Code extension. Add a version, push, and run the workflow. Each version is a separate release (zephyr-v<version>); the index release (zephyr-index) lists them all.",
+  "versions": ["4.5.0"]
+}

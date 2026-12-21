@@ -271,6 +271,40 @@ Pin names follow the MCU vendor (`GPIO_PA5`, `GPIO_P205`, `GPIO_P0_16`, …). Ev
 encodes them as `port × 32 + pin`. `mikrosdk_pins.h` lists the Zephyr GPIO controllers in
 port order.
 
+### NECTO boards without mikroBUS
+148 more NECTO boards (Nucleo, Discovery, ST eval, EK-RA/FPB, GD32 eval/start, LPCXpresso,
+EFM32 STK, Xplained, NuMaker, FRDM-MCXA, MSPM0 LaunchPad, MAX32690) are Zephyr boards as they
+are: kind `zephyr` in `boards.json`, listed in docs/BOARDS.md. Samples and your own code build
+for them; Click drivers have nothing to map to. `scripts/boards/match_necto.py --db
+<necto_db.db> --mikrosdk <mikrosdk_v2>` links every entry to its NECTO board uids (`necto`)
+and adds such boards. It matches by MCU plus per-family naming rules, never by name alone.
+Multi-core boards get their main core as `target` (e.g. `nucleo_h745zi_q/stm32h745xx/m7`).
+
+### Packages for the MikroBUS VS Code extension
+The workflow `.github/workflows/zephyr-packages.yml` packages Zephyr with this layer, as the
+"Zephyr" SDK of the extension's C setups. It publishes one release per Zephyr version listed
+in `scripts/release/zephyr_versions.json`:
+- `zephyr-v<version>`:
+  - `zephyr-<version>-base.7z`: the kernel without docs/tests, CMSIS, picolibc, SEGGER and
+    this repository.
+  - `zephyr-<version>-hal_<vendor>.7z`: one archive per HAL.
+  - `zephyr-<version>.json`: the assets with sha256, and every board with its target, arch,
+    HALs and NECTO uids.
+- `zephyr-index`: `index.json`, the list of versions the extension reads.
+
+Before uploading, the workflow builds hello_world and a Click example from the packages
+themselves, with plain CMake (`scripts/release/check_packages.py`), the way the extension
+does. To add a Zephyr version, add it to `zephyr_versions.json`, push, and run the workflow
+(Actions → Zephyr packages → Run workflow).
+
+To try it locally, without uploading anything (then point the extension setting
+`mikrobusRust.zephyrIndexUrl` at `build/release/index.json`):
+```bash
+python scripts/release/package.py --version 4.5.0 --out build/release --base-url . --only hal_stm32 hal_renesas
+python scripts/release/make_index.py --out build/release/index.json build/release/zephyr-4.5.0.json
+ZEPHYR_SDK_INSTALL_DIR=~/zephyr-sdk-1.0.1 python scripts/release/check_packages.py --dist build/release --version 4.5.0
+```
+
 ---
 
 ## 7. Status and roadmap
@@ -290,5 +324,5 @@ port order.
 Other ideas:
 - Boards with MCU cards (Fusion v8, UNI-DS v8, Clicker UNI, mikromedia 7): one Zephyr board per card
 - Kinetis, SAMD21, NuMaker IoT and RA4M2 Clicker 4: generated boards (pin tables per vendor)
-- CI that builds every click example against every board
+- CI that builds every click example against every board (the package workflow builds one per HAL)
 - Upstream the Clicker 4 board to Zephyr

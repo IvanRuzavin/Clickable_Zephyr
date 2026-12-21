@@ -663,9 +663,11 @@ def write_boards_md(spec, results):
     kinds = {"manual": "Zephyr board in this repo (hand-written, verified on hardware)",
              "generated": "Zephyr board in this repo (generated)",
              "upstream": "Zephyr's own board + mikroSDK mapping"}
-    rows, later, unsupported = [], [], []
+    rows, later, unsupported, plain = [], [], [], []
     for e in spec["boards"]:
-        if e["kind"] in kinds and e["zephyr"] in results:
+        if e["kind"] == "zephyr":
+            plain.append(f"| {e['name']} | `{e.get('target', e['zephyr'])}` | {e['mcu']} |")
+        elif e["kind"] in kinds and e["zephyr"] in results:
             maps, notes, n = results[e["zephyr"]]
             have = [k.upper() for k in ("spi", "i2c", "uart", "adc") if maps[k]]
             target = e.get("target", e["zephyr"])
@@ -688,6 +690,10 @@ def write_boards_md(spec, results):
             "Zephyr's own boards they are usually pins that the board leaves without a peripheral.",
             "", f"## Possible, not done yet ({len(later)})", "", "| Board | MCU | Why not yet |",
             "|---|---|---|"] + later
+    out += ["", f"## Zephyr board without mikroBUS mapping ({len(plain)})", "",
+            "NECTO boards that Zephyr supports as they are (`scripts/boards/match_necto.py`). "
+            "Zephyr samples and your own apps build for them; Click drivers have no mikroBUS "
+            "socket to map to.", "", "| Board | `west build -b` | MCU |", "|---|---|---|"] + plain
     out += ["", f"## Not possible ({len(unsupported)})", "", "| Board | MCU | Reason |",
             "|---|---|---|"] + unsupported
     (ROOT / "docs/BOARDS.md").write_text("\n".join(out) + "\n")
@@ -722,6 +728,9 @@ def main():
     report = []
     results = {}                                     # zephyr board -> (maps, notes, sockets)
     for entry in spec["boards"]:
+        if entry["kind"] == "zephyr":                # Zephyr's board as is, no mikroBUS map
+            targets[entry.get("target", entry["zephyr"])] = entry["codegrip"]
+            continue
         if entry["kind"] not in ("generated", "upstream", "manual"):
             continue
         if args.only and entry["zephyr"] not in args.only:

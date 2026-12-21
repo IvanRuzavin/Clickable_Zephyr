@@ -7,7 +7,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC18F47Q10",
-   "codegrip": "PIC18F47Q10"
+   "codegrip": "PIC18F47Q10",
+   "necto": [
+    "CURIOSITY_HPC"
+   ]
   },
   {
    "mikrosdk": "board_curiosity_pic24fj256ga7",
@@ -15,7 +18,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC24FJ256GA705",
-   "codegrip": "PIC24FJ256GA705"
+   "codegrip": "PIC24FJ256GA705",
+   "necto": [
+    "PIC24FJ256GA7_CURIOSITY_DEVELOPMENT_BOARD"
+   ]
   },
   {
    "mikrosdk": "board_curiosity_pic32_mz_ef",
@@ -23,7 +29,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC32MZ2048EFM100",
-   "codegrip": "PIC32MZ2048EFM100"
+   "codegrip": "PIC32MZ2048EFM100",
+   "necto": [
+    "PIC32MZ_EF_CURIOSITY_DEVELOPMENT_BOARD"
+   ]
   },
   {
    "mikrosdk": "board_curiosity_pic32_mz_ef_20",
@@ -31,7 +40,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC32MZ2048EFM144",
-   "codegrip": "PIC32MZ2048EFM144"
+   "codegrip": "PIC32MZ2048EFM144",
+   "necto": [
+    "PIC32MZ_EF_20_CURIOSITY_DEVELOPMENT_BOARD"
+   ]
   },
   {
    "mikrosdk": "board_curiosity_pic32mx470",
@@ -39,7 +51,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC32MX470F512H",
-   "codegrip": "PIC32MX470F512H"
+   "codegrip": "PIC32MX470F512H",
+   "necto": [
+    "PIC32MX470_CURIOSITY_DEVELOPMENT_BOARD"
+   ]
   },
   {
    "mikrosdk": "board_curiosity_ultra_with_same54",
@@ -48,14 +63,20 @@
    "vendor": "microchip_pic32c",
    "zephyr": "sam_e54_cult",
    "mcu": "ATSAME54P20A",
-   "codegrip": "ATSAME54P20A"
+   "codegrip": "ATSAME54P20A",
+   "necto": [
+    "SAM_E54_CURIOSITY_ULTRA_DEVELOPMENT_BOARD"
+   ]
   },
   {
    "mikrosdk": "board_easyavr_pro_v8",
    "name": "EasyAVR PRO v8",
    "kind": "later",
    "reason": "MCU card board: needs one Zephyr board per card",
-   "cards": 4
+   "cards": 4,
+   "necto": [
+    "EASYAVR_PRO_V8"
+   ]
   },
   {
    "mikrosdk": "board_easyavr_v7",
@@ -63,7 +84,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "ATMEGA32",
-   "codegrip": "ATMEGA32"
+   "codegrip": "ATMEGA32",
+   "necto": [
+    "EASYAVR_V7"
+   ]
   },
   {
    "mikrosdk": "board_easyavr_v8",
@@ -71,42 +95,62 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "ATMEGA32",
-   "codegrip": "ATMEGA32"
+   "codegrip": "ATMEGA32",
+   "necto": [
+    "EASYAVR_V8"
+   ]
   },
   {
    "mikrosdk": "board_easymx_pro_v7_for_stm32",
    "name": "EasyMx PRO v7 for STM32",
    "kind": "later",
    "reason": "MCU card board: needs one Zephyr board per card",
-   "cards": 4
+   "cards": 4,
+   "necto": [
+    "EASYMX_PRO_V7_FOR_STM32",
+    "EASYMX_PRO_V7A_FOR_STM32"
+   ]
   },
   {
    "mikrosdk": "board_easymx_pro_v7_for_tiva",
    "name": "EasyMx PRO v7 for Tiva",
    "kind": "later",
    "reason": "MCU card board: needs one Zephyr board per card",
-   "cards": 3
+   "cards": 3,
+   "necto": [
+    "EASYMX_PRO_V7_FOR_TIVA"
+   ]
   },
   {
    "mikrosdk": "board_easypic_fusion_v7",
    "name": "EasyPIC Fusion v7",
    "kind": "later",
    "reason": "MCU card board: needs one Zephyr board per card",
-   "cards": 7
+   "cards": 7,
+   "necto": [
+    "EASYPIC_FUSION_V7"
+   ]
   },
   {
    "mikrosdk": "board_easypic_pro_v7",
    "name": "EasyPIC PRO v7",
    "kind": "later",
    "reason": "MCU card board: needs one Zephyr board per card",
-   "cards": 5
+   "cards": 5,
+   "necto": [
+    "EASYPIC_PRO_V7",
+    "EASYPIC_PRO_V7A"
+   ]
   },
   {
    "mikrosdk": "board_easypic_pro_v8",
    "name": "EasyPIC PRO v8",
    "kind": "later",
    "reason": "MCU card board: needs one Zephyr board per card",
-   "cards": 27
+   "cards": 27,
+   "necto": [
+    "EASYPIC_PRO_V8"
+   ]
   },
   {
    "mikrosdk": "board_easypic_v7",
@@ -114,7 +158,11 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC18F45K22",
-   "codegrip": "PIC18F45K22"
+   "codegrip": "PIC18F45K22",
+   "necto": [
+    "EASYPIC_V7A",
+    "EASYPIC_V7"
+   ]
   },
   {
    "mikrosdk": "board_easypic_v7_for_dspic30",
@@ -122,7 +170,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "DSPIC30F4013",
-   "codegrip": "DSPIC30F4013"
+   "codegrip": "DSPIC30F4013",
+   "necto": [
+    "EASYPIC_V7_FOR_DSPIC30"
+   ]
   },
   {
    "mikrosdk": "board_easypic_v8",
@@ -130,7 +181,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC18F47K42",
-   "codegrip": "PIC18F47K42"
+   "codegrip": "PIC18F47K42",
+   "necto": [
+    "EASYPIC_V8"
+   ]
   },
   {
    "mikrosdk": "board_easypic_v8_for_dspic24_33",
@@ -138,7 +192,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC24F16KA102",
-   "codegrip": "PIC24F16KA102"
+   "codegrip": "PIC24F16KA102",
+   "necto": [
+    "EASYPIC_V8_FOR_DSPIC24/DSPIC33"
+   ]
   },
   {
    "mikrosdk": "board_easypic_v8_for_dspic30",
@@ -146,7 +203,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "DSPIC30F4013",
-   "codegrip": "DSPIC30F4013"
+   "codegrip": "DSPIC30F4013",
+   "necto": [
+    "EASYPIC_V8_FOR_DSPIC30"
+   ]
   },
   {
    "mikrosdk": "board_ek_ra2a2",
@@ -154,7 +214,10 @@
    "kind": "unsupported",
    "reason": "no Zephyr SoC",
    "mcu": "R7FA2A2AD3CFP",
-   "codegrip": "R7FA2A2AD3CFP"
+   "codegrip": "R7FA2A2AD3CFP",
+   "necto": [
+    "BOARD_EK_RA2A2"
+   ]
   },
   {
    "mikrosdk": "board_ek_ra2e1",
@@ -162,7 +225,10 @@
    "kind": "unsupported",
    "reason": "no Zephyr SoC",
    "mcu": "R7FA2E1A92DFM",
-   "codegrip": "R7FA2E1A92DFM"
+   "codegrip": "R7FA2E1A92DFM",
+   "necto": [
+    "BOARD_EK_RA2E1"
+   ]
   },
   {
    "mikrosdk": "board_ek_ra2e2",
@@ -170,7 +236,10 @@
    "kind": "unsupported",
    "reason": "no Zephyr SoC",
    "mcu": "R7FA2E2A72DNK",
-   "codegrip": "R7FA2E2A72DNK"
+   "codegrip": "R7FA2E2A72DNK",
+   "necto": [
+    "BOARD_EK_RA2E2"
+   ]
   },
   {
    "mikrosdk": "board_ek_ra2l1",
@@ -179,7 +248,10 @@
    "vendor": "renesas_ra",
    "zephyr": "ek_ra2l1",
    "mcu": "R7FA2L1AB2DFP",
-   "codegrip": "R7FA2L1AB2DFP"
+   "codegrip": "R7FA2L1AB2DFP",
+   "necto": [
+    "BOARD_EK_RA2L1"
+   ]
   },
   {
    "mikrosdk": "board_ek_ra2l2",
@@ -187,7 +259,10 @@
    "kind": "unsupported",
    "reason": "no Zephyr SoC",
    "mcu": "R7FA2L2094CFM",
-   "codegrip": "R7FA2L2094CFM"
+   "codegrip": "R7FA2L2094CFM",
+   "necto": [
+    "BOARD_EK_RA2L2"
+   ]
   },
   {
    "mikrosdk": "board_ek_ra4c1",
@@ -196,7 +271,10 @@
    "vendor": "renesas_ra",
    "zephyr": "ek_ra4c1",
    "mcu": "R7FA4C1BD3CFP",
-   "codegrip": "R7FA4C1BD3CFP"
+   "codegrip": "R7FA4C1BD3CFP",
+   "necto": [
+    "BOARD_EK_RA4C1"
+   ]
   },
   {
    "mikrosdk": "board_ek_ra4e2",
@@ -205,7 +283,10 @@
    "vendor": "renesas_ra",
    "zephyr": "ek_ra4e2",
    "mcu": "R7FA4E2B93CFM",
-   "codegrip": "R7FA4E2B93CFM"
+   "codegrip": "R7FA4E2B93CFM",
+   "necto": [
+    "BOARD_EK_RA4E2"
+   ]
   },
   {
    "mikrosdk": "board_ek_ra4l1",
@@ -214,7 +295,10 @@
    "vendor": "renesas_ra",
    "zephyr": "ek_ra4l1",
    "mcu": "R7FA4L1BD4CFP",
-   "codegrip": "R7FA4L1BD4CFP"
+   "codegrip": "R7FA4L1BD4CFP",
+   "necto": [
+    "BOARD_EK_RA4L1"
+   ]
   },
   {
    "mikrosdk": "board_ek_ra4m2",
@@ -223,7 +307,10 @@
    "vendor": "renesas_ra",
    "zephyr": "ek_ra4m2",
    "mcu": "R7FA4M2AD3CFP",
-   "codegrip": "R7FA4M2AD3CFP"
+   "codegrip": "R7FA4M2AD3CFP",
+   "necto": [
+    "BOARD_EK_RA4M2"
+   ]
   },
   {
    "mikrosdk": "board_ek_ra4m3",
@@ -232,7 +319,10 @@
    "vendor": "renesas_ra",
    "zephyr": "ek_ra4m3",
    "mcu": "R7FA4M3AF3CFB",
-   "codegrip": "R7FA4M3AF3CFB"
+   "codegrip": "R7FA4M3AF3CFB",
+   "necto": [
+    "BOARD_EK_RA4M3"
+   ]
   },
   {
    "mikrosdk": "board_ek_ra6b1",
@@ -240,7 +330,10 @@
    "kind": "unsupported",
    "reason": "no Zephyr SoC",
    "mcu": "R7KA6B1BG4ZNQ",
-   "codegrip": "R7KA6B1BG4ZNQ"
+   "codegrip": "R7KA6B1BG4ZNQ",
+   "necto": [
+    "BOARD_EK_RA6B1"
+   ]
   },
   {
    "mikrosdk": "board_ek_ra6e2",
@@ -249,7 +342,10 @@
    "vendor": "renesas_ra",
    "zephyr": "ek_ra6e2",
    "mcu": "R7FA6E2BB3CFM",
-   "codegrip": "R7FA6E2BB3CFM"
+   "codegrip": "R7FA6E2BB3CFM",
+   "necto": [
+    "BOARD_EK_RA6E2"
+   ]
   },
   {
    "mikrosdk": "board_ek_ra6m3",
@@ -258,7 +354,10 @@
    "vendor": "renesas_ra",
    "zephyr": "ek_ra6m3",
    "mcu": "R7FA6M3AH3CFC",
-   "codegrip": "R7FA6M3AH3CFC"
+   "codegrip": "R7FA6M3AH3CFC",
+   "necto": [
+    "BOARD_EK_RA6M3"
+   ]
   },
   {
    "mikrosdk": "board_ek_ra6m4",
@@ -267,7 +366,10 @@
    "vendor": "renesas_ra",
    "zephyr": "ek_ra6m4",
    "mcu": "R7FA6M4AF3CFB",
-   "codegrip": "R7FA6M4AF3CFB"
+   "codegrip": "R7FA6M4AF3CFB",
+   "necto": [
+    "BOARD_EK_RA6M4"
+   ]
   },
   {
    "mikrosdk": "board_ek_ra6m5",
@@ -276,7 +378,10 @@
    "vendor": "renesas_ra",
    "zephyr": "ek_ra6m5",
    "mcu": "R7FA6M5BH3CFC",
-   "codegrip": "R7FA6M5BH3CFC"
+   "codegrip": "R7FA6M5BH3CFC",
+   "necto": [
+    "BOARD_EK_RA6M5"
+   ]
   },
   {
    "mikrosdk": "board_ek_ra8d1",
@@ -285,7 +390,10 @@
    "vendor": "renesas_ra",
    "zephyr": "ek_ra8d1",
    "mcu": "R7FA8D1BHECBD",
-   "codegrip": "R7FA8D1BHECBD"
+   "codegrip": "R7FA8D1BHECBD",
+   "necto": [
+    "BOARD_EK_RA8D1"
+   ]
   },
   {
    "mikrosdk": "board_ek_ra8d2",
@@ -296,7 +404,10 @@
    "mcu": "R7KA8D2KFLCAC",
    "codegrip": "R7KA8D2KFLCAC",
    "dts": "ek_ra8d2_r7ka8d2kflcac_cm85",
-   "target": "ek_ra8d2/r7ka8d2kflcac/cm85"
+   "target": "ek_ra8d2/r7ka8d2kflcac/cm85",
+   "necto": [
+    "BOARD_EK_RA8D2"
+   ]
   },
   {
    "mikrosdk": "board_ek_ra8e2",
@@ -304,7 +415,10 @@
    "kind": "unsupported",
    "reason": "no Zephyr SoC",
    "mcu": "R7FA8E2AFDCBD",
-   "codegrip": "R7FA8E2AFDCBD"
+   "codegrip": "R7FA8E2AFDCBD",
+   "necto": [
+    "BOARD_EK_RA8E2"
+   ]
   },
   {
    "mikrosdk": "board_ek_ra8m1",
@@ -313,7 +427,10 @@
    "vendor": "renesas_ra",
    "zephyr": "ek_ra8m1",
    "mcu": "R7FA8M1AHECBD",
-   "codegrip": "R7FA8M1AHECBD"
+   "codegrip": "R7FA8M1AHECBD",
+   "necto": [
+    "BOARD_EK_RA8M1"
+   ]
   },
   {
    "mikrosdk": "board_ek_ra8m2",
@@ -324,7 +441,10 @@
    "mcu": "R7KA8M2JFLCAC",
    "codegrip": "R7KA8M2JFLCAC",
    "dts": "ek_ra8m2_r7ka8m2jflcac_cm85",
-   "target": "ek_ra8m2/r7ka8m2jflcac/cm85"
+   "target": "ek_ra8m2/r7ka8m2jflcac/cm85",
+   "necto": [
+    "BOARD_EK_RA8M2"
+   ]
   },
   {
    "mikrosdk": "board_ek_ra8p1",
@@ -335,7 +455,10 @@
    "mcu": "R7KA8P1KFLCAC",
    "codegrip": "R7KA8P1KFLCAC",
    "dts": "ek_ra8p1_r7ka8p1kflcac_cm85",
-   "target": "ek_ra8p1/r7ka8p1kflcac/cm85"
+   "target": "ek_ra8p1/r7ka8p1kflcac/cm85",
+   "necto": [
+    "BOARD_EK_RA8P1"
+   ]
   },
   {
    "mikrosdk": "board_ek_ra8t2",
@@ -346,7 +469,10 @@
    "mcu": "R7KA8T2LFLCAC",
    "codegrip": "R7KA8T2LFLCAC",
    "dts": "ek_ra8t2_r7ka8t2lflcac_cm85",
-   "target": "ek_ra8t2/r7ka8t2lflcac/cm85"
+   "target": "ek_ra8t2/r7ka8t2lflcac/cm85",
+   "necto": [
+    "BOARD_EK_RA8T2"
+   ]
   },
   {
    "mikrosdk": "board_ek_rx74m",
@@ -355,7 +481,10 @@
    "vendor": "renesas_rx",
    "zephyr": "ek_rx74m",
    "mcu": "R5K574MCB4AE",
-   "codegrip": "R5K574MCB4AE"
+   "codegrip": "R5K574MCB4AE",
+   "necto": [
+    "BOARD_EK_RX74M"
+   ]
   },
   {
    "mikrosdk": "board_ek_rx74n",
@@ -364,7 +493,10 @@
    "vendor": "renesas_rx",
    "zephyr": "ek_rx74n",
    "mcu": "R5K574NCB4AE",
-   "codegrip": "R5K574NCB4AE"
+   "codegrip": "R5K574NCB4AE",
+   "necto": [
+    "BOARD_EK_RX74N"
+   ]
   },
   {
    "mikrosdk": "board_eval_adc_for_pic32",
@@ -372,7 +504,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIM_FOR_PIC32MX360F512L",
-   "codegrip": "PIM_FOR_PIC32MX360F512L"
+   "codegrip": "PIM_FOR_PIC32MX360F512L",
+   "necto": [
+    "MCP3564_ADC_EVALUATION_BOARD_FOR_PIC32_MCUS"
+   ]
   },
   {
    "mikrosdk": "board_eval_pic32mz_mxc_data_capture",
@@ -380,7 +515,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC32MZ2048EFG064",
-   "codegrip": "PIC32MZ2048EFG064"
+   "codegrip": "PIC32MZ2048EFG064",
+   "necto": [
+    "PIC32MZ_MXS_DATA_CAPTURE_BOARD"
+   ]
   },
   {
    "mikrosdk": "board_explorer16_32",
@@ -388,7 +526,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIM_FOR_PIC32MX360F512L",
-   "codegrip": "PIM_FOR_PIC32MX360F512L"
+   "codegrip": "PIM_FOR_PIC32MX360F512L",
+   "necto": [
+    "EXPLORER_16_32"
+   ]
   },
   {
    "mikrosdk": "board_explorer_8_development_kit",
@@ -396,7 +537,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC18F4455",
-   "codegrip": "PIC18F4455"
+   "codegrip": "PIC18F4455",
+   "necto": [
+    "EXPLORER_8_DEVELOPMENT_KIT"
+   ]
   },
   {
    "mikrosdk": "board_flowpaw",
@@ -406,49 +550,70 @@
    "zephyr": "mikroe_flowpaw",
    "dir": "flowpaw",
    "mcu": "STM32F407VG",
-   "codegrip": "STM32F407VG"
+   "codegrip": "STM32F407VG",
+   "necto": [
+    "FLOWPAW"
+   ]
   },
   {
    "mikrosdk": "board_fusion_for_arm_v8",
    "name": "Fusion for ARM v8",
    "kind": "later",
    "reason": "MCU card board: needs one Zephyr board per card",
-   "cards": 95
+   "cards": 95,
+   "necto": [
+    "FUSION_FOR_ARM_V8"
+   ]
   },
   {
    "mikrosdk": "board_fusion_for_kinetis_v8",
    "name": "Fusion for Kinetis v8",
    "kind": "later",
    "reason": "MCU card board: needs one Zephyr board per card",
-   "cards": 15
+   "cards": 15,
+   "necto": [
+    "FUSION_FOR_KINETIS_V8"
+   ]
   },
   {
    "mikrosdk": "board_fusion_for_pic32_v8",
    "name": "Fusion for PIC32 v8",
    "kind": "later",
    "reason": "MCU card board: needs one Zephyr board per card",
-   "cards": 10
+   "cards": 10,
+   "necto": [
+    "FUSION_FOR_PIC32_V8"
+   ]
   },
   {
    "mikrosdk": "board_fusion_for_pic_v8",
    "name": "Fusion for PIC v8",
    "kind": "later",
    "reason": "MCU card board: needs one Zephyr board per card",
-   "cards": 41
+   "cards": 41,
+   "necto": [
+    "FUSION_FOR_PIC_V8"
+   ]
   },
   {
    "mikrosdk": "board_fusion_for_stm32_v8",
    "name": "Fusion for STM32 v8",
    "kind": "later",
    "reason": "MCU card board: needs one Zephyr board per card",
-   "cards": 67
+   "cards": 67,
+   "necto": [
+    "FUSION_FOR_STM32_V8"
+   ]
   },
   {
    "mikrosdk": "board_fusion_for_tiva_v8",
    "name": "Fusion for Tiva v8",
    "kind": "later",
    "reason": "MCU card board: needs one Zephyr board per card",
-   "cards": 13
+   "cards": 13,
+   "necto": [
+    "FUSION_FOR_TIVA_V8"
+   ]
   },
   {
    "mikrosdk": "board_hexiwear_battery_pack",
@@ -456,7 +621,10 @@
    "kind": "later",
    "reason": "same MCU as hexiwear; one mikroSDK mapping per Zephyr board (docking station chosen)",
    "mcu": "MK64FN1M0VDC12",
-   "codegrip": "MK64FN1M0VDC12"
+   "codegrip": "MK64FN1M0VDC12",
+   "necto": [
+    "HEXIWEAR_BATTERY_PACK"
+   ]
   },
   {
    "mikrosdk": "board_hexiwear_docking_station",
@@ -467,7 +635,10 @@
    "mcu": "MK64FN1M0VDC12",
    "codegrip": "MK64FN1M0VDC12",
    "dts": "hexiwear_mk64f12",
-   "target": "hexiwear/mk64f12"
+   "target": "hexiwear/mk64f12",
+   "necto": [
+    "HEXIWEAR_DOCKING_STATION"
+   ]
   },
   {
    "mikrosdk": "board_hexiwear_workstation",
@@ -475,7 +646,10 @@
    "kind": "later",
    "reason": "same as above",
    "mcu": "MK64FN1M0VDC12",
-   "codegrip": "MK64FN1M0VDC12"
+   "codegrip": "MK64FN1M0VDC12",
+   "necto": [
+    "HEXIWEAR_WORKSTATION"
+   ]
   },
   {
    "mikrosdk": "board_kit_bg22_bluetooth_soc_explorer",
@@ -484,7 +658,10 @@
    "vendor": "silabs",
    "zephyr": "bg22_ek4108a",
    "mcu": "EFR32BG22E224F512IM40",
-   "codegrip": "EFR32BG22E224F512IM40"
+   "codegrip": "EFR32BG22E224F512IM40",
+   "necto": [
+    "KIT_BG22_BLUETOOTH_SOC_EXPLORER"
+   ]
   },
   {
    "mikrosdk": "board_kit_bgm220_bluetooth_module_explorer",
@@ -493,7 +670,10 @@
    "vendor": "silabs",
    "zephyr": "bgm220_ek4314a",
    "mcu": "BGM220PC22HNA",
-   "codegrip": "BGM220PC22HNA"
+   "codegrip": "BGM220PC22HNA",
+   "necto": [
+    "KIT_BGM220_BLUETOOTH_MODULE_EXPLORER"
+   ]
   },
   {
    "mikrosdk": "board_kit_efm32pg26_explorer",
@@ -502,7 +682,10 @@
    "vendor": "silabs",
    "zephyr": "pg26_ek2711a",
    "mcu": "EFM32PG26B501F3200IM68",
-   "codegrip": "EFM32PG26B501F3200IM68"
+   "codegrip": "EFM32PG26B501F3200IM68",
+   "necto": [
+    "KIT_EFM32PG26_EXPLORER"
+   ]
   },
   {
    "mikrosdk": "board_kit_efr32xg22e_energy_harvesting_explorer",
@@ -510,7 +693,10 @@
    "kind": "later",
    "reason": "no upstream Zephyr board for this kit",
    "mcu": "EFR32MG22E224F512IM40",
-   "codegrip": "EFR32MG22E224F512IM40"
+   "codegrip": "EFR32MG22E224F512IM40",
+   "necto": [
+    "KIT_EFR32XG22E_ENERGY_HARVESTING_EXPLORER"
+   ]
   },
   {
    "mikrosdk": "board_kit_efr32xg22e_explorer",
@@ -519,7 +705,10 @@
    "vendor": "silabs",
    "zephyr": "xg22_ek2710a",
    "mcu": "EFR32MG22E224F512IM40",
-   "codegrip": "EFR32MG22E224F512IM40"
+   "codegrip": "EFR32MG22E224F512IM40",
+   "necto": [
+    "KIT_EFR32XG22E_EXPLORER"
+   ]
   },
   {
    "mikrosdk": "board_kit_efr32xg24_explorer",
@@ -528,7 +717,10 @@
    "vendor": "silabs",
    "zephyr": "xg24_ek2703a",
    "mcu": "EFR32MG24B210F1536IM48",
-   "codegrip": "EFR32MG24B210F1536IM48"
+   "codegrip": "EFR32MG24B210F1536IM48",
+   "necto": [
+    "KIT_EFR32XG24_EXPLORER"
+   ]
   },
   {
    "mikrosdk": "board_kit_efr32xg26_explorer",
@@ -537,7 +729,10 @@
    "vendor": "silabs",
    "zephyr": "xg26_ek2709a",
    "mcu": "EFR32MG26B421F3200IM68",
-   "codegrip": "EFR32MG26B421F3200IM68"
+   "codegrip": "EFR32MG26B421F3200IM68",
+   "necto": [
+    "KIT_EFR32XG26_EXPLORER"
+   ]
   },
   {
    "mikrosdk": "board_kit_efr32xg28_explorer",
@@ -546,7 +741,10 @@
    "vendor": "silabs",
    "zephyr": "xg28_ek2705a",
    "mcu": "EFR32ZG28B322F1024IM68",
-   "codegrip": "EFR32ZG28B322F1024IM68"
+   "codegrip": "EFR32ZG28B322F1024IM68",
+   "necto": [
+    "KIT_EFR32XG28_EXPLORER"
+   ]
   },
   {
    "mikrosdk": "board_kit_explorer_for_amazon_sidewalk",
@@ -554,7 +752,10 @@
    "kind": "later",
    "reason": "no upstream Zephyr board for this kit",
    "mcu": "EFR32ZG28B322F1024IM68",
-   "codegrip": "EFR32ZG28B322F1024IM68"
+   "codegrip": "EFR32ZG28B322F1024IM68",
+   "necto": [
+    "KIT_EXPLORER_FOR_AMAZON_SIDEWALK"
+   ]
   },
   {
    "mikrosdk": "board_kit_psoc4_hvms_128k_lite",
@@ -562,7 +763,10 @@
    "kind": "unsupported",
    "reason": "Zephyr has no PSoC 4 HVMS SoC",
    "mcu": "CY8C4147LWE-HVS135X",
-   "codegrip": "CY8C4147LWE-HVS135X"
+   "codegrip": "CY8C4147LWE-HVS135X",
+   "necto": [
+    "BOARD_KIT_PSOC4_HVMS_128K_LITE"
+   ]
   },
   {
    "mikrosdk": "board_kit_psoc4_hvms_128k_lite_02",
@@ -570,7 +774,10 @@
    "kind": "unsupported",
    "reason": "Zephyr has no PSoC 4 HVMS SoC",
    "mcu": "CY8C4147LWE-HVS035X",
-   "codegrip": "CY8C4147LWE-HVS035X"
+   "codegrip": "CY8C4147LWE-HVS035X",
+   "necto": [
+    "BOARD_KIT_PSOC4_HVMS_128K_LITE_02"
+   ]
   },
   {
    "mikrosdk": "board_kit_psoc4_hvms_64k_lite",
@@ -578,7 +785,10 @@
    "kind": "unsupported",
    "reason": "Zephyr has no PSoC 4 HVMS SoC",
    "mcu": "CY8C4146LWE-HVS115X",
-   "codegrip": "CY8C4146LWE-HVS115X"
+   "codegrip": "CY8C4146LWE-HVS115X",
+   "necto": [
+    "BOARD_KIT_PSOC4_HVMS_64K_LITE"
+   ]
   },
   {
    "mikrosdk": "board_kit_psoc4_hvms_64k_lite_02",
@@ -586,7 +796,10 @@
    "kind": "unsupported",
    "reason": "Zephyr has no PSoC 4 HVMS SoC",
    "mcu": "CY8C4146LWE-HVS015X",
-   "codegrip": "CY8C4146LWE-HVS015X"
+   "codegrip": "CY8C4146LWE-HVS015X",
+   "necto": [
+    "BOARD_KIT_PSOC4_HVMS_64K_LITE_02"
+   ]
   },
   {
    "mikrosdk": "board_kit_xmc43_relax_ecat_v1",
@@ -594,7 +807,10 @@
    "kind": "unsupported",
    "reason": "Zephyr has no XMC4200/4300/4400/4800 SoC",
    "mcu": "XMC4300-F100K256",
-   "codegrip": "XMC4300-F100K256"
+   "codegrip": "XMC4300-F100K256",
+   "necto": [
+    "BOARD_KIT_XMC43_RELAX_ECAT_V1"
+   ]
   },
   {
    "mikrosdk": "board_kit_xmc48_iot_aws_wifi",
@@ -602,7 +818,10 @@
    "kind": "unsupported",
    "reason": "Zephyr has no XMC4200/4300/4400/4800 SoC",
    "mcu": "XMC4800-F100K2048",
-   "codegrip": "XMC4800-F100K2048"
+   "codegrip": "XMC4800-F100K2048",
+   "necto": [
+    "BOARD_KIT_XMC48_IOT_AWS_WIFI"
+   ]
   },
   {
    "mikrosdk": "board_kit_xmc_plt2go_xmc4200",
@@ -610,7 +829,10 @@
    "kind": "unsupported",
    "reason": "Zephyr has no XMC4200/4300/4400/4800 SoC",
    "mcu": "XMC4200-F64K256",
-   "codegrip": "XMC4200-F64K256"
+   "codegrip": "XMC4200-F64K256",
+   "necto": [
+    "BOARD_KIT_XMC_PLT2GO_XMC4200"
+   ]
   },
   {
    "mikrosdk": "board_kit_xmc_plt2go_xmc4400",
@@ -618,7 +840,10 @@
    "kind": "unsupported",
    "reason": "Zephyr has no XMC4200/4300/4400/4800 SoC",
    "mcu": "XMC4400-F100F512",
-   "codegrip": "XMC4400-F100F512"
+   "codegrip": "XMC4400-F100F512",
+   "necto": [
+    "BOARD_KIT_XMC_PLT2GO_XMC4400"
+   ]
   },
   {
    "mikrosdk": "board_lpcxpresso_development_for_lpc55s0x_family_of_mcus",
@@ -627,14 +852,20 @@
    "vendor": "nxp_lpc",
    "zephyr": "lpcxpresso55s06",
    "mcu": "LPC55S04JBD64",
-   "codegrip": "LPC55S04JBD64"
+   "codegrip": "LPC55S04JBD64",
+   "necto": [
+    "BOARD_LPCXPRESSO_DEVELOPMENT_FOR_LPC55S0X_FAMILY_OF_MCUS"
+   ]
   },
   {
    "mikrosdk": "board_micromod_mikrobus_carrier",
    "name": "Sparkfun MicroMod MikroBUS Carrier",
    "kind": "later",
    "reason": "MCU card board: needs one Zephyr board per card",
-   "cards": 1
+   "cards": 1,
+   "necto": [
+    "SPARKFUN_MICROMOD_MIKROBUS_CARRIER"
+   ]
   },
   {
    "mikrosdk": "board_numaker_iot_m2354",
@@ -642,7 +873,10 @@
    "kind": "unsupported",
    "reason": "no Zephyr SoC",
    "mcu": "M2354KJFAE",
-   "codegrip": "M2354KJFAE"
+   "codegrip": "M2354KJFAE",
+   "necto": [
+    "BOARD_NUMAKER_IOT_M2354"
+   ]
   },
   {
    "mikrosdk": "board_numaker_iot_m467",
@@ -650,7 +884,10 @@
    "kind": "later",
    "reason": "M467 (generated board)",
    "mcu": "M467HJHAN",
-   "codegrip": "M467HJHAN"
+   "codegrip": "M467HJHAN",
+   "necto": [
+    "BOARD_NUMAKER_IOT_M467"
+   ]
   },
   {
    "mikrosdk": "board_numaker_iot_m487",
@@ -658,7 +895,10 @@
    "kind": "later",
    "reason": "M487 (generated board)",
    "mcu": "M487JIDAE",
-   "codegrip": "M487JIDAE"
+   "codegrip": "M487JIDAE",
+   "necto": [
+    "BOARD_NUMAKER_IOT_M487"
+   ]
   },
   {
    "mikrosdk": "board_numaker_m55m1",
@@ -667,7 +907,10 @@
    "vendor": "nuvoton",
    "zephyr": "numaker_m55m1",
    "mcu": "M55M1H2LJAE",
-   "codegrip": "M55M1H2LJAE"
+   "codegrip": "M55M1H2LJAE",
+   "necto": [
+    "BOARD_NUMAKER_M55M1"
+   ]
   },
   {
    "mikrosdk": "board_numaker_x_m55m1d",
@@ -675,7 +918,10 @@
    "kind": "later",
    "reason": "different PCB than numaker_m55m1",
    "mcu": "M55M1H2LJAE",
-   "codegrip": "M55M1H2LJAE"
+   "codegrip": "M55M1H2LJAE",
+   "necto": [
+    "BOARD_NUMAKER_X_M55M1D"
+   ]
   },
   {
    "mikrosdk": "board_pic18_poe_main",
@@ -683,7 +929,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC18F67J60",
-   "codegrip": "PIC18F67J60"
+   "codegrip": "PIC18F67J60",
+   "necto": [
+    "PIC18_POE_MAIN_BOARD"
+   ]
   },
   {
    "mikrosdk": "board_pic24f_curiosity_development",
@@ -691,7 +940,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC24FJ128GA204",
-   "codegrip": "PIC24FJ128GA204"
+   "codegrip": "PIC24FJ128GA204",
+   "necto": [
+    "PIC24F_CURIOSITY_DEVELOPMENT_BOARD"
+   ]
   },
   {
    "mikrosdk": "board_pic32cx_bz2_curiosity",
@@ -699,7 +951,10 @@
    "kind": "unsupported",
    "reason": "no Zephyr SoC",
    "mcu": "PIC32CX1012BZ25048",
-   "codegrip": "PIC32CX1012BZ25048"
+   "codegrip": "PIC32CX1012BZ25048",
+   "necto": [
+    "PIC32CX_BZ2_AND_WBZ451_CURIOSITY_DEVELOPMENT_BOARD"
+   ]
   },
   {
    "mikrosdk": "board_pic32cx_sg41_curiosity_ultra",
@@ -708,7 +963,10 @@
    "vendor": "microchip_pic32c",
    "zephyr": "pic32cx_sg41_cult",
    "mcu": "PIC32CX1025SG41128",
-   "codegrip": "PIC32CX1025SG41128"
+   "codegrip": "PIC32CX1025SG41128",
+   "necto": [
+    "PIC32CX_SG41_CURIOSITY_ULTRA_EVALUATION_BOARD"
+   ]
   },
   {
    "mikrosdk": "board_pic32cx_sg61_curiosity_ultra",
@@ -717,7 +975,10 @@
    "vendor": "microchip_pic32c",
    "zephyr": "pic32cx_sg61_cult",
    "mcu": "PIC32CX1025SG61128",
-   "codegrip": "PIC32CX1025SG61128"
+   "codegrip": "PIC32CX1025SG61128",
+   "necto": [
+    "PIC32CX_SG61_CURIOSITY_ULTRA_EVALUATION_BOARD"
+   ]
   },
   {
    "mikrosdk": "board_pic32cxmtc_db_evaluation",
@@ -725,7 +986,10 @@
    "kind": "unsupported",
    "reason": "no Zephyr SoC",
    "mcu": "PIC32CX2051MTC128",
-   "codegrip": "PIC32CX2051MTC128"
+   "codegrip": "PIC32CX2051MTC128",
+   "necto": [
+    "PIC32CXMTC_DB_EVALUATION_KIT"
+   ]
   },
   {
    "mikrosdk": "board_pic32cxmtg_ek_evaluation",
@@ -733,7 +997,10 @@
    "kind": "unsupported",
    "reason": "no Zephyr SoC",
    "mcu": "PIC32CX2051MTG128",
-   "codegrip": "PIC32CX2051MTG128"
+   "codegrip": "PIC32CX2051MTG128",
+   "necto": [
+    "PIC32CXMTG_EK_EVALUATION_KIT"
+   ]
   },
   {
    "mikrosdk": "board_pic32cxmtsh_db_evaluation",
@@ -741,7 +1008,10 @@
    "kind": "unsupported",
    "reason": "no Zephyr SoC",
    "mcu": "PIC32CX2051MTSH128",
-   "codegrip": "PIC32CX2051MTSH128"
+   "codegrip": "PIC32CX2051MTSH128",
+   "necto": [
+    "PIC32CXMTSH_DB_EVALUATION_KIT"
+   ]
   },
   {
    "mikrosdk": "board_pic32cz_ca80_evaluation",
@@ -750,7 +1020,10 @@
    "vendor": "microchip_pic32c",
    "zephyr": "pic32cz_ca80_cult",
    "mcu": "PIC32CZ8110CA80208",
-   "codegrip": "PIC32CZ8110CA80208"
+   "codegrip": "PIC32CZ8110CA80208",
+   "necto": [
+    "PIC32CZ_CA80_EVALUATION_BOARD"
+   ]
   },
   {
    "mikrosdk": "board_pic32cz_ca90_evaluation",
@@ -759,7 +1032,10 @@
    "vendor": "microchip_pic32c",
    "zephyr": "pic32cz_ca90_cult",
    "mcu": "PIC32CZ8110CA90208",
-   "codegrip": "PIC32CZ8110CA90208"
+   "codegrip": "PIC32CZ8110CA90208",
+   "necto": [
+    "PIC32CZ_CA90_EVALUATION_BOARD"
+   ]
   },
   {
    "mikrosdk": "board_pic32mz_da_curiosity_kit",
@@ -767,7 +1043,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC32MZ2064DAR176",
-   "codegrip": "PIC32MZ2064DAR176"
+   "codegrip": "PIC32MZ2064DAR176",
+   "necto": [
+    "PIC32MZ_DA_CURIOSITY_DEVELOPMENT_KIT"
+   ]
   },
   {
    "mikrosdk": "board_pic_iot_wa_development",
@@ -775,7 +1054,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC24FJ128GA705",
-   "codegrip": "PIC24FJ128GA705"
+   "codegrip": "PIC24FJ128GA705",
+   "necto": [
+    "PIC_IOT_WA_DEVELOPMENT_BOARD"
+   ]
   },
   {
    "mikrosdk": "board_pic_iot_wg_development",
@@ -783,7 +1065,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC24FJ128GA705",
-   "codegrip": "PIC24FJ128GA705"
+   "codegrip": "PIC24FJ128GA705",
+   "necto": [
+    "PIC_IOT_WG_DEVELOPMENT_BOARD"
+   ]
   },
   {
    "mikrosdk": "board_pic_iot_wm_development",
@@ -791,7 +1076,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC24FJ128GA705",
-   "codegrip": "PIC24FJ128GA705"
+   "codegrip": "PIC24FJ128GA705",
+   "necto": [
+    "PIC_IOT_WM_DEVELOPMENT_BOARD"
+   ]
   },
   {
    "mikrosdk": "board_picdem_lab_ii_development_platform",
@@ -799,7 +1087,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC18F2455",
-   "codegrip": "PIC18F2455"
+   "codegrip": "PIC18F2455",
+   "necto": [
+    "PICDEM_LAB_II_DEVELOPMENT_PLATFORM"
+   ]
   },
   {
    "mikrosdk": "board_picplc16_v7",
@@ -807,7 +1098,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC18F97J60",
-   "codegrip": "PIC18F97J60"
+   "codegrip": "PIC18F97J60",
+   "necto": [
+    "PICPLC16_V7A"
+   ]
   },
   {
    "mikrosdk": "board_quail",
@@ -816,7 +1110,10 @@
    "vendor": "stm32",
    "zephyr": "mikroe_quail",
    "mcu": "STM32F427VI",
-   "codegrip": "STM32F427VI"
+   "codegrip": "STM32F427VI",
+   "necto": [
+    "QUAIL_BOARD"
+   ]
   },
   {
    "mikrosdk": "board_sam_iot_wg",
@@ -824,7 +1121,10 @@
    "kind": "later",
    "reason": "SAMD21 (generated board)",
    "mcu": "ATSAMD21G18A",
-   "codegrip": "ATSAMD21G18A"
+   "codegrip": "ATSAMD21G18A",
+   "necto": [
+    "SAM_IOT_WG_DEVELOPMENT_BOARD"
+   ]
   },
   {
    "mikrosdk": "board_sam_iot_wx_v2",
@@ -832,7 +1132,10 @@
    "kind": "later",
    "reason": "SAMD21 (generated board)",
    "mcu": "ATSAMD21G18A",
-   "codegrip": "ATSAMD21G18A"
+   "codegrip": "ATSAMD21G18A",
+   "necto": [
+    "SAM_IOT_WX_V2_DEVELOPMENT_BOARD"
+   ]
   },
   {
    "mikrosdk": "board_same70_xplained_ultra_eval",
@@ -843,7 +1146,10 @@
    "mcu": "ATSAME70Q21B",
    "codegrip": "ATSAME70Q21B",
    "dts": "sam_e70_xplained_same70q21b",
-   "target": "sam_e70_xplained/same70q21b"
+   "target": "sam_e70_xplained/same70q21b",
+   "necto": [
+    "SAM_E70_XPLAINED_ULTRA_EVALUATION_KIT"
+   ]
   },
   {
    "mikrosdk": "board_samg55_audio_curiosity",
@@ -851,14 +1157,20 @@
    "kind": "unsupported",
    "reason": "no Zephyr SoC",
    "mcu": "ATSAMG55J19A",
-   "codegrip": "ATSAMG55J19A"
+   "codegrip": "ATSAMG55J19A",
+   "necto": [
+    "SAM_G55_AUDIO_CURIOSITY_DEVELOPMENT_BOARD"
+   ]
   },
   {
    "mikrosdk": "board_uni_ds_v8",
    "name": "UNI-DS v8",
    "kind": "later",
    "reason": "MCU card board: needs one Zephyr board per card",
-   "cards": 141
+   "cards": 141,
+   "necto": [
+    "UNI_DS_V8"
+   ]
   },
   {
    "mikrosdk": "clicker_2_for_dspic33",
@@ -866,7 +1178,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "DSPIC33EP512MU810",
-   "codegrip": "DSPIC33EP512MU810"
+   "codegrip": "DSPIC33EP512MU810",
+   "necto": [
+    "CLICKER_2_FOR_DSPIC33"
+   ]
   },
   {
    "mikrosdk": "clicker_2_for_kinetis",
@@ -874,7 +1189,10 @@
    "kind": "later",
    "reason": "Kinetis K64 (generated board needs NXP pinctrl)",
    "mcu": "MK64FN1M0VDC12",
-   "codegrip": "MK64FN1M0VDC12"
+   "codegrip": "MK64FN1M0VDC12",
+   "necto": [
+    "CLICKER_2_FOR_KINETIS"
+   ]
   },
   {
    "mikrosdk": "clicker_2_for_pic18fj",
@@ -882,7 +1200,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC18F87J50",
-   "codegrip": "PIC18F87J50"
+   "codegrip": "PIC18F87J50",
+   "necto": [
+    "CLICKER_2_FOR_PIC18FJ"
+   ]
   },
   {
    "mikrosdk": "clicker_2_for_pic18fk",
@@ -890,7 +1211,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC18F67K40",
-   "codegrip": "PIC18F67K40"
+   "codegrip": "PIC18F67K40",
+   "necto": [
+    "CLICKER_2_FOR_PIC18FK"
+   ]
   },
   {
    "mikrosdk": "clicker_2_for_pic24",
@@ -898,7 +1222,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC24FJ1024GB610",
-   "codegrip": "PIC24FJ1024GB610"
+   "codegrip": "PIC24FJ1024GB610",
+   "necto": [
+    "CLICKER_2_FOR_PIC24"
+   ]
   },
   {
    "mikrosdk": "clicker_2_for_pic32mx",
@@ -906,7 +1233,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC32MX460F512L",
-   "codegrip": "PIC32MX460F512L"
+   "codegrip": "PIC32MX460F512L",
+   "necto": [
+    "CLICKER_2_FOR_PIC32MX"
+   ]
   },
   {
    "mikrosdk": "clicker_2_for_pic32mz",
@@ -914,7 +1244,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC32MZ2048EFH100",
-   "codegrip": "PIC32MZ2048EFH100"
+   "codegrip": "PIC32MZ2048EFH100",
+   "necto": [
+    "CLICKER_2_FOR_PIC32MZ"
+   ]
   },
   {
    "mikrosdk": "clicker_2_for_stm32",
@@ -923,7 +1256,10 @@
    "vendor": "stm32",
    "zephyr": "mikroe_clicker_2",
    "mcu": "STM32F407VG",
-   "codegrip": "STM32F407VG"
+   "codegrip": "STM32F407VG",
+   "necto": [
+    "CLICKER_2_FOR_STM32"
+   ]
   },
   {
    "mikrosdk": "clicker_2_for_tmpm4l4a",
@@ -931,7 +1267,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "TMPM4L4FYAUG",
-   "codegrip": "TMPM4L4FYAUG"
+   "codegrip": "TMPM4L4FYAUG",
+   "necto": [
+    "CLICKER_2_FOR_TMPM4L4A"
+   ]
   },
   {
    "mikrosdk": "clicker_4_for_mk64fn1m0vll12",
@@ -939,7 +1278,10 @@
    "kind": "later",
    "reason": "Kinetis K64",
    "mcu": "MK64FN1M0VLL12",
-   "codegrip": "MK64FN1M0VLL12"
+   "codegrip": "MK64FN1M0VLL12",
+   "necto": [
+    "CLICKER_4_FOR_MK64FN1M0VLL12"
+   ]
   },
   {
    "mikrosdk": "clicker_4_for_pic18f",
@@ -947,7 +1289,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC18F97J94",
-   "codegrip": "PIC18F97J94"
+   "codegrip": "PIC18F97J94",
+   "necto": [
+    "CLICKER_4_FOR_PIC18F"
+   ]
   },
   {
    "mikrosdk": "clicker_4_for_r7fa4m2a",
@@ -955,7 +1300,10 @@
    "kind": "later",
    "reason": "RA4M2 (generated board needs RA pinctrl)",
    "mcu": "R7FA4M2AD3CFP",
-   "codegrip": "R7FA4M2AD3CFP"
+   "codegrip": "R7FA4M2AD3CFP",
+   "necto": [
+    "CLICKER_4_FOR_R7FA4M2A"
+   ]
   },
   {
    "mikrosdk": "clicker_4_for_stm32",
@@ -965,7 +1313,10 @@
    "zephyr": "mikroe_clicker_4_stm32f767bi",
    "dir": "clicker_4_stm32f767bi",
    "mcu": "STM32F767BI",
-   "codegrip": "STM32F767BI"
+   "codegrip": "STM32F767BI",
+   "necto": [
+    "CLICKER_4_FOR_STM32"
+   ]
   },
   {
    "mikrosdk": "clicker_4_for_stm32f302vct6",
@@ -975,7 +1326,10 @@
    "zephyr": "mikroe_clicker_4_stm32f302vc",
    "dir": "clicker_4_stm32f302vc",
    "mcu": "STM32F302VC",
-   "codegrip": "STM32F302VC"
+   "codegrip": "STM32F302VC",
+   "necto": [
+    "CLICKER_4_FOR_STM32F302VCT6"
+   ]
   },
   {
    "mikrosdk": "clicker_4_for_stm32f4",
@@ -984,7 +1338,10 @@
    "vendor": "stm32",
    "zephyr": "mikroe_clicker_4_stm32f407vg",
    "mcu": "STM32F407VG",
-   "codegrip": "STM32F407VG"
+   "codegrip": "STM32F407VG",
+   "necto": [
+    "CLICKER_4_FOR_STM32F4"
+   ]
   },
   {
    "mikrosdk": "clicker_4_for_stm32f745vgt6",
@@ -994,7 +1351,10 @@
    "zephyr": "mikroe_clicker_4_stm32f745vg",
    "dir": "clicker_4_stm32f745vg",
    "mcu": "STM32F745VG",
-   "codegrip": "STM32F745VG"
+   "codegrip": "STM32F745VG",
+   "necto": [
+    "CLICKER_4_FOR_STM32F745VGT6"
+   ]
   },
   {
    "mikrosdk": "clicker_4_for_stm32g484ve",
@@ -1004,7 +1364,10 @@
    "zephyr": "mikroe_clicker_4_stm32g484ve",
    "dir": "clicker_4_stm32g484ve",
    "mcu": "STM32G484VE",
-   "codegrip": "STM32G484VE"
+   "codegrip": "STM32G484VE",
+   "necto": [
+    "CLICKER_4_FOR_STM32G484VE"
+   ]
   },
   {
    "mikrosdk": "clicker_4_for_stm32l4a6vg",
@@ -1014,7 +1377,10 @@
    "zephyr": "mikroe_clicker_4_stm32l4a6vg",
    "dir": "clicker_4_stm32l4a6vg",
    "mcu": "STM32L4A6VG",
-   "codegrip": "STM32L4A6VG"
+   "codegrip": "STM32L4A6VG",
+   "necto": [
+    "CLICKER_4_FOR_STM32L4A6VG"
+   ]
   },
   {
    "mikrosdk": "clicker_4_for_stm32l4r9vg",
@@ -1024,7 +1390,10 @@
    "zephyr": "mikroe_clicker_4_stm32l4r9vg",
    "dir": "clicker_4_stm32l4r9vg",
    "mcu": "STM32L4R9VG",
-   "codegrip": "STM32L4R9VG"
+   "codegrip": "STM32L4R9VG",
+   "necto": [
+    "CLICKER_4_FOR_STM32L4R9VG"
+   ]
   },
   {
    "mikrosdk": "clicker_4_for_tmpm3h",
@@ -1032,7 +1401,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "TMPM3HQF10BFG",
-   "codegrip": "TMPM3HQF10BFG"
+   "codegrip": "TMPM3HQF10BFG",
+   "necto": [
+    "CLICKER_4_FOR_TMPM3H"
+   ]
   },
   {
    "mikrosdk": "clicker_4_for_tmpm4",
@@ -1040,7 +1412,11 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "TMPM4KNF10AFG",
-   "codegrip": "TMPM4KNF10AFG"
+   "codegrip": "TMPM4KNF10AFG",
+   "necto": [
+    "CLICKER_4_FOR_TMPM4",
+    "CLICKER_4_FOR_TMPM4_V103"
+   ]
   },
   {
    "mikrosdk": "clicker_6lowpan",
@@ -1048,7 +1424,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC32MX470F512H",
-   "codegrip": "PIC32MX470F512H"
+   "codegrip": "PIC32MX470F512H",
+   "necto": [
+    "6LOWPAN_CLICKER"
+   ]
   },
   {
    "mikrosdk": "clicker_kinetis",
@@ -1056,7 +1435,10 @@
    "kind": "later",
    "reason": "Kinetis K22",
    "mcu": "MK22FN512VLH12",
-   "codegrip": "MK22FN512VLH12"
+   "codegrip": "MK22FN512VLH12",
+   "necto": [
+    "KINETIS_CLICKER"
+   ]
   },
   {
    "mikrosdk": "clicker_pic",
@@ -1064,7 +1446,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC18F47J53",
-   "codegrip": "PIC18F47J53"
+   "codegrip": "PIC18F47J53",
+   "necto": [
+    "PIC_CLICKER"
+   ]
   },
   {
    "mikrosdk": "clicker_pic32mx",
@@ -1072,7 +1457,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC32MX534F064H",
-   "codegrip": "PIC32MX534F064H"
+   "codegrip": "PIC32MX534F064H",
+   "necto": [
+    "PIC32MX_CLICKER"
+   ]
   },
   {
    "mikrosdk": "clicker_pic32mz",
@@ -1080,7 +1468,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC32MZ1024EFH064",
-   "codegrip": "PIC32MZ1024EFH064"
+   "codegrip": "PIC32MZ1024EFH064",
+   "necto": [
+    "PIC32MZ_CLICKER"
+   ]
   },
   {
    "mikrosdk": "clicker_ra4m1",
@@ -1089,7 +1480,10 @@
    "vendor": "renesas_ra",
    "zephyr": "mikroe_clicker_ra4m1",
    "mcu": "R7FA4M1AB3CFM",
-   "codegrip": "R7FA4M1AB3CFM"
+   "codegrip": "R7FA4M1AB3CFM",
+   "necto": [
+    "RA4M1_CLICKER"
+   ]
   },
   {
    "mikrosdk": "clicker_stm32_m4",
@@ -1098,14 +1492,20 @@
    "vendor": "stm32",
    "zephyr": "mikroe_stm32_m4_clicker",
    "mcu": "STM32F415RG",
-   "codegrip": "STM32F415RG"
+   "codegrip": "STM32F415RG",
+   "necto": [
+    "STM32_M4_CLICKER"
+   ]
   },
   {
    "mikrosdk": "clicker_uni",
    "name": "UNI Clicker",
    "kind": "later",
    "reason": "MCU card board: needs one Zephyr board per card",
-   "cards": 141
+   "cards": 141,
+   "necto": [
+    "UNI_CLICKER"
+   ]
   },
   {
    "mikrosdk": "flip_and_click_pic32mz",
@@ -1113,7 +1513,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC32MZ2048EFH100",
-   "codegrip": "PIC32MZ2048EFH100"
+   "codegrip": "PIC32MZ2048EFH100",
+   "necto": [
+    "FLIP_AND_CLICK_PIC32MZ"
+   ]
   },
   {
    "mikrosdk": "kit_discovery_with_stm32l4r9ai_mcu",
@@ -1122,7 +1525,10 @@
    "vendor": "stm32",
    "zephyr": "stm32l4r9i_disco",
    "mcu": "STM32L4R9AI",
-   "codegrip": "STM32L4R9AI"
+   "codegrip": "STM32L4R9AI",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32L4R9AI_MCU"
+   ]
   },
   {
    "mikrosdk": "mikromedia_3_kinetis_capacitive_fpi",
@@ -1130,7 +1536,11 @@
    "kind": "later",
    "reason": "Kinetis K64",
    "mcu": "MK64FN1M0VDC12",
-   "codegrip": "MK64FN1M0VDC12"
+   "codegrip": "MK64FN1M0VDC12",
+   "necto": [
+    "MIKROMEDIA_3_FOR_KINETIS_CAPACITIVE_FPI_FRAME",
+    "MIKROMEDIA_3_FOR_KINETIS_CAPACITIVE_FPI_BEZEL"
+   ]
   },
   {
    "mikrosdk": "mikromedia_3_pic32mz_capacitive_fpi",
@@ -1138,7 +1548,11 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC32MZ2048EFH100",
-   "codegrip": "PIC32MZ2048EFH100"
+   "codegrip": "PIC32MZ2048EFH100",
+   "necto": [
+    "MIKROMEDIA_3_FOR_PIC32MZ_CAPACITIVE_FPI_WITH_FRAME",
+    "MIKROMEDIA_3_FOR_PIC32MZ_CAPACITIVE_FPI_WITH_BEZEL"
+   ]
   },
   {
    "mikrosdk": "mikromedia_3_pic32mz_resistive_fpi",
@@ -1146,7 +1560,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC32MZ2048EFH100",
-   "codegrip": "PIC32MZ2048EFH100"
+   "codegrip": "PIC32MZ2048EFH100",
+   "necto": [
+    "MIKROMEDIA_3_FOR_PIC32MZ_RESISTIVE_FPI_WITH_FRAME"
+   ]
   },
   {
    "mikrosdk": "mikromedia_3_pic_capacitive_fpi",
@@ -1154,7 +1571,11 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC18F97J94",
-   "codegrip": "PIC18F97J94"
+   "codegrip": "PIC18F97J94",
+   "necto": [
+    "MIKROMEDIA_3_FOR_PIC_CAPACITIVE_FPI_WITH_FRAME",
+    "MIKROMEDIA_3_FOR_PIC_CAPACITIVE_FPI_WITH_BEZEL"
+   ]
   },
   {
    "mikrosdk": "mikromedia_3_pic_resistive_fpi",
@@ -1162,7 +1583,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC18F97J94",
-   "codegrip": "PIC18F97J94"
+   "codegrip": "PIC18F97J94",
+   "necto": [
+    "MIKROMEDIA_3_FOR_PIC_RESISTIVE_FPI_WITH_FRAME"
+   ]
   },
   {
    "mikrosdk": "mikromedia_3_stm32f2_capacitive_fpi",
@@ -1172,7 +1596,11 @@
    "zephyr": "mikroe_mikromedia_3_stm32f2_capacitive_fpi",
    "dir": "mikromedia_3_stm32f2_capacitive_fpi",
    "mcu": "STM32F207VG",
-   "codegrip": "STM32F207VG"
+   "codegrip": "STM32F207VG",
+   "necto": [
+    "MIKROMEDIA_3_FOR_STM32F2_CAPACITIVE_FPI_FRAME",
+    "MIKROMEDIA_3_FOR_STM32F2_CAPACITIVE_FPI_BEZEL"
+   ]
   },
   {
    "mikrosdk": "mikromedia_3_stm32f4_capacitive_fpi",
@@ -1182,7 +1610,11 @@
    "zephyr": "mikroe_mikromedia_3_stm32f4_capacitive_fpi",
    "dir": "mikromedia_3_stm32f4_capacitive_fpi",
    "mcu": "STM32F407VG",
-   "codegrip": "STM32F407VG"
+   "codegrip": "STM32F407VG",
+   "necto": [
+    "MIKROMEDIA_3_FOR_STM32F4_CAPACITIVE_FPI_FRAME",
+    "MIKROMEDIA_3_FOR_STM32F4_CAPACITIVE_FPI_BEZEL"
+   ]
   },
   {
    "mikrosdk": "mikromedia_3_stm32f4_resistive_fpi",
@@ -1192,7 +1624,10 @@
    "zephyr": "mikroe_mikromedia_3_stm32f4_resistive_fpi",
    "dir": "mikromedia_3_stm32f4_resistive_fpi",
    "mcu": "STM32F407VG",
-   "codegrip": "STM32F407VG"
+   "codegrip": "STM32F407VG",
+   "necto": [
+    "MIKROMEDIA_3_FOR_STM32F4_RESISTIVE_FPI_WITH_FRAME"
+   ]
   },
   {
    "mikrosdk": "mikromedia_4_kinetis_capacitive_fpi",
@@ -1200,7 +1635,11 @@
    "kind": "later",
    "reason": "Kinetis K66",
    "mcu": "MK66FX1M0VLQ18",
-   "codegrip": "MK66FX1M0VLQ18"
+   "codegrip": "MK66FX1M0VLQ18",
+   "necto": [
+    "MIKROMEDIA_4_FOR_KINETIS_CAPACITIVE_FPI_FRAME",
+    "MIKROMEDIA_4_FOR_KINETIS_CAPACITIVE_FPI_BEZEL"
+   ]
   },
   {
    "mikrosdk": "mikromedia_4_kinetis_resistive_fpi",
@@ -1208,7 +1647,10 @@
    "kind": "later",
    "reason": "Kinetis K66",
    "mcu": "MK66FX1M0VLQ18",
-   "codegrip": "MK66FX1M0VLQ18"
+   "codegrip": "MK66FX1M0VLQ18",
+   "necto": [
+    "MIKROMEDIA_4_FOR_KINETIS_RESISTIVE_FPI_WITH_FRAME"
+   ]
   },
   {
    "mikrosdk": "mikromedia_4_pic32mz_capacitive_fpi",
@@ -1216,7 +1658,11 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC32MZ2048EFH144",
-   "codegrip": "PIC32MZ2048EFH144"
+   "codegrip": "PIC32MZ2048EFH144",
+   "necto": [
+    "MIKROMEDIA_4_FOR_PIC32MZ_CAPACITIVE_FPI_WITH_FRAME",
+    "MIKROMEDIA_4_FOR_PIC32MZ_CAPACITIVE_FPI_WITH_BEZEL"
+   ]
   },
   {
    "mikrosdk": "mikromedia_4_pic32mz_resistive_fpi",
@@ -1224,7 +1670,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC32MZ2048EFH144",
-   "codegrip": "PIC32MZ2048EFH144"
+   "codegrip": "PIC32MZ2048EFH144",
+   "necto": [
+    "MIKROMEDIA_4_FOR_PIC32MZ_RESISTIVE_FPI_WITH_FRAME"
+   ]
   },
   {
    "mikrosdk": "mikromedia_4_stm32f2_capacitive_fpi",
@@ -1234,7 +1683,11 @@
    "zephyr": "mikroe_mikromedia_4_stm32f2_capacitive_fpi",
    "dir": "mikromedia_4_stm32f2_capacitive_fpi",
    "mcu": "STM32F207VG",
-   "codegrip": "STM32F207VG"
+   "codegrip": "STM32F207VG",
+   "necto": [
+    "MIKROMEDIA_4_FOR_STM32F2_CAPACITIVE_FPI_FRAME",
+    "MIKROMEDIA_4_FOR_STM32F2_CAPACITIVE_FPI_BEZEL"
+   ]
   },
   {
    "mikrosdk": "mikromedia_4_stm32f2_resistive_fpi",
@@ -1244,7 +1697,10 @@
    "zephyr": "mikroe_mikromedia_4_stm32f2_resistive_fpi",
    "dir": "mikromedia_4_stm32f2_resistive_fpi",
    "mcu": "STM32F207VG",
-   "codegrip": "STM32F207VG"
+   "codegrip": "STM32F207VG",
+   "necto": [
+    "MIKROMEDIA_4_FOR_STM32F2_RESISTIVE_FPI_FRAME"
+   ]
   },
   {
    "mikrosdk": "mikromedia_4_stm32f4_capacitive_fpi",
@@ -1254,7 +1710,11 @@
    "zephyr": "mikroe_mikromedia_4_stm32f4_capacitive_fpi",
    "dir": "mikromedia_4_stm32f4_capacitive_fpi",
    "mcu": "STM32F407VG",
-   "codegrip": "STM32F407VG"
+   "codegrip": "STM32F407VG",
+   "necto": [
+    "MIKROMEDIA_4_FOR_STM32F4_CAPACITIVE_FPI_FRAME",
+    "MIKROMEDIA_4_FOR_STM32F4_CAPACITIVE_FPI_BEZEL"
+   ]
   },
   {
    "mikrosdk": "mikromedia_4_stm32f4_resistive_fpi",
@@ -1264,7 +1724,10 @@
    "zephyr": "mikroe_mikromedia_4_stm32f4_resistive_fpi",
    "dir": "mikromedia_4_stm32f4_resistive_fpi",
    "mcu": "STM32F407VG",
-   "codegrip": "STM32F407VG"
+   "codegrip": "STM32F407VG",
+   "necto": [
+    "MIKROMEDIA_4_FOR_STM32F4_RESISTIVE_FPI_FRAME"
+   ]
   },
   {
    "mikrosdk": "mikromedia_5_kinetis_capacitive_fpi",
@@ -1272,7 +1735,11 @@
    "kind": "later",
    "reason": "Kinetis K66",
    "mcu": "MK66FX1M0VLQ18",
-   "codegrip": "MK66FX1M0VLQ18"
+   "codegrip": "MK66FX1M0VLQ18",
+   "necto": [
+    "MIKROMEDIA_5_FOR_KINETIS_CAPACITIVE_FPI_FRAME",
+    "MIKROMEDIA_5_FOR_KINETIS_CAPACITIVE_FPI_BEZEL"
+   ]
   },
   {
    "mikrosdk": "mikromedia_5_kinetis_resistive_fpi",
@@ -1280,7 +1747,10 @@
    "kind": "later",
    "reason": "Kinetis K66",
    "mcu": "MK66FX1M0VLQ18",
-   "codegrip": "MK66FX1M0VLQ18"
+   "codegrip": "MK66FX1M0VLQ18",
+   "necto": [
+    "MIKROMEDIA_5_FOR_KINETIS_RESISTIVE_FPI_FRAME"
+   ]
   },
   {
    "mikrosdk": "mikromedia_5_pic32mz_capacitive_fpi",
@@ -1288,7 +1758,11 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC32MZ2048EFH144",
-   "codegrip": "PIC32MZ2048EFH144"
+   "codegrip": "PIC32MZ2048EFH144",
+   "necto": [
+    "MIKROMEDIA_5_FOR_PIC32MZ_CAPACITIVE_FPI_WITH_FRAME",
+    "MIKROMEDIA_5_FOR_PIC32MZ_CAPACITIVE_FPI_WITH_BEZEL"
+   ]
   },
   {
    "mikrosdk": "mikromedia_5_pic32mz_resistive_fpi",
@@ -1296,7 +1770,10 @@
    "kind": "unsupported",
    "reason": "Zephyr does not support this MCU (8/16-bit PIC, dsPIC, PIC32MX/MZ, AVR, TMPM, Tiva)",
    "mcu": "PIC32MZ2048EFH144",
-   "codegrip": "PIC32MZ2048EFH144"
+   "codegrip": "PIC32MZ2048EFH144",
+   "necto": [
+    "MIKROMEDIA_5_FOR_PIC32MZ_RESISTIVE_FPI_WITH_FRAME"
+   ]
   },
   {
    "mikrosdk": "mikromedia_5_stm32f4_capacitive_fpi",
@@ -1306,7 +1783,11 @@
    "zephyr": "mikroe_mikromedia_5_stm32f4_capacitive_fpi",
    "dir": "mikromedia_5_stm32f4_capacitive_fpi",
    "mcu": "STM32F407ZG",
-   "codegrip": "STM32F407ZG"
+   "codegrip": "STM32F407ZG",
+   "necto": [
+    "MIKROMEDIA_5_FOR_STM32F4_CAPACITIVE_FPI_FRAME",
+    "MIKROMEDIA_5_FOR_STM32F4_CAPACITIVE_FPI_BEZEL"
+   ]
   },
   {
    "mikrosdk": "mikromedia_5_stm32f4_resistive_fpi",
@@ -1316,7 +1797,10 @@
    "zephyr": "mikroe_mikromedia_5_stm32f4_resistive_fpi",
    "dir": "mikromedia_5_stm32f4_resistive_fpi",
    "mcu": "STM32F407ZG",
-   "codegrip": "STM32F407ZG"
+   "codegrip": "STM32F407ZG",
+   "necto": [
+    "MIKROMEDIA_5_FOR_STM32F4_RESISTIVE_FPI_WITH_FRAME"
+   ]
   },
   {
    "mikrosdk": "mikromedia_5_stm32f7_capacitive_fpi",
@@ -1326,7 +1810,11 @@
    "zephyr": "mikroe_mikromedia_5_stm32f7_capacitive_fpi",
    "dir": "mikromedia_5_stm32f7_capacitive_fpi",
    "mcu": "STM32F746ZG",
-   "codegrip": "STM32F746ZG"
+   "codegrip": "STM32F746ZG",
+   "necto": [
+    "MIKROMEDIA_5_FOR_STM32F7_CAPACITIVE_FPI_FRAME",
+    "MIKROMEDIA_5_FOR_STM32F7_CAPACITIVE_FPI_BEZEL"
+   ]
   },
   {
    "mikrosdk": "mikromedia_5_stm32f7_resistive_fpi",
@@ -1336,28 +1824,1830 @@
    "zephyr": "mikroe_mikromedia_5_stm32f7_resistive_fpi",
    "dir": "mikromedia_5_stm32f7_resistive_fpi",
    "mcu": "STM32F746ZG",
-   "codegrip": "STM32F746ZG"
+   "codegrip": "STM32F746ZG",
+   "necto": [
+    "MIKROMEDIA_5_FOR_STM32F7_RESISTIVE_FPI_FRAME"
+   ]
   },
   {
    "mikrosdk": "mikromedia_7_capacitive",
    "name": "Mikromedia 7 Capacitive",
    "kind": "later",
    "reason": "MCU card board: needs one Zephyr board per card",
-   "cards": 46
+   "cards": 46,
+   "necto": [
+    "MIKROMEDIA_7_CAPACITIVE",
+    "MIKROMEDIA_7_CAPACITIVE_FPI_FRAME",
+    "MIKROMEDIA_7_CAPACITIVE_FPI_BEZEL"
+   ]
   },
   {
    "mikrosdk": "mikromedia_7_resistive",
    "name": "Mikromedia 7 Resistive",
    "kind": "later",
    "reason": "MCU card board: needs one Zephyr board per card",
-   "cards": 46
+   "cards": 46,
+   "necto": [
+    "MIKROMEDIA_7_RESISTIVE"
+   ]
   },
   {
    "mikrosdk": "mikromedia_7_resistive_fpi",
    "name": "Mikromedia 7 Resistive FPI with frame",
    "kind": "later",
    "reason": "MCU card board: needs one Zephyr board per card",
-   "cards": 46
+   "cards": 46,
+   "necto": [
+    "MIKROMEDIA_7_RESISTIVE_FPI_FRAME"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_144_with_stm32f413zh",
+   "name": "Nucleo 144 with STM32F413ZH MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_f413zh",
+   "mcu": "STM32F413ZH",
+   "codegrip": "STM32F413ZH",
+   "necto": [
+    "NUCLEO_144_WITH_STM32F413ZH_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_144_with_stm32f446ze",
+   "name": "Nucleo 144 with STM32F446ZE MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_f446ze",
+   "mcu": "STM32F446ZE",
+   "codegrip": "STM32F446ZE",
+   "necto": [
+    "NUCLEO_144_WITH_STM32L446ZE_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_144_with_stm32h743zi",
+   "name": "Nucleo 144 with STM32H743ZI MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_h743zi",
+   "mcu": "STM32H743ZI",
+   "codegrip": "STM32H743ZI",
+   "necto": [
+    "NUCLEO_144_WITH_STM32H743ZI_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_144_with_stm32f722ze",
+   "name": "Nucleo 144 with STM32F722ZE MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_f722ze",
+   "mcu": "STM32F722ZE",
+   "codegrip": "STM32F722ZE",
+   "necto": [
+    "NUCLEO_144_WITH_STM32F722ZE_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_discovery_with_stm32f303vc",
+   "name": "Discovery kit with STM32F303VC MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32f3_disco",
+   "mcu": "STM32F303VC",
+   "codegrip": "STM32F303VC",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32F303VC_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_discovery_with_stm32f407vg",
+   "name": "Discovery kit with STM32F407VG MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32f4_disco",
+   "mcu": "STM32F407VG",
+   "codegrip": "STM32F407VG",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32F407VG_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32f401re",
+   "name": "Nucleo 64 with STM32F401RE MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_f401re",
+   "mcu": "STM32F401RE",
+   "codegrip": "STM32F401RE",
+   "necto": [
+    "NUCLEO_64_WITH_STM32F401RE_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32l433rc_p",
+   "name": "Nucleo 64 with STM32L433RC-P MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_l433rc_p",
+   "mcu": "STM32L433RC",
+   "codegrip": "STM32L433RC",
+   "necto": [
+    "NUCLEO_64_WITH_STM32L433RC_P_MCU",
+    "NUCLEO_64_WITH_STM32L433RC_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32l073rz",
+   "name": "Nucleo 64 with STM32L073RZ MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_l073rz",
+   "mcu": "STM32L073RZ",
+   "codegrip": "STM32L073RZ",
+   "necto": [
+    "NUCLEO_64_WITH_STM32L073RZ_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32l476rg",
+   "name": "Nucleo 64 with STM32L476RG MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_l476rg",
+   "mcu": "STM32L476RG",
+   "codegrip": "STM32L476RG",
+   "necto": [
+    "NUCLEO_64_WITH_STM32L476RG_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32f070rb",
+   "name": "Nucleo 64 with STM32F070RB MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_f070rb",
+   "mcu": "STM32F070RB",
+   "codegrip": "STM32F070RB",
+   "necto": [
+    "NUCLEO_64_WITH_STM32F070RB_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32f091rc",
+   "name": "Nucleo 64 with STM32F091RC MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_f091rc",
+   "mcu": "STM32F091RC",
+   "codegrip": "STM32F091RC",
+   "necto": [
+    "NUCLEO_64_WITH_STM32F091RC_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32f030r8",
+   "name": "Nucleo 64 with STM32F030R8 MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_f030r8",
+   "mcu": "STM32F030R8",
+   "codegrip": "STM32F030R8",
+   "necto": [
+    "NUCLEO_64_WITH_STM32F030R8_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_144_with_stm32l496zg",
+   "name": "Nucleo 144 with STM32L496ZG MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_l496zg",
+   "mcu": "STM32L496ZG",
+   "codegrip": "STM32L496ZG",
+   "necto": [
+    "NUCLEO_144_WITH_STM32L496ZG_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_144_with_stm32l4r5zi",
+   "name": "Nucleo 144 with STM32L4R5ZI MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_l4r5zi",
+   "mcu": "STM32L4R5ZI",
+   "codegrip": "STM32L4R5ZI",
+   "necto": [
+    "NUCLEO_144_WITH_STM32L4R5ZI_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_144_with_stm32f412zg",
+   "name": "Nucleo 144 with STM32F412ZG MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_f412zg",
+   "mcu": "STM32F412ZG",
+   "codegrip": "STM32F412ZG",
+   "necto": [
+    "NUCLEO_144_WITH_STM32F412ZG_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_144_with_stm32f207zg",
+   "name": "STM32 Nucleo-144 development board with STM32F207ZG MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_f207zg",
+   "mcu": "STM32F207ZG",
+   "codegrip": "STM32F207ZG",
+   "necto": [
+    "NUCLEO_144_WITH_STM32F207ZG_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_144_with_stm32f439zi",
+   "name": "Nucleo 144 with STM32F439ZI MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_f439zi",
+   "mcu": "STM32F439ZI",
+   "codegrip": "STM32F439ZI",
+   "necto": [
+    "NUCLEO_144_WITH_STM32F439ZI_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_144_with_stm32f429zi",
+   "name": "Nucleo 144 with STM32F429ZI MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_f429zi",
+   "mcu": "STM32F429ZI",
+   "codegrip": "STM32F429ZI",
+   "necto": [
+    "NUCLEO_144_WITH_STM32F429ZI_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_144_with_stm32f746zg",
+   "name": "Nucleo 144 with STM32F746ZG MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_f746zg",
+   "mcu": "STM32F746ZG",
+   "codegrip": "STM32F746ZG",
+   "necto": [
+    "NUCLEO_144_WITH_STM32F746ZG_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_144_with_stm32f756zg",
+   "name": "Nucleo 144 with STM32F756ZG MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_f756zg",
+   "mcu": "STM32F756ZG",
+   "codegrip": "STM32F756ZG",
+   "necto": [
+    "NUCLEO_144_WITH_STM32F756ZG_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_144_with_stm32f767zi",
+   "name": "Nucleo 144 with STM32F767ZI MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_f767zi",
+   "mcu": "STM32F767ZI",
+   "codegrip": "STM32F767ZI",
+   "necto": [
+    "NUCLEO_144_WITH_STM32F767ZI_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_144_with_stm32h723zg",
+   "name": "Nucleo 144 with STM32H723ZG MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_h723zg",
+   "mcu": "STM32H723ZG",
+   "codegrip": "STM32H723ZG",
+   "necto": [
+    "NUCLEO_144_WITH_STM32H723ZG_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_32_with_stm32f031k6",
+   "name": "Nucleo 32 with STM32F031K6 MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_f031k6",
+   "mcu": "STM32F031K6",
+   "codegrip": "STM32F031K6",
+   "necto": [
+    "NUCLEO_32_WITH_STM32F031K6_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_144_with_stm32l4a6zg",
+   "name": "Nucleo 144 with STM32L4A6ZG MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_l4a6zg",
+   "mcu": "STM32L4A6ZG",
+   "codegrip": "STM32L4A6ZG",
+   "necto": [
+    "NUCLEO_144_WITH_STM32L4A6ZG_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_32_with_stm32f303k8",
+   "name": "Nucleo 32 with STM32F303K8 MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_f303k8",
+   "mcu": "STM32F303K8",
+   "codegrip": "STM32F303K8",
+   "necto": [
+    "NUCLEO_32_WITH_STM32F303K8_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_32_with_stm32f042k6",
+   "name": "Nucleo 32 with STM32F042K6 MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_f042k6",
+   "mcu": "STM32F042K6",
+   "codegrip": "STM32F042K6",
+   "necto": [
+    "NUCLEO_32_WITH_STM32F042K6_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_32_with_stm32g431kb",
+   "name": "Nucleo 32 with STM32G431KB MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_g431kb",
+   "mcu": "STM32G431KB",
+   "codegrip": "STM32G431KB",
+   "necto": [
+    "NUCLEO_32_WITH_STM32G431KB_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_32_with_stm32g031k8",
+   "name": "Nucleo 32 with STM32G031K8 MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_g031k8",
+   "mcu": "STM32G031K8",
+   "codegrip": "STM32G031K8",
+   "necto": [
+    "NUCLEO_32_WITH_STM32G031K8_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_32_with_stm32l011k4",
+   "name": "Nucleo 32 with STM32L011K4 MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_l011k4",
+   "mcu": "STM32L011K4",
+   "codegrip": "STM32L011K4",
+   "necto": [
+    "NUCLEO_32_WITH_STM32L011K4_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_32_with_stm32l031k6",
+   "name": "Nucleo 32 with STM32L031K6 MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_l031k6",
+   "mcu": "STM32L031K6",
+   "codegrip": "STM32L031K6",
+   "necto": [
+    "NUCLEO_32_WITH_STM32L031K6_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_32_with_stm32l432kc",
+   "name": "Nucleo 32 with STM32L432KC MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_l432kc",
+   "mcu": "STM32L432KC",
+   "codegrip": "STM32L432KC",
+   "necto": [
+    "NUCLEO_32_WITH_STM32L432KC_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32g491re",
+   "name": "Nucleo 64 with STM32G491RE MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_g491re",
+   "mcu": "STM32G491RE",
+   "codegrip": "STM32G491RE",
+   "necto": [
+    "NUCLEO_64_WITH_STM32G491RE_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32c031c6",
+   "name": "Nucleo 64 with STM32C031C6 MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_c031c6",
+   "mcu": "STM32C031C6",
+   "codegrip": "STM32C031C6",
+   "necto": [
+    "NUCLEO_64_WITH_STM32C031C6_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32f072rb",
+   "name": "Nucleo 64 with STM32F072RB MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_f072rb",
+   "mcu": "STM32F072RB",
+   "codegrip": "STM32F072RB",
+   "necto": [
+    "NUCLEO_64_WITH_STM32F072RB_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32f302r8",
+   "name": "Nucleo 64 with STM32F302R8 MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_f302r8",
+   "mcu": "STM32F302R8",
+   "codegrip": "STM32F302R8",
+   "necto": [
+    "NUCLEO_64_WITH_STM32F302R8_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32f103rb",
+   "name": "Nucleo 64 with STM32F103RB MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_f103rb",
+   "mcu": "STM32F103RB",
+   "codegrip": "STM32F103RB",
+   "necto": [
+    "NUCLEO_64_WITH_STM32F103RB_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32f334r8",
+   "name": "Nucleo 64 with STM32F334R8 MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_f334r8",
+   "mcu": "STM32F334R8",
+   "codegrip": "STM32F334R8",
+   "necto": [
+    "NUCLEO_64_WITH_STM32F334R8_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32f303re",
+   "name": "Nucleo 64 with STM32F303RE MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_f303re",
+   "mcu": "STM32F303RE",
+   "codegrip": "STM32F303RE",
+   "necto": [
+    "NUCLEO_64_WITH_STM32F303RE_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32f410rb",
+   "name": "Nucleo 64 with STM32F410RB MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_f410rb",
+   "mcu": "STM32F410RB",
+   "codegrip": "STM32F410RB",
+   "necto": [
+    "NUCLEO_64_WITH_STM32F410RB_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32f411re",
+   "name": "Nucleo 64 with STM32F411RE MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_f411re",
+   "mcu": "STM32F411RE",
+   "codegrip": "STM32F411RE",
+   "necto": [
+    "NUCLEO_64_WITH_STM32F411RE_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32f446re",
+   "name": "Nucleo 64 with STM32F446RE MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_f446re",
+   "mcu": "STM32F446RE",
+   "codegrip": "STM32F446RE",
+   "necto": [
+    "NUCLEO_64_WITH_STM32F446RE_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32g070rb",
+   "name": "Nucleo 64 with STM32G070RB MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_g070rb",
+   "mcu": "STM32G070RB",
+   "codegrip": "STM32G070RB",
+   "necto": [
+    "NUCLEO_64_WITH_STM32G070RB_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32g0b1re",
+   "name": "Nucleo 64 with STM32G0B1RE MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_g0b1re",
+   "mcu": "STM32G0B1RE",
+   "codegrip": "STM32G0B1RE",
+   "necto": [
+    "NUCLEO_64_WITH_STM32G0B1RE_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32g071rb",
+   "name": "Nucleo 64 with STM32G071RB MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_g071rb",
+   "mcu": "STM32G071RB",
+   "codegrip": "STM32G071RB",
+   "necto": [
+    "NUCLEO_64_WITH_STM32G071RB_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32g431rb",
+   "name": "Nucleo 64 with STM32G431RB MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_g431rb",
+   "mcu": "STM32G431RB",
+   "codegrip": "STM32G431RB",
+   "necto": [
+    "NUCLEO_64_WITH_STM32G431RB_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32g474re",
+   "name": "Nucleo 64 with STM32G474RE MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_g474re",
+   "mcu": "STM32G474RE",
+   "codegrip": "STM32G474RE",
+   "necto": [
+    "NUCLEO_64_WITH_STM32G474RE_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32l152re",
+   "name": "Nucleo 64 with STM32L152RE MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_l152re",
+   "mcu": "STM32L152RE",
+   "codegrip": "STM32L152RE",
+   "necto": [
+    "NUCLEO_64_WITH_STM32L152RE_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32l053r8",
+   "name": "Nucleo 64 with STM32L053R8 MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_l053r8",
+   "mcu": "STM32L053R8",
+   "codegrip": "STM32L053R8",
+   "necto": [
+    "NUCLEO_64_WITH_STM32L053R8_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32l452re",
+   "name": "Nucleo 64 with STM32L452RE MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_l452re",
+   "mcu": "STM32L452RE",
+   "codegrip": "STM32L452RE",
+   "necto": [
+    "NUCLEO_64_WITH_STM32L452RE_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_discovery_with_stm32c011f6",
+   "name": "Discovery kit with STM32C011F6 MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32c0116_dk",
+   "mcu": "STM32C011F6",
+   "codegrip": "STM32C011F6",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32C011F6_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_discovery_with_stm32f051r8",
+   "name": "Discovery kit with STM32F051R8 MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32f0_disco",
+   "mcu": "STM32F051R8",
+   "codegrip": "STM32F051R8",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32F051R8_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_discovery_with_stm32f469ni",
+   "name": "Discovery kit with STM32F469NI MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32f469i_disco",
+   "mcu": "STM32F469NI",
+   "codegrip": "STM32F469NI",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32F469NI_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_discovery_with_stm32f746ng",
+   "name": "Discovery kit with STM32F746NG MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32f746g_disco",
+   "mcu": "STM32F746NG",
+   "codegrip": "STM32F746NG",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32F746NG_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_discovery_with_stm32f429zi",
+   "name": "Discovery kit with STM32F429ZI MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32f429i_disc1",
+   "mcu": "STM32F429ZI",
+   "codegrip": "STM32F429ZI",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32F429ZI_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_discovery_with_stm32h750xb",
+   "name": "Discovery kit with STM32H750XB MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32h750b_dk",
+   "mcu": "STM32H750XB",
+   "codegrip": "STM32H750XB",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32H750XB_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_discovery_with_stm32f072rb",
+   "name": "Discovery kit with STM32F072RB MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32f072b_disco",
+   "mcu": "STM32F072RB",
+   "codegrip": "STM32F072RB",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32F072RB_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_discovery_with_stm32f100rb",
+   "name": "Discovery kit with STM32F100RB MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32vl_disco",
+   "mcu": "STM32F100RB",
+   "codegrip": "STM32F100RB",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32F100RB_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_discovery_with_stm32f411ve",
+   "name": "Discovery kit with STM32F411VE MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32f411e_disco",
+   "mcu": "STM32F411VE",
+   "codegrip": "STM32F411VE",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32F411VE_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_discovery_with_stm32f412zg",
+   "name": "Discovery kit with STM32F412ZG MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32f412g_disco",
+   "mcu": "STM32F412ZG",
+   "codegrip": "STM32F412ZG",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32F412ZG_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_discovery_with_stm32f413zh",
+   "name": "Discovery kit with STM32F413ZH MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32f413h_disco",
+   "mcu": "STM32F413ZH",
+   "codegrip": "STM32F413ZH",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32F413ZH_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_discovery_with_stm32f769ni",
+   "name": "Discovery kit with STM32F769NI MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32f769i_disco",
+   "mcu": "STM32F769NI",
+   "codegrip": "STM32F769NI",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32F769NI_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_discovery_with_stm32f723ie",
+   "name": "Discovery kit with STM32F723IE MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32f723e_disco",
+   "mcu": "STM32F723IE",
+   "codegrip": "STM32F723IE",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32F723IE_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_discovery_with_stm32g031j6",
+   "name": "Discovery kit with STM32G031J6 MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32g0316_disco",
+   "mcu": "STM32G031J6",
+   "codegrip": "STM32G031J6",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32G031J6_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_discovery_with_stm32l152rc",
+   "name": "Discovery kit with STM32L152RC MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32l152c_disco",
+   "mcu": "STM32L152RC",
+   "codegrip": "STM32L152RC",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32L152RC_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_discovery_with_stm32l476vg",
+   "name": "Discovery kit with STM32L476VG MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32l476g_disco",
+   "mcu": "STM32L476VG",
+   "codegrip": "STM32L476VG",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32L476VG_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_discovery_with_stm32l475vg",
+   "name": "Discovery kit with STM32L475VG MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "disco_l475_iot1",
+   "mcu": "STM32L475VG",
+   "codegrip": "STM32L475VG",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32L475VG_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_discovery_with_stm32l496ag",
+   "name": "Discovery kit with STM32L496AG MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32l496g_disco",
+   "mcu": "STM32L496AG",
+   "codegrip": "STM32L496AG",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32L496AG_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_eval_with_stm32f072vb",
+   "name": "Evaluation board with STM32F072VB MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32f072_eval",
+   "mcu": "STM32F072VB",
+   "codegrip": "STM32F072VB",
+   "necto": [
+    "BOARD_EVAL_WITH_STM32F072VB_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_eval_with_stm32g081rb",
+   "name": "Evaluation board with STM32G081RB MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32g081b_eval",
+   "mcu": "STM32G081RB",
+   "codegrip": "STM32G081RB",
+   "necto": [
+    "BOARD_EVAL_WITH_STM32G081RB_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32l412rb",
+   "name": "Nucleo 64 with STM32L412RB MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_l412rb_p",
+   "mcu": "STM32L412RB",
+   "codegrip": "STM32L412RB",
+   "necto": [
+    "NUCLEO_64_WITH_STM32L412RB_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_gigadevice_gd32vf103",
+   "name": "GigaDevice GD32VF103 Eval Board",
+   "kind": "zephyr",
+   "vendor": "gd",
+   "zephyr": "gd32vf103v_eval",
+   "mcu": "GD32VF103VBT6",
+   "codegrip": "GD32VF103VBT6",
+   "necto": [
+    "BOARD_EVAL_GIGADEVICE_GD32VF103"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_144_with_stm32h753zi",
+   "name": "Nucleo 144 with STM32H753ZI MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_h753zi",
+   "mcu": "STM32H753ZI",
+   "codegrip": "STM32H753ZI",
+   "necto": [
+    "NUCLEO_144_WITH_STM32H753ZI_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_ek_ra4m1",
+   "name": "Evaluation Kit for RA4M1 MCU Group",
+   "kind": "zephyr",
+   "vendor": "renesas",
+   "zephyr": "ek_ra4m1",
+   "mcu": "R7FA4M1AB3CFP",
+   "codegrip": "R7FA4M1AB3CFP",
+   "necto": [
+    "BOARD_EK_RA4M1"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_144_with_stm32h755zi",
+   "name": "Nucleo 144 with STM32H755ZI MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_h755zi_q",
+   "mcu": "STM32H755ZI",
+   "codegrip": "STM32H755ZI",
+   "necto": [
+    "NUCLEO_144_WITH_STM32H755ZI_MCU"
+   ],
+   "target": "nucleo_h755zi_q/stm32h755xx/m7"
+  },
+  {
+   "mikrosdk": "board_arduino_uno_r4_minima",
+   "name": "Arduino UNO R4 Minima",
+   "kind": "zephyr",
+   "vendor": "arduino",
+   "zephyr": "arduino_uno_r4",
+   "mcu": "R7FA4M1AB3CFM",
+   "codegrip": "R7FA4M1AB3CFM",
+   "necto": [
+    "ARDUINO_UNO_R4_MINIMA"
+   ],
+   "target": "arduino_uno_r4@minima"
+  },
+  {
+   "mikrosdk": "board_nucleo_144_with_stm32h563zit6",
+   "name": "Nucleo 144 with STM32H563ZIT6 MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_h563zi",
+   "mcu": "STM32H563ZI",
+   "codegrip": "STM32H563ZI",
+   "necto": [
+    "NUCLEO_144_WITH_STM32H563ZIT6_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32h503rb",
+   "name": "Nucleo 64 with STM32H503RB MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_h503rb",
+   "mcu": "STM32H503RB",
+   "codegrip": "STM32H503RB",
+   "necto": [
+    "NUCLEO_144_WITH_STM32H503RB_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_144_with_stm32l552ze",
+   "name": "Nucleo 144 with STM32L552ZE MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_l552ze_q",
+   "mcu": "STM32L552ZE",
+   "codegrip": "STM32L552ZE",
+   "necto": [
+    "NUCLEO_144_WITH_STM32L552ZE_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_144_with_stm32u5a5zj",
+   "name": "Nucleo 144 with STM32U5A5ZJ MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_u5a5zj_q",
+   "mcu": "STM32U5A5ZJ",
+   "codegrip": "STM32U5A5ZJ",
+   "necto": [
+    "NUCLEO_144_WITH_STM32U5A5ZJ_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_64_with_stm32u545re",
+   "name": "Nucleo 64 with STM32U545RE MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_u545re_q",
+   "mcu": "STM32U545RE",
+   "codegrip": "STM32U545RE",
+   "necto": [
+    "NUCLEO_64_WITH_STM32U545RE_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_kit_discovery_with_stm32f750n8_mcu",
+   "name": "Discovery kit with STM32F750N8 MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32f7508_dk",
+   "mcu": "STM32F750N8",
+   "codegrip": "STM32F750N8",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32F750N8_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_nucleo_144_with_stm32h745zi",
+   "name": "Nucleo 144 with STM32H745ZI MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "nucleo_h745zi_q",
+   "mcu": "STM32H745ZI",
+   "codegrip": "STM32H745ZI",
+   "necto": [
+    "NUCLEO_144_WITH_STM32H745ZI_MCU"
+   ],
+   "target": "nucleo_h745zi_q/stm32h745xx/m7"
+  },
+  {
+   "mikrosdk": "board_kit_discovery_with_stm32h735ig_mcu",
+   "name": "Discovery kit with STM32H735IG MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32h735g_disco",
+   "mcu": "STM32H735IG",
+   "codegrip": "STM32H735IG",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32H735IG_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_kit_discovery_with_stm32l562qe_mcu",
+   "name": "Discovery kit with STM32L562QE MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32l562e_dk",
+   "mcu": "STM32L562QE",
+   "codegrip": "STM32L562QE",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32L562QE_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_eval_with_stm32h757xi_mcu",
+   "name": "Evaluation board with STM32H757XI MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32h757i_eval",
+   "mcu": "STM32H757XI",
+   "codegrip": "STM32H757XI",
+   "necto": [
+    "BOARD_EVAL_WITH_STM32H757XI_MCU"
+   ],
+   "target": "stm32h757i_eval/stm32h757xx/m7"
+  },
+  {
+   "mikrosdk": "board_kit_discovery_with_stm32h745xi_mcu",
+   "name": "Discovery kit with STM32H745XI MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32h745i_disco",
+   "mcu": "STM32H745XI",
+   "codegrip": "STM32H745XI",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32H745XI_MCU"
+   ],
+   "target": "stm32h745i_disco/stm32h745xx/m7"
+  },
+  {
+   "mikrosdk": "board_kit_discovery_with_stm32h747xi_mcu",
+   "name": "Discovery kit with STM32H747XI MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32h747i_disco",
+   "mcu": "STM32H747XI",
+   "codegrip": "STM32H747XI",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32H747XI_MCU"
+   ],
+   "target": "stm32h747i_disco/stm32h747xx/m7"
+  },
+  {
+   "mikrosdk": "board_kit_discovery_with_stm32u5a9nj_mcu",
+   "name": "Discovery kit with STM32U5A9NJ MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32u5a9j_dk",
+   "mcu": "STM32U5A9NJ",
+   "codegrip": "STM32U5A9NJ",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32U5A9NJ_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_kit_discovery_with_stm32h573iik3q_mcu",
+   "name": "Discovery kit with STM32H573IIK3Q MCU",
+   "kind": "zephyr",
+   "vendor": "st",
+   "zephyr": "stm32h573i_dk",
+   "mcu": "STM32H573II",
+   "codegrip": "STM32H573II",
+   "necto": [
+    "KIT_DISCOVERY_WITH_STM32H573IIK3Q_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_launchpad_for_mspm0g3507_mcu",
+   "name": "MSPM0G3507 LaunchPad development kit",
+   "kind": "zephyr",
+   "vendor": "ti",
+   "zephyr": "lp_mspm0g3507",
+   "mcu": "MSPM0G3507",
+   "codegrip": "MSPM0G3507",
+   "necto": [
+    "BOARD_LAUNCHPAD_FOR_MSPM0G3507_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_launchpad_for_mspm0l2228_mcu",
+   "name": "MSPM0L2228 LaunchPad development kit",
+   "kind": "zephyr",
+   "vendor": "ti",
+   "zephyr": "lp_mspm0l2228",
+   "mcu": "MSPM0L2228",
+   "codegrip": "MSPM0L2228",
+   "necto": [
+    "BOARD_LAUNCHPAD_FOR_MSPM0L2228_MCU"
+   ]
+  },
+  {
+   "mikrosdk": "board_samc21n_xplained_pro_eval",
+   "name": "SAMC21N XPLAINED PRO EVALUATION KIT",
+   "kind": "zephyr",
+   "vendor": "atmel",
+   "zephyr": "samc21n_xpro",
+   "mcu": "ATSAMC21N18A",
+   "codegrip": "ATSAMC21N18A",
+   "necto": [
+    "SAMC21N_XPLAINED_PRO_EVALUATION_KIT"
+   ]
+  },
+  {
+   "mikrosdk": "board_same54_xplained_pro_evaluation",
+   "name": "SAM E54 XPLAINED PRO EVALUATION KIT",
+   "kind": "zephyr",
+   "vendor": "atmel",
+   "zephyr": "same54_xpro",
+   "mcu": "ATSAME54P20A",
+   "codegrip": "ATSAME54P20A",
+   "necto": [
+    "SAM_E54_XPLAINED_PRO_EVALUATION_KIT"
+   ]
+  },
+  {
+   "mikrosdk": "board_samd21_xplained_pro_eval",
+   "name": "SAM D21 XPLAINED PRO EVALUATION KIT",
+   "kind": "zephyr",
+   "vendor": "atmel",
+   "zephyr": "samd21_xpro",
+   "mcu": "ATSAMD21J18A",
+   "codegrip": "ATSAMD21J18A",
+   "necto": [
+    "SAM_D21_XPLAINED_PRO_EVALUATION_KIT"
+   ]
+  },
+  {
+   "mikrosdk": "board_samr21_xplained_pro_evaluation",
+   "name": "SAM R21 XPLAINED PRO EVALUATION KIT",
+   "kind": "zephyr",
+   "vendor": "atmel",
+   "zephyr": "samr21_xpro",
+   "mcu": "ATSAMR21G18A",
+   "codegrip": "ATSAMR21G18A",
+   "necto": [
+    "SAM_R21_XPLAINED_PRO_EVALUATION_KIT"
+   ]
+  },
+  {
+   "mikrosdk": "board_saml21_xplained_pro_evaluation",
+   "name": "SAM L21 XPLAINED PRO EVALUATION KIT",
+   "kind": "zephyr",
+   "vendor": "atmel",
+   "zephyr": "saml21_xpro",
+   "mcu": "ATSAML21J18B",
+   "codegrip": "ATSAML21J18B",
+   "necto": [
+    "SAM_L21_XPLAINED_PRO_EVALUATION_KIT"
+   ]
+  },
+  {
+   "mikrosdk": "board_samd20_xplained_pro_eval",
+   "name": "SAM D20 XPLAINED PRO EVALUATION KIT",
+   "kind": "zephyr",
+   "vendor": "atmel",
+   "zephyr": "samd20_xpro",
+   "mcu": "ATSAMD20J18A",
+   "codegrip": "ATSAMD20J18A",
+   "necto": [
+    "SAM_D20_XPLAINED_PRO_EVALUATION_KIT"
+   ]
+  },
+  {
+   "mikrosdk": "board_mcb_ra4t1",
+   "name": "Renesas Flexible Motor Control CPU Board for RA4T1 MCU Group",
+   "kind": "zephyr",
+   "vendor": "renesas",
+   "zephyr": "mck_ra4t1",
+   "mcu": "R7FA4T1BB3CFM",
+   "codegrip": "R7FA4T1BB3CFM",
+   "necto": [
+    "BOARD_MCB_RA4T1"
+   ]
+  },
+  {
+   "mikrosdk": "board_fpb_ra6e1",
+   "name": "Fast Prototyping Board for RA6E1 MCU Group",
+   "kind": "zephyr",
+   "vendor": "renesas",
+   "zephyr": "fpb_ra6e1",
+   "mcu": "R7FA6E10F2CFP",
+   "codegrip": "R7FA6E10F2CFP",
+   "necto": [
+    "BOARD_FPB_RA6E1"
+   ]
+  },
+  {
+   "mikrosdk": "board_mcb_ra8t1",
+   "name": "Renesas Flexible Motor Control CPU Board for RA8T1 MCU Group",
+   "kind": "zephyr",
+   "vendor": "renesas",
+   "zephyr": "mck_ra8t1",
+   "mcu": "R7FA8T1AHECBD",
+   "codegrip": "R7FA8T1AHECBD",
+   "necto": [
+    "BOARD_MCB_RA8T1"
+   ]
+  },
+  {
+   "mikrosdk": "board_ek_ra6m2",
+   "name": "Evaluation Kit for RA6M2 MCU Group",
+   "kind": "zephyr",
+   "vendor": "renesas",
+   "zephyr": "ek_ra6m2",
+   "mcu": "R7FA6M2AF3CFB",
+   "codegrip": "R7FA6M2AF3CFB",
+   "necto": [
+    "BOARD_EK_RA6M2"
+   ]
+  },
+  {
+   "mikrosdk": "board_fpb_ra4e1",
+   "name": "Fast Prototyping Board for RA4E1 MCU Group",
+   "kind": "zephyr",
+   "vendor": "renesas",
+   "zephyr": "fpb_ra4e1",
+   "mcu": "R7FA4E10D2CFM",
+   "codegrip": "R7FA4E10D2CFM",
+   "necto": [
+    "BOARD_FPB_RA4E1"
+   ]
+  },
+  {
+   "mikrosdk": "board_fpb_ra0e1",
+   "name": "RA0E1 Fast Prototyping Board",
+   "kind": "zephyr",
+   "vendor": "renesas",
+   "zephyr": "fpb_ra0e1",
+   "mcu": "R7FA0E1073CFJ",
+   "codegrip": "R7FA0E1073CFJ",
+   "necto": [
+    "BOARD_FPB_RA0E1"
+   ]
+  },
+  {
+   "mikrosdk": "board_fpb_ra6e2",
+   "name": "Fast Prototyping Board for RA6E2 MCU Group",
+   "kind": "zephyr",
+   "vendor": "renesas",
+   "zephyr": "fpb_ra6e2",
+   "mcu": "R7FA6E2BB3CFM",
+   "codegrip": "R7FA6E2BB3CFM",
+   "necto": [
+    "BOARD_FPB_RA6E2"
+   ]
+  },
+  {
+   "mikrosdk": "board_mcb_ra8t2",
+   "name": "Renesas Flexible Motor Control CPU Board for RA8T2 MCU Group",
+   "kind": "zephyr",
+   "vendor": "renesas",
+   "zephyr": "mck_ra8t2",
+   "mcu": "R7KA8T2LFLCAC",
+   "codegrip": "R7KA8T2LFLCAC",
+   "necto": [
+    "BOARD_MCB_RA8T2"
+   ],
+   "target": "mck_ra8t2/r7ka8t2lflcac/cm85"
+  },
+  {
+   "mikrosdk": "board_fpb_ra8e1",
+   "name": "Fast Prototyping Board for RA8E1 MCU Group",
+   "kind": "zephyr",
+   "vendor": "renesas",
+   "zephyr": "fpb_ra8e1",
+   "mcu": "R7FA8E1AFDCFB",
+   "codegrip": "R7FA8E1AFDCFB",
+   "necto": [
+    "BOARD_FPB_RA8E1"
+   ]
+  },
+  {
+   "mikrosdk": "board_ek_ra4w1",
+   "name": "Evaluation Kit for RA4W1 MCU Group",
+   "kind": "zephyr",
+   "vendor": "renesas",
+   "zephyr": "ek_ra4w1",
+   "mcu": "R7FA4W1AD2CNG",
+   "codegrip": "R7FA4W1AD2CNG",
+   "necto": [
+    "BOARD_EK_RA4W1"
+   ]
+  },
+  {
+   "mikrosdk": "board_ek_ra6m1",
+   "name": "Evaluation Kit for RA6M1 MCU Group",
+   "kind": "zephyr",
+   "vendor": "renesas",
+   "zephyr": "ek_ra6m1",
+   "mcu": "R7FA6M1AD3CFP",
+   "codegrip": "R7FA6M1AD3CFP",
+   "necto": [
+    "BOARD_EK_RA6M1"
+   ]
+  },
+  {
+   "mikrosdk": "board_ek_ra2a1",
+   "name": "Evaluation Kit for RA2A1 MCU Group",
+   "kind": "zephyr",
+   "vendor": "renesas",
+   "zephyr": "ek_ra2a1",
+   "mcu": "R7FA2A1AB3CFM",
+   "codegrip": "R7FA2A1AB3CFM",
+   "necto": [
+    "BOARD_EK_RA2A1"
+   ]
+  },
+  {
+   "mikrosdk": "board_rssk_ra2l1",
+   "name": "Capacitive Touch Evaluation System for RA2L1",
+   "kind": "zephyr",
+   "vendor": "renesas",
+   "zephyr": "rssk_ra2l1",
+   "mcu": "R7FA2L1AB2DFP",
+   "codegrip": "R7FA2L1AB2DFP",
+   "necto": [
+    "BOARD_RSSK_RA2L1"
+   ]
+  },
+  {
+   "mikrosdk": "board_eval_gigadevice_gd32e507z",
+   "name": "GigaDevice GD32E507Z Eval Board",
+   "kind": "zephyr",
+   "vendor": "gd",
+   "zephyr": "gd32e507z_eval",
+   "mcu": "GD32E507ZET6",
+   "codegrip": "GD32E507ZET6",
+   "necto": [
+    "BOARD_EVAL_GIGADEVICE_GD32E507Z"
+   ]
+  },
+  {
+   "mikrosdk": "board_eval_gigadevice_gd32350r",
+   "name": "GigaDevice GD32350R Eval Board",
+   "kind": "zephyr",
+   "vendor": "gd",
+   "zephyr": "gd32f350r_eval",
+   "mcu": "GD32F350RBT6",
+   "codegrip": "GD32F350RBT6",
+   "necto": [
+    "BOARD_EVAL_GIGADEVICE_GD32350R"
+   ]
+  },
+  {
+   "mikrosdk": "board_eval_gigadevice_gd32l233r",
+   "name": "GigaDevice GD32L233R Eval Board",
+   "kind": "zephyr",
+   "vendor": "gd",
+   "zephyr": "gd32l233r_eval",
+   "mcu": "GD32L233RCT6",
+   "codegrip": "GD32L233RCT6",
+   "necto": [
+    "BOARD_EVAL_GIGADEVICE_GD32L233R"
+   ]
+  },
+  {
+   "mikrosdk": "board_start_gigadevice_gd32vf103c",
+   "name": "GigaDevice GD32VF103C Start Board",
+   "kind": "zephyr",
+   "vendor": "gd",
+   "zephyr": "gd32vf103c_starter",
+   "mcu": "GD32VF103CBT6",
+   "codegrip": "GD32VF103CBT6",
+   "necto": [
+    "BOARD_START_GIGADEVICE_GD32VF103C"
+   ]
+  },
+  {
+   "mikrosdk": "board_eval_gigadevice_gd32e103v",
+   "name": "GigaDevice GD32E103V Eval Board",
+   "kind": "zephyr",
+   "vendor": "gd",
+   "zephyr": "gd32e103v_eval",
+   "mcu": "GD32E103VBT6",
+   "codegrip": "GD32E103VBT6",
+   "necto": [
+    "BOARD_EVAL_GIGADEVICE_GD32E103V"
+   ]
+  },
+  {
+   "mikrosdk": "board_start_gigadevice_gd32407v",
+   "name": "GigaDevice GD32407V Start Board",
+   "kind": "zephyr",
+   "vendor": "gd",
+   "zephyr": "gd32f407v_start",
+   "mcu": "GD32F407VKT6",
+   "codegrip": "GD32F407VKT6",
+   "necto": [
+    "BOARD_START_GIGADEVICE_GD32407V"
+   ]
+  },
+  {
+   "mikrosdk": "board_start_gigadevice_gd32e507v",
+   "name": "GigaDevice GD32E507V Start Board",
+   "kind": "zephyr",
+   "vendor": "gd",
+   "zephyr": "gd32e507v_start",
+   "mcu": "GD32E507VET6",
+   "codegrip": "GD32E507VET6",
+   "necto": [
+    "BOARD_START_GIGADEVICE_GD32E507V"
+   ]
+  },
+  {
+   "mikrosdk": "board_eval_gigadevice_gd32f470i",
+   "name": "GigaDevice GD32F470I Eval Board",
+   "kind": "zephyr",
+   "vendor": "gd",
+   "zephyr": "gd32f470i_eval",
+   "mcu": "GD32F470IKH6",
+   "codegrip": "GD32F470IKH6",
+   "necto": [
+    "BOARD_EVAL_GIGADEVICE_GD32F470I"
+   ]
+  },
+  {
+   "mikrosdk": "board_eval_gigadevice_gd32403z",
+   "name": "GigaDevice GD32403Z Eval Board",
+   "kind": "zephyr",
+   "vendor": "gd",
+   "zephyr": "gd32f403z_eval",
+   "mcu": "GD32F403ZET6",
+   "codegrip": "GD32F403ZET6",
+   "necto": [
+    "BOARD_EVAL_GIGADEVICE_GD32403Z"
+   ]
+  },
+  {
+   "mikrosdk": "board_eval_gigadevice_gd32450z",
+   "name": "GigaDevice GD32450Z Eval Board",
+   "kind": "zephyr",
+   "vendor": "gd",
+   "zephyr": "gd32f450z_eval",
+   "mcu": "GD32F450ZKT6",
+   "codegrip": "GD32F450ZKT6",
+   "necto": [
+    "BOARD_EVAL_GIGADEVICE_GD32450Z"
+   ]
+  },
+  {
+   "mikrosdk": "board_start_gigadevice_gd32450v",
+   "name": "GigaDevice GD32450V Start Board",
+   "kind": "zephyr",
+   "vendor": "gd",
+   "zephyr": "gd32f450v_start",
+   "mcu": "GD32F450VKT6",
+   "codegrip": "GD32F450VKT6",
+   "necto": [
+    "BOARD_START_GIGADEVICE_GD32450V"
+   ]
+  },
+  {
+   "mikrosdk": "board_aik_ra8d1",
+   "name": "AI Kit Development Platform with RA8D1",
+   "kind": "zephyr",
+   "vendor": "renesas",
+   "zephyr": "aik_ra8d1",
+   "mcu": "R7FA8D1BHECBD",
+   "codegrip": "R7FA8D1BHECBD",
+   "necto": [
+    "BOARD_AIK_RA8D1"
+   ]
+  },
+  {
+   "mikrosdk": "board_lpcxpresso55s36_development",
+   "name": "LPCXpresso55S36 Development Board",
+   "kind": "zephyr",
+   "vendor": "nxp",
+   "zephyr": "lpcxpresso55s36",
+   "mcu": "LPC55S36JBD100",
+   "codegrip": "LPC55S36JBD100",
+   "necto": [
+    "BOARD_LPCXPRESSO55S36_DEVELOPMENT"
+   ]
+  },
+  {
+   "mikrosdk": "board_kit_efm32wg_starter",
+   "name": "EFM32WG Starter Kit",
+   "kind": "zephyr",
+   "vendor": "silabs",
+   "zephyr": "efm32wg_stk3800",
+   "mcu": "EFM32WG990F256",
+   "codegrip": "EFM32WG990F256",
+   "necto": [
+    "KIT_EFM32WG_STARTER"
+   ]
+  },
+  {
+   "mikrosdk": "board_lpcxpresso54114",
+   "name": "LPCXpresso54114 board",
+   "kind": "zephyr",
+   "vendor": "nxp",
+   "zephyr": "lpcxpresso54114",
+   "mcu": "LPC54114J256BD64",
+   "codegrip": "LPC54114J256BD64",
+   "necto": [
+    "BOARD_LPCXPRESSO54114"
+   ],
+   "target": "lpcxpresso54114/lpc54114/m4"
+  },
+  {
+   "mikrosdk": "board_kit_efm32gg11_starter",
+   "name": "EFM32GG11 Starter Kit",
+   "kind": "zephyr",
+   "vendor": "silabs",
+   "zephyr": "slstk3701a",
+   "mcu": "EFM32GG11B820F2048GL192",
+   "codegrip": "EFM32GG11B820F2048GL192",
+   "necto": [
+    "KIT_EFM32GG11_STARTER"
+   ]
+  },
+  {
+   "mikrosdk": "board_lpcxpresso55s16_development",
+   "name": "LPCXpresso55S16 Development Board",
+   "kind": "zephyr",
+   "vendor": "nxp",
+   "zephyr": "lpcxpresso55s16",
+   "mcu": "LPC55S16JBD100",
+   "codegrip": "LPC55S16JBD100",
+   "necto": [
+    "BOARD_LPCXPRESSO55S16_DEVELOPMENT"
+   ]
+  },
+  {
+   "mikrosdk": "board_lpcxpresso55s28_development",
+   "name": "LPCXpresso55S28 Development Board",
+   "kind": "zephyr",
+   "vendor": "nxp",
+   "zephyr": "lpcxpresso55s28",
+   "mcu": "LPC55S28JBD100",
+   "codegrip": "LPC55S28JBD100",
+   "necto": [
+    "BOARD_LPCXPRESSO55S28_DEVELOPMENT"
+   ]
+  },
+  {
+   "mikrosdk": "board_kit_efm32_pg1_starter",
+   "name": "EFM32 PG1 Starter Kit",
+   "kind": "zephyr",
+   "vendor": "silabs",
+   "zephyr": "slstk3401a",
+   "mcu": "EFM32PG1B200F256GM48",
+   "codegrip": "EFM32PG1B200F256GM48",
+   "necto": [
+    "KIT_EFM32_PG1_STARTER"
+   ]
+  },
+  {
+   "mikrosdk": "board_lpcxpresso55s69_development",
+   "name": "LPCXpresso55S69 Development Board",
+   "kind": "zephyr",
+   "vendor": "nxp",
+   "zephyr": "lpcxpresso55s69",
+   "mcu": "LPC55S69JBD100",
+   "codegrip": "LPC55S69JBD100",
+   "necto": [
+    "BOARD_LPCXPRESSO55S69_DEVELOPMENT"
+   ],
+   "target": "lpcxpresso55s69/lpc55s69/cpu0"
+  },
+  {
+   "mikrosdk": "board_lpcxpresso_for_lpc11u68",
+   "name": "LPCXpresso Board for LPC11U68",
+   "kind": "zephyr",
+   "vendor": "nxp",
+   "zephyr": "lpcxpresso11u68",
+   "mcu": "LPC11U68JBD100",
+   "codegrip": "LPC11U68JBD100",
+   "necto": [
+    "BOARD_LPCXPRESSO_FOR_LPC11U68"
+   ]
+  },
+  {
+   "mikrosdk": "board_kit_efm32pg12_starter",
+   "name": "EFM32PG12 Starter Kit",
+   "kind": "zephyr",
+   "vendor": "silabs",
+   "zephyr": "slstk3402a",
+   "mcu": "EFM32PG12B500F1024GL125",
+   "codegrip": "EFM32PG12B500F1024GL125",
+   "necto": [
+    "KIT_EFM32PG12_STARTER"
+   ],
+   "target": "slstk3402a/efm32pg12b500f1024gl125"
+  },
+  {
+   "mikrosdk": "board_kit_efm32hg_starter",
+   "name": "EFM32HG Starter Kit",
+   "kind": "zephyr",
+   "vendor": "silabs",
+   "zephyr": "slstk3400a",
+   "mcu": "EFM32HG322F64",
+   "codegrip": "EFM32HG322F64",
+   "necto": [
+    "KIT_EFM32HG_STARTER"
+   ]
+  },
+  {
+   "mikrosdk": "board_lpcxpresso54628_development",
+   "name": "LPCXpresso54628 Development Board",
+   "kind": "zephyr",
+   "vendor": "nxp",
+   "zephyr": "lpcxpresso54628",
+   "mcu": "LPC54628J512ET180",
+   "codegrip": "LPC54628J512ET180",
+   "necto": [
+    "BOARD_LPCXPRESSO54628_DEVELOPMENT"
+   ]
+  },
+  {
+   "mikrosdk": "board_evaluation_kit_max32690",
+   "name": "MAX32690 Evaluation Kit",
+   "kind": "zephyr",
+   "vendor": "adi",
+   "zephyr": "max32690evkit",
+   "mcu": "MAX32690",
+   "codegrip": "MAX32690",
+   "necto": [
+    "BOARD_EVALUATION_KIT_MAX32690"
+   ],
+   "target": "max32690evkit/max32690/m4"
+  },
+  {
+   "mikrosdk": "board_numaker_gestureai_m55m1",
+   "name": "NuMaker GestureAI M55M1",
+   "kind": "zephyr",
+   "vendor": "nuvoton",
+   "zephyr": "numaker_gai_m55m1",
+   "mcu": "M55M1R2LJAE",
+   "codegrip": "M55M1R2LJAE",
+   "necto": [
+    "BOARD_NUMAKER_GESTUREAI_M55M1"
+   ]
+  },
+  {
+   "mikrosdk": "board_numaker_m2l31ki",
+   "name": "NuMaker M2L31KI",
+   "kind": "zephyr",
+   "vendor": "nuvoton",
+   "zephyr": "numaker_m2l31ki",
+   "mcu": "M2L31KIDAE",
+   "codegrip": "M2L31KIDAE",
+   "necto": [
+    "BOARD_NUMAKER_M2L31KI"
+   ]
+  },
+  {
+   "mikrosdk": "board_numaker_pfm_m487",
+   "name": "NuMaker PFM M487",
+   "kind": "zephyr",
+   "vendor": "nuvoton",
+   "zephyr": "numaker_pfm_m487",
+   "mcu": "M487JIDAE",
+   "codegrip": "M487JIDAE",
+   "necto": [
+    "BOARD_NUMAKER_PFM_M487"
+   ]
+  },
+  {
+   "mikrosdk": "board_numaker_m3351ki",
+   "name": "NuMaker M3351KI",
+   "kind": "zephyr",
+   "vendor": "nuvoton",
+   "zephyr": "numaker_m3351ki",
+   "mcu": "M3351KICAE",
+   "codegrip": "M3351KICAE",
+   "necto": [
+    "BOARD_NUMAKER_M3351KI"
+   ]
+  },
+  {
+   "mikrosdk": "board_numaker_m3334ki",
+   "name": "NuMaker M3334KI",
+   "kind": "zephyr",
+   "vendor": "nuvoton",
+   "zephyr": "numaker_m3334ki",
+   "mcu": "M3334KIGAE",
+   "codegrip": "M3334KIGAE",
+   "necto": [
+    "BOARD_NUMAKER_M3334KI"
+   ]
+  },
+  {
+   "mikrosdk": "board_frdm_mcxa153",
+   "name": "FRDM-MCXA153 Development Board",
+   "kind": "zephyr",
+   "vendor": "nxp",
+   "zephyr": "frdm_mcxa153",
+   "mcu": "MCXA153VLH",
+   "codegrip": "MCXA153VLH",
+   "necto": [
+    "BOARD_FRDM_MCXA153"
+   ]
+  },
+  {
+   "mikrosdk": "board_frdm_mcxa156",
+   "name": "FRDM-MCXA156 Development Board",
+   "kind": "zephyr",
+   "vendor": "nxp",
+   "zephyr": "frdm_mcxa156",
+   "mcu": "MCXA156VLL",
+   "codegrip": "MCXA156VLL",
+   "necto": [
+    "BOARD_FRDM_MCXA156"
+   ]
+  },
+  {
+   "mikrosdk": "board_frdm_mcxa266",
+   "name": "FRDM-MCXA266 Development Board",
+   "kind": "zephyr",
+   "vendor": "nxp",
+   "zephyr": "frdm_mcxa266",
+   "mcu": "MCXA266VLQ",
+   "codegrip": "MCXA266VLQ",
+   "necto": [
+    "BOARD_FRDM_MCXA266"
+   ]
+  },
+  {
+   "mikrosdk": "board_frdm_mcxa344",
+   "name": "FRDM-MCXA344 Development Board",
+   "kind": "zephyr",
+   "vendor": "nxp",
+   "zephyr": "frdm_mcxa344",
+   "mcu": "MCXA344VLL",
+   "codegrip": "MCXA344VLL",
+   "necto": [
+    "BOARD_FRDM_MCXA344"
+   ]
+  },
+  {
+   "mikrosdk": "board_frdm_mcxa346",
+   "name": "FRDM-MCXA346 Development Board",
+   "kind": "zephyr",
+   "vendor": "nxp",
+   "zephyr": "frdm_mcxa346",
+   "mcu": "MCXA346VLQ",
+   "codegrip": "MCXA346VLQ",
+   "necto": [
+    "BOARD_FRDM_MCXA346"
+   ]
+  },
+  {
+   "mikrosdk": "board_frdm_mcxa366",
+   "name": "FRDM-MCXA366 Development Board",
+   "kind": "zephyr",
+   "vendor": "nxp",
+   "zephyr": "frdm_mcxa366",
+   "mcu": "MCXA366VLQ",
+   "codegrip": "MCXA366VLQ",
+   "necto": [
+    "BOARD_FRDM_MCXA366"
+   ]
+  },
+  {
+   "mikrosdk": "board_frdm_mcxa577",
+   "name": "FRDM-MCXA577 Development Board",
+   "kind": "zephyr",
+   "vendor": "nxp",
+   "zephyr": "frdm_mcxa577",
+   "mcu": "MCXA577VPN",
+   "codegrip": "MCXA577VPN",
+   "necto": [
+    "BOARD_FRDM_MCXA577"
+   ]
   }
  ]
 }

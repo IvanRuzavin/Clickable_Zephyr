@@ -19,6 +19,7 @@ manifest:
         name-allowlist:
           - cmsis
           - cmsis_6
+          - picolibc      # C library, built from source: lets NECTO's GCCs build Zephyr
           - hal_stm32
           - hal_renesas   # RA, RX
           - hal_silabs    # EFR32 / EFM32 explorer kits
@@ -26,6 +27,9 @@ manifest:
           - hal_nuvoton   # NuMaker
           - hal_microchip # PIC32C, SAM E54
           - hal_atmel     # SAM E70
+          - hal_gigadevice # GD32 (ARM and RISC-V GD32VF103)
+          - hal_ti        # MSPM0 LaunchPads
+          - hal_adi       # MAX32690
           - segger        # SEGGER RTT console/logging backend
 
   self:

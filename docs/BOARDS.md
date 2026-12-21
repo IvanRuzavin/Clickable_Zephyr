@@ -112,6 +112,161 @@ Missing functions are listed by `python scripts/gen_boards.py --report`. On Zeph
 | Mikromedia 7 Resistive |  | MCU card board: needs one Zephyr board per card |
 | Mikromedia 7 Resistive FPI with frame |  | MCU card board: needs one Zephyr board per card |
 
+## Zephyr board without mikroBUS mapping (148)
+
+NECTO boards that Zephyr supports as they are (`scripts/boards/match_necto.py`). Zephyr samples and your own apps build for them; Click drivers have no mikroBUS socket to map to.
+
+| Board | `west build -b` | MCU |
+|---|---|---|
+| Nucleo 144 with STM32F413ZH MCU | `nucleo_f413zh` | STM32F413ZH |
+| Nucleo 144 with STM32F446ZE MCU | `nucleo_f446ze` | STM32F446ZE |
+| Nucleo 144 with STM32H743ZI MCU | `nucleo_h743zi` | STM32H743ZI |
+| Nucleo 144 with STM32F722ZE MCU | `nucleo_f722ze` | STM32F722ZE |
+| Discovery kit with STM32F303VC MCU | `stm32f3_disco` | STM32F303VC |
+| Discovery kit with STM32F407VG MCU | `stm32f4_disco` | STM32F407VG |
+| Nucleo 64 with STM32F401RE MCU | `nucleo_f401re` | STM32F401RE |
+| Nucleo 64 with STM32L433RC-P MCU | `nucleo_l433rc_p` | STM32L433RC |
+| Nucleo 64 with STM32L073RZ MCU | `nucleo_l073rz` | STM32L073RZ |
+| Nucleo 64 with STM32L476RG MCU | `nucleo_l476rg` | STM32L476RG |
+| Nucleo 64 with STM32F070RB MCU | `nucleo_f070rb` | STM32F070RB |
+| Nucleo 64 with STM32F091RC MCU | `nucleo_f091rc` | STM32F091RC |
+| Nucleo 64 with STM32F030R8 MCU | `nucleo_f030r8` | STM32F030R8 |
+| Nucleo 144 with STM32L496ZG MCU | `nucleo_l496zg` | STM32L496ZG |
+| Nucleo 144 with STM32L4R5ZI MCU | `nucleo_l4r5zi` | STM32L4R5ZI |
+| Nucleo 144 with STM32F412ZG MCU | `nucleo_f412zg` | STM32F412ZG |
+| STM32 Nucleo-144 development board with STM32F207ZG MCU | `nucleo_f207zg` | STM32F207ZG |
+| Nucleo 144 with STM32F439ZI MCU | `nucleo_f439zi` | STM32F439ZI |
+| Nucleo 144 with STM32F429ZI MCU | `nucleo_f429zi` | STM32F429ZI |
+| Nucleo 144 with STM32F746ZG MCU | `nucleo_f746zg` | STM32F746ZG |
+| Nucleo 144 with STM32F756ZG MCU | `nucleo_f756zg` | STM32F756ZG |
+| Nucleo 144 with STM32F767ZI MCU | `nucleo_f767zi` | STM32F767ZI |
+| Nucleo 144 with STM32H723ZG MCU | `nucleo_h723zg` | STM32H723ZG |
+| Nucleo 32 with STM32F031K6 MCU | `nucleo_f031k6` | STM32F031K6 |
+| Nucleo 144 with STM32L4A6ZG MCU | `nucleo_l4a6zg` | STM32L4A6ZG |
+| Nucleo 32 with STM32F303K8 MCU | `nucleo_f303k8` | STM32F303K8 |
+| Nucleo 32 with STM32F042K6 MCU | `nucleo_f042k6` | STM32F042K6 |
+| Nucleo 32 with STM32G431KB MCU | `nucleo_g431kb` | STM32G431KB |
+| Nucleo 32 with STM32G031K8 MCU | `nucleo_g031k8` | STM32G031K8 |
+| Nucleo 32 with STM32L011K4 MCU | `nucleo_l011k4` | STM32L011K4 |
+| Nucleo 32 with STM32L031K6 MCU | `nucleo_l031k6` | STM32L031K6 |
+| Nucleo 32 with STM32L432KC MCU | `nucleo_l432kc` | STM32L432KC |
+| Nucleo 64 with STM32G491RE MCU | `nucleo_g491re` | STM32G491RE |
+| Nucleo 64 with STM32C031C6 MCU | `nucleo_c031c6` | STM32C031C6 |
+| Nucleo 64 with STM32F072RB MCU | `nucleo_f072rb` | STM32F072RB |
+| Nucleo 64 with STM32F302R8 MCU | `nucleo_f302r8` | STM32F302R8 |
+| Nucleo 64 with STM32F103RB MCU | `nucleo_f103rb` | STM32F103RB |
+| Nucleo 64 with STM32F334R8 MCU | `nucleo_f334r8` | STM32F334R8 |
+| Nucleo 64 with STM32F303RE MCU | `nucleo_f303re` | STM32F303RE |
+| Nucleo 64 with STM32F410RB MCU | `nucleo_f410rb` | STM32F410RB |
+| Nucleo 64 with STM32F411RE MCU | `nucleo_f411re` | STM32F411RE |
+| Nucleo 64 with STM32F446RE MCU | `nucleo_f446re` | STM32F446RE |
+| Nucleo 64 with STM32G070RB MCU | `nucleo_g070rb` | STM32G070RB |
+| Nucleo 64 with STM32G0B1RE MCU | `nucleo_g0b1re` | STM32G0B1RE |
+| Nucleo 64 with STM32G071RB MCU | `nucleo_g071rb` | STM32G071RB |
+| Nucleo 64 with STM32G431RB MCU | `nucleo_g431rb` | STM32G431RB |
+| Nucleo 64 with STM32G474RE MCU | `nucleo_g474re` | STM32G474RE |
+| Nucleo 64 with STM32L152RE MCU | `nucleo_l152re` | STM32L152RE |
+| Nucleo 64 with STM32L053R8 MCU | `nucleo_l053r8` | STM32L053R8 |
+| Nucleo 64 with STM32L452RE MCU | `nucleo_l452re` | STM32L452RE |
+| Discovery kit with STM32C011F6 MCU | `stm32c0116_dk` | STM32C011F6 |
+| Discovery kit with STM32F051R8 MCU | `stm32f0_disco` | STM32F051R8 |
+| Discovery kit with STM32F469NI MCU | `stm32f469i_disco` | STM32F469NI |
+| Discovery kit with STM32F746NG MCU | `stm32f746g_disco` | STM32F746NG |
+| Discovery kit with STM32F429ZI MCU | `stm32f429i_disc1` | STM32F429ZI |
+| Discovery kit with STM32H750XB MCU | `stm32h750b_dk` | STM32H750XB |
+| Discovery kit with STM32F072RB MCU | `stm32f072b_disco` | STM32F072RB |
+| Discovery kit with STM32F100RB MCU | `stm32vl_disco` | STM32F100RB |
+| Discovery kit with STM32F411VE MCU | `stm32f411e_disco` | STM32F411VE |
+| Discovery kit with STM32F412ZG MCU | `stm32f412g_disco` | STM32F412ZG |
+| Discovery kit with STM32F413ZH MCU | `stm32f413h_disco` | STM32F413ZH |
+| Discovery kit with STM32F769NI MCU | `stm32f769i_disco` | STM32F769NI |
+| Discovery kit with STM32F723IE MCU | `stm32f723e_disco` | STM32F723IE |
+| Discovery kit with STM32G031J6 MCU | `stm32g0316_disco` | STM32G031J6 |
+| Discovery kit with STM32L152RC MCU | `stm32l152c_disco` | STM32L152RC |
+| Discovery kit with STM32L476VG MCU | `stm32l476g_disco` | STM32L476VG |
+| Discovery kit with STM32L475VG MCU | `disco_l475_iot1` | STM32L475VG |
+| Discovery kit with STM32L496AG MCU | `stm32l496g_disco` | STM32L496AG |
+| Evaluation board with STM32F072VB MCU | `stm32f072_eval` | STM32F072VB |
+| Evaluation board with STM32G081RB MCU | `stm32g081b_eval` | STM32G081RB |
+| Nucleo 64 with STM32L412RB MCU | `nucleo_l412rb_p` | STM32L412RB |
+| GigaDevice GD32VF103 Eval Board | `gd32vf103v_eval` | GD32VF103VBT6 |
+| Nucleo 144 with STM32H753ZI MCU | `nucleo_h753zi` | STM32H753ZI |
+| Evaluation Kit for RA4M1 MCU Group | `ek_ra4m1` | R7FA4M1AB3CFP |
+| Nucleo 144 with STM32H755ZI MCU | `nucleo_h755zi_q/stm32h755xx/m7` | STM32H755ZI |
+| Arduino UNO R4 Minima | `arduino_uno_r4@minima` | R7FA4M1AB3CFM |
+| Nucleo 144 with STM32H563ZIT6 MCU | `nucleo_h563zi` | STM32H563ZI |
+| Nucleo 64 with STM32H503RB MCU | `nucleo_h503rb` | STM32H503RB |
+| Nucleo 144 with STM32L552ZE MCU | `nucleo_l552ze_q` | STM32L552ZE |
+| Nucleo 144 with STM32U5A5ZJ MCU | `nucleo_u5a5zj_q` | STM32U5A5ZJ |
+| Nucleo 64 with STM32U545RE MCU | `nucleo_u545re_q` | STM32U545RE |
+| Discovery kit with STM32F750N8 MCU | `stm32f7508_dk` | STM32F750N8 |
+| Nucleo 144 with STM32H745ZI MCU | `nucleo_h745zi_q/stm32h745xx/m7` | STM32H745ZI |
+| Discovery kit with STM32H735IG MCU | `stm32h735g_disco` | STM32H735IG |
+| Discovery kit with STM32L562QE MCU | `stm32l562e_dk` | STM32L562QE |
+| Evaluation board with STM32H757XI MCU | `stm32h757i_eval/stm32h757xx/m7` | STM32H757XI |
+| Discovery kit with STM32H745XI MCU | `stm32h745i_disco/stm32h745xx/m7` | STM32H745XI |
+| Discovery kit with STM32H747XI MCU | `stm32h747i_disco/stm32h747xx/m7` | STM32H747XI |
+| Discovery kit with STM32U5A9NJ MCU | `stm32u5a9j_dk` | STM32U5A9NJ |
+| Discovery kit with STM32H573IIK3Q MCU | `stm32h573i_dk` | STM32H573II |
+| MSPM0G3507 LaunchPad development kit | `lp_mspm0g3507` | MSPM0G3507 |
+| MSPM0L2228 LaunchPad development kit | `lp_mspm0l2228` | MSPM0L2228 |
+| SAMC21N XPLAINED PRO EVALUATION KIT | `samc21n_xpro` | ATSAMC21N18A |
+| SAM E54 XPLAINED PRO EVALUATION KIT | `same54_xpro` | ATSAME54P20A |
+| SAM D21 XPLAINED PRO EVALUATION KIT | `samd21_xpro` | ATSAMD21J18A |
+| SAM R21 XPLAINED PRO EVALUATION KIT | `samr21_xpro` | ATSAMR21G18A |
+| SAM L21 XPLAINED PRO EVALUATION KIT | `saml21_xpro` | ATSAML21J18B |
+| SAM D20 XPLAINED PRO EVALUATION KIT | `samd20_xpro` | ATSAMD20J18A |
+| Renesas Flexible Motor Control CPU Board for RA4T1 MCU Group | `mck_ra4t1` | R7FA4T1BB3CFM |
+| Fast Prototyping Board for RA6E1 MCU Group | `fpb_ra6e1` | R7FA6E10F2CFP |
+| Renesas Flexible Motor Control CPU Board for RA8T1 MCU Group | `mck_ra8t1` | R7FA8T1AHECBD |
+| Evaluation Kit for RA6M2 MCU Group | `ek_ra6m2` | R7FA6M2AF3CFB |
+| Fast Prototyping Board for RA4E1 MCU Group | `fpb_ra4e1` | R7FA4E10D2CFM |
+| RA0E1 Fast Prototyping Board | `fpb_ra0e1` | R7FA0E1073CFJ |
+| Fast Prototyping Board for RA6E2 MCU Group | `fpb_ra6e2` | R7FA6E2BB3CFM |
+| Renesas Flexible Motor Control CPU Board for RA8T2 MCU Group | `mck_ra8t2/r7ka8t2lflcac/cm85` | R7KA8T2LFLCAC |
+| Fast Prototyping Board for RA8E1 MCU Group | `fpb_ra8e1` | R7FA8E1AFDCFB |
+| Evaluation Kit for RA4W1 MCU Group | `ek_ra4w1` | R7FA4W1AD2CNG |
+| Evaluation Kit for RA6M1 MCU Group | `ek_ra6m1` | R7FA6M1AD3CFP |
+| Evaluation Kit for RA2A1 MCU Group | `ek_ra2a1` | R7FA2A1AB3CFM |
+| Capacitive Touch Evaluation System for RA2L1 | `rssk_ra2l1` | R7FA2L1AB2DFP |
+| GigaDevice GD32E507Z Eval Board | `gd32e507z_eval` | GD32E507ZET6 |
+| GigaDevice GD32350R Eval Board | `gd32f350r_eval` | GD32F350RBT6 |
+| GigaDevice GD32L233R Eval Board | `gd32l233r_eval` | GD32L233RCT6 |
+| GigaDevice GD32VF103C Start Board | `gd32vf103c_starter` | GD32VF103CBT6 |
+| GigaDevice GD32E103V Eval Board | `gd32e103v_eval` | GD32E103VBT6 |
+| GigaDevice GD32407V Start Board | `gd32f407v_start` | GD32F407VKT6 |
+| GigaDevice GD32E507V Start Board | `gd32e507v_start` | GD32E507VET6 |
+| GigaDevice GD32F470I Eval Board | `gd32f470i_eval` | GD32F470IKH6 |
+| GigaDevice GD32403Z Eval Board | `gd32f403z_eval` | GD32F403ZET6 |
+| GigaDevice GD32450Z Eval Board | `gd32f450z_eval` | GD32F450ZKT6 |
+| GigaDevice GD32450V Start Board | `gd32f450v_start` | GD32F450VKT6 |
+| AI Kit Development Platform with RA8D1 | `aik_ra8d1` | R7FA8D1BHECBD |
+| LPCXpresso55S36 Development Board | `lpcxpresso55s36` | LPC55S36JBD100 |
+| EFM32WG Starter Kit | `efm32wg_stk3800` | EFM32WG990F256 |
+| LPCXpresso54114 board | `lpcxpresso54114/lpc54114/m4` | LPC54114J256BD64 |
+| EFM32GG11 Starter Kit | `slstk3701a` | EFM32GG11B820F2048GL192 |
+| LPCXpresso55S16 Development Board | `lpcxpresso55s16` | LPC55S16JBD100 |
+| LPCXpresso55S28 Development Board | `lpcxpresso55s28` | LPC55S28JBD100 |
+| EFM32 PG1 Starter Kit | `slstk3401a` | EFM32PG1B200F256GM48 |
+| LPCXpresso55S69 Development Board | `lpcxpresso55s69/lpc55s69/cpu0` | LPC55S69JBD100 |
+| LPCXpresso Board for LPC11U68 | `lpcxpresso11u68` | LPC11U68JBD100 |
+| EFM32PG12 Starter Kit | `slstk3402a/efm32pg12b500f1024gl125` | EFM32PG12B500F1024GL125 |
+| EFM32HG Starter Kit | `slstk3400a` | EFM32HG322F64 |
+| LPCXpresso54628 Development Board | `lpcxpresso54628` | LPC54628J512ET180 |
+| MAX32690 Evaluation Kit | `max32690evkit/max32690/m4` | MAX32690 |
+| NuMaker GestureAI M55M1 | `numaker_gai_m55m1` | M55M1R2LJAE |
+| NuMaker M2L31KI | `numaker_m2l31ki` | M2L31KIDAE |
+| NuMaker PFM M487 | `numaker_pfm_m487` | M487JIDAE |
+| NuMaker M3351KI | `numaker_m3351ki` | M3351KICAE |
+| NuMaker M3334KI | `numaker_m3334ki` | M3334KIGAE |
+| FRDM-MCXA153 Development Board | `frdm_mcxa153` | MCXA153VLH |
+| FRDM-MCXA156 Development Board | `frdm_mcxa156` | MCXA156VLL |
+| FRDM-MCXA266 Development Board | `frdm_mcxa266` | MCXA266VLQ |
+| FRDM-MCXA344 Development Board | `frdm_mcxa344` | MCXA344VLL |
+| FRDM-MCXA346 Development Board | `frdm_mcxa346` | MCXA346VLQ |
+| FRDM-MCXA366 Development Board | `frdm_mcxa366` | MCXA366VLQ |
+| FRDM-MCXA577 Development Board | `frdm_mcxa577` | MCXA577VPN |
+
 ## Not possible (67)
 
 | Board | MCU | Reason |

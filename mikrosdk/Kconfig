@@ -28,7 +28,8 @@ config MIKROSDK_I2C
 config MIKROSDK_UART
 	bool "UART support"
 	default y
-	select SERIAL
+	# Needs an interrupt-driven UART driver (not every SoC's serial driver has one).
+	depends on SERIAL && SERIAL_SUPPORT_INTERRUPT
 	select UART_INTERRUPT_DRIVEN
 	select UART_USE_RUNTIME_CONFIGURE
 

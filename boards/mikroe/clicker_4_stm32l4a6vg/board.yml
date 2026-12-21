@@ -1,0 +1,6 @@
+board:
+  name: mikroe_clicker_4_stm32l4a6vg
+  full_name: CLICKER 4 for STM32L4A6VG
+  vendor: mikroe
+  socs:
+    - name: stm32l4a6xx

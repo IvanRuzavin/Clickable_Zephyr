@@ -44,9 +44,15 @@ function(mikrosdk_click name)
     -Wno-unused-variable -Wno-unused-but-set-variable
     -Wno-error=incompatible-pointer-types -Wno-error=int-conversion)
   target_link_libraries(app PRIVATE click_${name})
+  # Zephyr's generated headers (devicetree, heap_constants.h, ...) must exist before the
+  # library compiles; a plain add_library() does not wait for them on its own.
+  add_dependencies(click_${name} zephyr_generated_headers)
 
   if(ARG_EXAMPLE)
     target_sources(app PRIVATE ${root}/example/main.c)
+    # The example is NECTO-era code too: same relaxed checks as the library.
+    set_source_files_properties(${root}/example/main.c PROPERTIES COMPILE_OPTIONS
+      "-Wno-error=incompatible-pointer-types;-Wno-error=int-conversion")
   endif()
   message(STATUS "mikroSDK: click '${name}' from ${root}")
 endfunction()

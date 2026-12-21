@@ -1,0 +1,6 @@
+board:
+  name: mikroe_flowpaw
+  full_name: FlowPaw Kit
+  vendor: mikroe
+  socs:
+    - name: stm32f407xx

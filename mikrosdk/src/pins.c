@@ -7,15 +7,13 @@
 	COND_CODE_1(DT_NODE_HAS_STATUS_OKAY(DT_NODELABEL(label)), \
 		    (DEVICE_DT_GET(DT_NODELABEL(label))), (NULL))
 
-/* Port index order matches GPIO_PORT_A..K in pin_names.h (STM32 naming). */
-static const struct device *const ports[] = {
-	PORT_DEV(gpioa), PORT_DEV(gpiob), PORT_DEV(gpioc), PORT_DEV(gpiod),
-	PORT_DEV(gpioe), PORT_DEV(gpiof), PORT_DEV(gpiog), PORT_DEV(gpioh),
-	PORT_DEV(gpioi), PORT_DEV(gpioj), PORT_DEV(gpiok),
-};
+#define PORT_ENTRY(label) PORT_DEV(label),
+
+/* Port index order comes from the board's mikrosdk_pins.h. */
+static const struct device *const ports[] = { MIKROSDK_GPIO_PORTS(PORT_ENTRY) };
 
 /* Which pins mikrosdk_pin_drive() has configured as outputs already. */
-static uint16_t driven[ARRAY_SIZE(ports)];
+static uint32_t driven[ARRAY_SIZE(ports)];
 
 int mikrosdk_pin_resolve(pin_name_t name, const struct device **port, uint8_t *pin)
 {

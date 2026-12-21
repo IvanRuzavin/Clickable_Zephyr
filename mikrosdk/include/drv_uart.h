@@ -3,6 +3,17 @@
 #define _DRV_UART_H_
 
 #include "drv_name.h"
+/* Pull in the vendor HAL headers now, so the renames below cannot touch them. */
+#include <zephyr/kernel.h>
+
+#ifdef BSP_OVERRIDE_UART_DATA_BITS_T
+/* Renesas FSP (RA4C1, RA4L1, ...) declares its own UART_DATA_BITS_x enumerators. */
+#define UART_DATA_BITS_7       MIKROSDK_UART_DATA_BITS_7
+#define UART_DATA_BITS_8       MIKROSDK_UART_DATA_BITS_8
+#define UART_DATA_BITS_9       MIKROSDK_UART_DATA_BITS_9
+#define UART_DATA_BITS_DEFAULT MIKROSDK_UART_DATA_BITS_DEFAULT
+#define uart_data_bits_t       mikrosdk_uart_data_bits_t
+#endif
 
 #ifdef __cplusplus
 extern "C" {

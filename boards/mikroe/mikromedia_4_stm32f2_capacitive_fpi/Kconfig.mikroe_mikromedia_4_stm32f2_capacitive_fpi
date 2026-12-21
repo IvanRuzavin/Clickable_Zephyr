@@ -1,0 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
+
+config BOARD_MIKROE_MIKROMEDIA_4_STM32F2_CAPACITIVE_FPI
+	select SOC_STM32F207XX

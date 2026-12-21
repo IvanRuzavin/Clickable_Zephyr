@@ -4,8 +4,9 @@
   west codegrip                       # build/ -> zephyr.hex, auto-detect CODEGRIP
   west codegrip -d build/ips          # another build directory
   west codegrip --serial ME2020...    # pick a specific CODEGRIP
-  west codegrip --mcu STM32F407VG     # override the MCU name
+  west codegrip --target STM32F407VG     # override the MCU name
 """
+import json
 import os
 import re
 import shutil
@@ -15,11 +16,9 @@ from pathlib import Path
 
 from west.commands import WestCommand
 
-# Zephyr board -> CODEGRIP MCU name
-BOARD_MCU = {
-    "mikroe_clicker_4_stm32f407vg": "STM32F407VG",
-    "mikroe_clicker_2": "STM32F407VG",
-}
+# Zephyr board -> MCU name CODEGRIP knows. Written by scripts/gen_boards.py.
+_TARGETS = Path(__file__).with_name("codegrip_targets.json")
+BOARD_MCU = json.loads(_TARGETS.read_text()) if _TARGETS.exists() else {}
 
 CANDIDATES = [
     Path.home() / "CODEGRIP/CODEGRIP_Suite/bin/CodegripCmd",
@@ -47,7 +46,7 @@ class Codegrip(WestCommand):
         p = parser_adder.add_parser(self.name, help=self.help, description=self.description)
         p.add_argument("-d", "--build-dir", default="build", help="Zephyr build directory")
         p.add_argument("--serial", help="CODEGRIP serial number (default: first one found)")
-        p.add_argument("--mcu", help="MCU name as CODEGRIP knows it, e.g. STM32F407VG")
+        p.add_argument("--target", help="MCU name as CODEGRIP knows it, e.g. STM32F407VG")
         p.add_argument("--cli", help="path to CodegripCmd")
         p.add_argument("--no-verify", action="store_true", help="skip verification")
         return p
@@ -62,14 +61,14 @@ class Codegrip(WestCommand):
         if not hexfile.exists():
             self.die(f"{hexfile} not found. Run `west build` first.")
 
-        mcu = args.mcu
+        mcu = args.target
         if not mcu:
             cache = (build / "CMakeCache.txt").read_text(errors="ignore")
             m = re.search(r"^BOARD:STRING=([^/\n]+)", cache, re.M)
             board = m.group(1) if m else ""
             mcu = BOARD_MCU.get(board)
             if not mcu:
-                self.die(f"Unknown MCU for board '{board}'. Pass --mcu.")
+                self.die(f"Unknown MCU for board '{board}'. Pass --target.")
 
         serial = args.serial
         if not serial:
@@ -80,7 +79,7 @@ class Codegrip(WestCommand):
             serial = serials[0]
             self.inf(f"Using CODEGRIP {serial}")
 
-        cmd = [cli, "--comm", "USB", "--serialNo", serial, "--mcu", mcu, "--protocol", "SWD",
+        cmd = [cli, "--comm", "USB", "--serialNo", serial, "--target", mcu, "--protocol", "SWD",
                "program", str(hexfile.resolve())]
         if not args.no_verify:
             cmd.append("--verify")

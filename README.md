@@ -23,7 +23,11 @@ mikroSDK API is a thin translation layer on top. A sample of 17 clicks
 (I2C, SPI, UART and ADC) builds unmodified. About 1,500 of the 2,025 clicks
 use only the APIs implemented so far.
 
-**Supported boards:** `mikroe_clicker_4_stm32f407vg` (Clicker 4 for STM32F407VG)
+**Supported boards:** 58 MIKROE and vendor boards with mikroBUS (Clicker 4, Clicker 2,
+mikromedia, Quail, FlowPaw, Renesas EK-RA/EK-RX, Silicon Labs explorer kits, Microchip
+Curiosity Ultra, NXP, Nuvoton…). The full list, with what works on each, is in
+**[docs/BOARDS.md](docs/BOARDS.md)**. They are generated from mikroSDK 2.0 by
+`scripts/gen_boards.py`.
 
 **Verified on hardware (2026-12-07):** Clicker 4 for STM32F407VG with IPS Display 2 Click
 (mikroBUS 1) and USB UART click (mikroBUS 4, console). The official, unmodified click example
@@ -70,7 +74,8 @@ It runs these steps. Each one is safe to re-run:
 2. creates a Python virtual environment in `.venv/`
 3. installs `west`
 4. makes this repository a west workspace (`.west/config`)
-5. `west update`: clones Zephyr v4.5.0 and only the needed modules into `deps/`
+5. `west update`: clones Zephyr v4.5.0 and only the HALs of the supported boards' MCU vendors
+   (ST, Renesas, Silicon Labs, NXP, Nuvoton, Microchip; about 4 GB) into `deps/`
 6. installs Zephyr's Python requirements
 7. installs the Zephyr SDK (ARM toolchain only, ~100 MB)
 8. registers Zephyr with CMake
@@ -85,16 +90,18 @@ source .venv/bin/activate        # Linux/macOS
 ```
 Clickable_Zephyr/            ← git repo AND west workspace root
 ├── west.yml                 ← Zephyr version + modules
-├── boards/mikroe/clicker_4_stm32f407vg/   ← Zephyr board definition
+├── boards/mikroe/<board>/   ← Zephyr board definitions (Clicker 4, mikromedia, …)
 ├── mikrosdk/                ← mikroSDK 2.0 API implemented on Zephyr
 │   ├── include/             ← drv_*.h, log.h, delays.h, … (same names as mikroSDK)
 │   ├── src/                 ← implementations on Zephyr drivers
-│   └── boards/<board>/      ← board.h (mikroBUS pins) + peripheral map
+│   └── boards/<board>/      ← board.h (mikroBUS pins), peripheral map, pin names
+├── snippets/mikrosdk/       ← turns on mikroBUS peripherals Zephyr's own boards leave off
 ├── samples/
 │   ├── hello_world/         ← printk + LED chaser
 │   ├── zephyr_tour/         ← threads, msgq, timer, logging, shell, tracing
 │   └── click_example/       ← builds ANY click's official example
-├── scripts/                 ← setup, fetch_click, `west codegrip`
+├── scripts/                 ← setup, fetch_click, `west codegrip`, gen_boards.py
+│   └── boards/boards.json   ← every mikroSDK board with mikroBUS → Zephyr board
 ├── clicks/                  ← (git-ignored) click sources fetched on demand
 └── deps/                    ← (git-ignored) zephyr + modules
 ```
@@ -227,20 +234,42 @@ If you already have a local clone of `mikrosdk_click_v2`, set
 
 ---
 
-## 6. Adding another board
+## 6. Boards
 
-1. **Zephyr board**: copy `boards/mikroe/clicker_4_stm32f407vg`, then change the SoC,
-   clocks and pinctrl. Enable every SPI/I2C/UART/ADC the mikroBUS sockets use.
-   If Zephyr already supports the board, skip this step.
-2. **mikroSDK mapping**: add `mikrosdk/boards/<zephyr board name>/`:
-   - `board.h`: copy it from mikroSDK (`bsp/board/include/boards/<board>/board.h`)
-   - `mikrosdk_board_map.h`: which devicetree node serves which pins
-     (`X(GPIO_PA5, spi1)` = "SCK on PA5 → spi1")
-3. Add the MCU to `BOARD_MCU` in `scripts/west_commands/codegrip.py` for CODEGRIP flashing.
+[docs/BOARDS.md](docs/BOARDS.md) lists all 161 mikroSDK boards that have mikroBUS: the 58
+that work here, the ones that could and the ones Zephyr cannot run (8/16-bit PIC, dsPIC,
+PIC32MX/MZ, AVR, …). Any of the 58 builds the same way:
+```bash
+west build -b mikroe_mikromedia_5_stm32f7_capacitive_fpi samples/click_example -p -- -DCLICK=temphum5
+west build -b ek_ra6m4 samples/click_example -p -- -DCLICK=temphum5
+```
 
-Pin names (`GPIO_PA0`…`GPIO_PK15`) are encoded as `port × 16 + pin` and resolve to
-Zephyr's `gpioa`…`gpiok` nodes. That fits STM32 today; other vendors need a different
-port table in `mikrosdk/src/pins.c`.
+There are three kinds of board:
+- **Generated** (`boards/mikroe/…`, STM32 Clicker 4 / mikromedia / FlowPaw): full Zephyr
+  boards. The mikroBUS SPI, I2C, UART and ADC are chosen from ST's pin tables. The clock runs
+  from the internal oscillator, so the crystal does not matter. They build, but have not been
+  run on hardware yet.
+- **Zephyr's own boards** (EK-RA, explorer kits, Curiosity Ultra, `mikroe_clicker_2`, …):
+  only the mikroSDK mapping is added. Some leave the mikroBUS peripherals switched off. The
+  `mikrosdk` snippet switches them on; `samples/click_example` adds it by itself. **In your
+  own app, build with `-S mikrosdk`** (or add `list(APPEND SNIPPET mikrosdk)` before
+  `find_package(Zephyr)`). Pins the board gives no peripheral still work as GPIO.
+- **Hand-written**: `mikroe_clicker_4_stm32f407vg`, the board tested on hardware.
+
+RX boards (EK-RX74M/N) need the RX toolchain: `python scripts/setup.py --toolchains
+arm-zephyr-eabi rx-zephyr-elf`.
+
+### Regenerating / adding a board
+1. Add the board to `scripts/boards/boards.json`: mikroSDK folder name, Zephyr board name,
+   `kind` (`generated` for a new STM32 board, `upstream` for a Zephyr board) and MCU.
+2. `python scripts/gen_boards.py --mikrosdk <path to mikrosdk_v2>`. It writes the board,
+   `mikrosdk/boards/<board>/` (`board.h`, `mikrosdk_board_map.h`, `mikrosdk_pins.h`), the
+   snippet overlay, `docs/BOARDS.md` and the CODEGRIP target list.
+   `--report` prints what each socket maps to, and what is missing, without writing anything.
+
+Pin names follow the MCU vendor (`GPIO_PA5`, `GPIO_P205`, `GPIO_P0_16`, …). Every board
+encodes them as `port × 32 + pin`. `mikrosdk_pins.h` lists the Zephyr GPIO controllers in
+port order.
 
 ---
 
@@ -259,6 +288,7 @@ port table in `mikrosdk/src/pins.c`.
 | `drv_one_wire`, `drv_port`, CAN | ⏳ |
 
 Other ideas:
-- Generate `board.h` and the board maps for all MIKROE boards from the mikroSDK BSP
+- Boards with MCU cards (Fusion v8, UNI-DS v8, Clicker UNI, mikromedia 7): one Zephyr board per card
+- Kinetis, SAMD21, NuMaker IoT and RA4M2 Clicker 4: generated boards (pin tables per vendor)
 - CI that builds every click example against every board
 - Upstream the Clicker 4 board to Zephyr

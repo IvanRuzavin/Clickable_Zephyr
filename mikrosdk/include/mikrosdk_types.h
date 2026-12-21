@@ -27,8 +27,11 @@ typedef enum {
 #define HAL_PIN_NC  ((hal_pin_name_t)0xFFFF)
 #define HAL_PORT_NC ((hal_port_name_t)0xFF)
 
-#define MIKROSDK_PIN_PORT(_pin) ((uint8_t)((_pin) / 16U))
-#define MIKROSDK_PIN_NUM(_pin)  ((uint8_t)((_pin) % 16U))
+/* Pin encoding used by every board: port_index * 32 + pin. The port index is the
+ * position of the GPIO controller in the board's MIKROSDK_GPIO_PORTS() list. */
+#define MIKROSDK_PIN(_port, _pin) ((hal_pin_name_t)((_port) * 32U + (_pin)))
+#define MIKROSDK_PIN_PORT(_pin)   ((uint8_t)((_pin) / 32U))
+#define MIKROSDK_PIN_NUM(_pin)    ((uint8_t)((_pin) % 32U))
 
 #include "pin_names.h"
 

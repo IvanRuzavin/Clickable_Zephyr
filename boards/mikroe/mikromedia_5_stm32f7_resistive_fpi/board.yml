@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mikromedia_5_stm32f7_resistive_fpi
+  full_name: Mikromedia 5 for STM32F7 Resistive FPI with frame
+  vendor: mikroe
+  socs:
+    - name: stm32f746xx

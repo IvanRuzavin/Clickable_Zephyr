@@ -1,0 +1,6 @@
+board:
+  name: mikroe_clicker_4_stm32f745vg
+  full_name: CLICKER 4 for STM32F745VG
+  vendor: mikroe
+  socs:
+    - name: stm32f745xx

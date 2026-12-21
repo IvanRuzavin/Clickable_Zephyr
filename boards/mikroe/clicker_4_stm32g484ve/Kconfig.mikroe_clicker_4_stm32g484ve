@@ -1,0 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
+
+config BOARD_MIKROE_CLICKER_4_STM32G484VE
+	select SOC_STM32G484XX

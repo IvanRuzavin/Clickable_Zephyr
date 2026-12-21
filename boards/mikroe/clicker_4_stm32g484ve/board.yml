@@ -1,0 +1,6 @@
+board:
+  name: mikroe_clicker_4_stm32g484ve
+  full_name: CLICKER 4 for STM32G484VE
+  vendor: mikroe
+  socs:
+    - name: stm32g484xx

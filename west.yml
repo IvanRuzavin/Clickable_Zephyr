@@ -14,11 +14,18 @@ manifest:
       path: zephyr
       import:
         path-prefix: deps
-        # Only fetch what STM32 targets need instead of all ~60 HAL modules.
+        # Only the HALs for the MCU vendors of the supported mikroSDK boards
+        # (scripts/boards/boards.json) instead of all ~60 HAL modules.
         name-allowlist:
           - cmsis
           - cmsis_6
           - hal_stm32
+          - hal_renesas   # RA, RX
+          - hal_silabs    # EFR32 / EFM32 explorer kits
+          - hal_nxp       # LPC55, Kinetis
+          - hal_nuvoton   # NuMaker
+          - hal_microchip # PIC32C, SAM E54
+          - hal_atmel     # SAM E70
           - segger        # SEGGER RTT console/logging backend
 
   self:

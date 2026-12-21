@@ -1,0 +1,15 @@
+identifier: mikroe_flowpaw
+name: MIKROE FlowPaw Kit
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 1024
+supported:
+  - gpio
+  - adc
+  - i2c
+  - spi
+  - uart
+vendor: mikroe

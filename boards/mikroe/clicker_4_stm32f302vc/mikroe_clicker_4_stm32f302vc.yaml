@@ -1,0 +1,14 @@
+identifier: mikroe_clicker_4_stm32f302vc
+name: MIKROE CLICKER 4 for STM32F302VC
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 256
+supported:
+  - gpio
+  - adc
+  - spi
+  - uart
+vendor: mikroe

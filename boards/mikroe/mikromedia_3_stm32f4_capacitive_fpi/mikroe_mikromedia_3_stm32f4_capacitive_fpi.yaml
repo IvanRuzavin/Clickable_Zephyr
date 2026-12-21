@@ -1,0 +1,15 @@
+identifier: mikroe_mikromedia_3_stm32f4_capacitive_fpi
+name: MIKROE Mikromedia 3 for STM32F4 Capacitive FPI with frame
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 1024
+supported:
+  - gpio
+  - adc
+  - i2c
+  - spi
+  - uart
+vendor: mikroe

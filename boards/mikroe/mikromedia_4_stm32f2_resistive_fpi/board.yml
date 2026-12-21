@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mikromedia_4_stm32f2_resistive_fpi
+  full_name: Mikromedia 4 for STM32F2 Resistive FPI with frame
+  vendor: mikroe
+  socs:
+    - name: stm32f207xx

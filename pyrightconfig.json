@@ -1,0 +1,9 @@
+{
+  "exclude": [
+    "deps",
+    "build*",
+    "**/node_modules",
+    "**/__pycache__",
+    "**/.*"
+  ]
+}

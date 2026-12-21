@@ -98,7 +98,10 @@ jobs:
         run: |
           sed -i -E "0,/revision: v[0-9.]+/s//revision: v${VERSION}/" west.yml
           grep -n "revision:" west.yml
-          west init -l .
+          # The repository itself is the west workspace (deps/ inside it), as in
+          # a local checkout; `west init -l .` would put it in the parent folder.
+          mkdir -p .west
+          printf '[manifest]\npath = .\nfile = west.yml\n\n[zephyr]\nbase = deps/zephyr\n' > .west/config
           west update --narrow -o=--depth=1
           pip install --quiet -r deps/zephyr/scripts/requirements-base.txt
 
@@ -152,9 +155,14 @@ jobs:
           for v in $(python3 -c "import json;print(' '.join(json.load(open('scripts/release/zephyr_versions.json'))['versions']))"); do
             gh release download "zephyr-v$v" --pattern "zephyr-$v.json" --dir manifests || echo "zephyr-v$v is not published"
           done
-          ls manifests/*.json >/dev/null
+          if ! ls manifests/*.json >/dev/null 2>&1; then
+            echo "::warning::No Zephyr version is published yet; index.json not updated"
+            echo "SKIP_INDEX=1" >> "$GITHUB_ENV"
+            exit 0
+          fi
           python3 scripts/release/make_index.py --out index.json manifests/*.json
       - name: Release zephyr-index
+        if: env.SKIP_INDEX != '1'
         run: |
           gh release view zephyr-index >/dev/null 2>&1 || gh release create zephyr-index \
             --title "Zephyr packages index" \

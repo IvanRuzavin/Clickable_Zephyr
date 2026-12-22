@@ -218,7 +218,39 @@ class Stm32:
                 m = re.fullmatch(rf"(adc\d)_in(\d+)_{s['AN']}", lab)
                 if m:
                     return m.group(1), [lab], int(m.group(2))
+        if kind == "pwm" and s["PWM"]:
+            hits = self.pwm_candidates(s["PWM"])
+            return hits[0] if hits else None
         return None
+
+    # Timers on APB2 (the others are on APB1) and timers with a 32-bit counter.
+    APB2_TIMERS = {1, 8, 9, 10, 11, 15, 16, 17, 20}
+
+    def timer_32bit(self, n):
+        return n == 2 or (n == 5 and self.family != "f3")
+
+    def pwm_candidates(self, suffix):
+        """Timer channels on a pin, best first: (node, [pinctrl label], channel).
+        General-purpose timers before advanced ones (TIM1/TIM8 also drive motor outputs),
+        32-bit ones first, then by number."""
+        hits = []
+        for lab in self.labels:
+            m = re.fullmatch(rf"tim(\d+)_ch(\d)_{suffix}", lab)
+            if m:
+                n = int(m.group(1))
+                hits.append(((n in (1, 8, 20), not self.timer_32bit(n), n),
+                             (f"timers{n}", [lab], int(m.group(2)))))
+        return [h for _, h in sorted(hits)]
+
+    def timer_prescaler(self, n):
+        """st,prescaler for timer n: 0 for 32-bit counters, else an ~8 MHz tick, so a 16-bit
+        timer covers about 122 Hz .. 4 MHz."""
+        if self.timer_32bit(n):
+            return 0
+        _, mhz, ahb, apb1, apb2 = STM32_CLOCKS[self.family]
+        apb = apb2 if n in self.APB2_TIMERS else apb1
+        clk = mhz / ahb / apb * (1 if apb == 1 else 2)
+        return max(0, round(clk / 8) - 1)
 
 
 class Upstream:
@@ -389,14 +421,27 @@ VENDORS = {"stm32": Stm32, **{k: Upstream for k in Upstream.CFG}}
 def plan(vendor, socks):
     """Pick one peripheral per socket function. Returns (nodes, maps, notes)."""
     nodes = {}                      # node -> {"pins": [labels], "kind": k, "adc": [ch]}
-    maps = {"spi": [], "i2c": [], "uart": [], "adc": []}
+    maps = {"spi": [], "i2c": [], "uart": [], "adc": [], "pwm": []}
     notes = []
     per_socket = {}
     for sock in socks:
         i = sock["index"]
         per_socket[i] = {}
-        for kind in ("spi", "i2c", "uart", "adc"):
+        for kind in ("spi", "i2c", "uart", "adc", "pwm"):
             hit = vendor.find(kind, sock)
+            if kind == "pwm" and hit and hasattr(vendor, "pwm_candidates"):
+                # One timer per socket where the pins allow it (a timer has one frequency),
+                # else a free channel of a shared timer; a channel drives one pin only.
+                used = {n for n in nodes if nodes[n]["kind"] == "pwm"}
+                taken = {(e[1], e[2]) for e in maps["pwm"]}
+                cands = [h for h in vendor.pwm_candidates(vendor.suffix(sock["PWM"]))
+                         if (pwm_label(h[0]), h[2]) not in taken]
+                cands.sort(key=lambda h: h[0] in used)
+                hit = cands[0] if cands else None
+                if not hit:
+                    notes.append(f"mikroBUS {i}: PWM={sock['PWM']} only reaches timer channels "
+                                 "another socket already uses; not mapped")
+                    continue
             if not hit:
                 if any(sock[p] for p in KIND_PINS[kind]):
                     notes.append(f"mikroBUS {i}: no {kind.upper()} peripheral on "
@@ -404,12 +449,16 @@ def plan(vendor, socks):
                 continue
             node, labels, extra = hit
             cur = nodes.get(node)
-            if kind == "adc":
+            if kind in ("adc", "pwm"):
                 cur = nodes.setdefault(node, {"pins": [], "kind": kind})
                 for lab in labels:
                     if lab not in cur["pins"]:
                         cur["pins"].append(lab)
-                entry = (sock["AN"], node, extra)
+                if kind == "adc":
+                    entry = (sock["AN"], node, extra)
+                else:
+                    entry = (sock["PWM"], pwm_label(node), extra,
+                             cur["pins"].index(labels[0]))
             else:
                 if cur and cur["pins"] != labels:
                     notes.append(f"mikroBUS {i}: {kind.upper()} pins need {node} on other pins "
@@ -425,7 +474,12 @@ def plan(vendor, socks):
 
 
 KIND_PINS = {"spi": ["SCK", "MISO", "MOSI"], "i2c": ["SCL", "SDA"], "uart": ["TX", "RX"],
-             "adc": ["AN"]}
+             "adc": ["AN"], "pwm": ["PWM"]}
+
+
+def pwm_label(timer_node):
+    """Label the layer's PWM map uses for the pwm child of timersN."""
+    return "mikrosdk_pwm_" + timer_node.replace("timers", "tim")
 KEY_PIN = {"spi": "SCK", "i2c": "SCL", "uart": "TX"}
 
 
@@ -433,16 +487,18 @@ def write_map(dst, title, maps):
     def row(kind, macro):
         items = []
         for e in maps[kind]:
-            items.append(f"X({e[0]}, {e[1]}" + (f", {e[2]})" if len(e) > 2 else ")"))
+            items.append(f"X({e[0]}, {e[1]}" + "".join(f", {x}" for x in e[2:]) + ")")
         return f"#define {macro}(X) " + (" \\\n\t".join(items) if items else "")
     out = [f"/*\n * Which Zephyr peripheral serves a mikroSDK pin, for {title}.\n"
            f" * {GENERATED}.\n *\n"
-           " *   X(<key pin>, <devicetree node label>[, <ADC channel>])\n"
-           " * SPI key = SCK, I2C key = SCL, UART key = TX, ADC key = analog pin.\n"
+           " *   X(<key pin>, <devicetree node label>[, <ADC / timer channel>])\n"
+           " * SPI key = SCK, I2C key = SCL, UART key = TX, ADC key = analog pin,\n"
+           " * PWM key = PWM pin (+ its index in the pwm node's pinctrl-0).\n"
            f" * {HEADER}\n */",
            "#ifndef _MIKROSDK_BOARD_MAP_H_", "#define _MIKROSDK_BOARD_MAP_H_", "",
            row("spi", "MIKROSDK_SPI_MAP"), row("i2c", "MIKROSDK_I2C_MAP"),
-           row("uart", "MIKROSDK_UART_MAP"), row("adc", "MIKROSDK_ADC_MAP"), "", "#endif", ""]
+           row("uart", "MIKROSDK_UART_MAP"), row("adc", "MIKROSDK_ADC_MAP"),
+           row("pwm", "MIKROSDK_PWM_MAP"), "", "#endif", ""]
     dst.write_text("\n".join(out))
 
 
@@ -453,6 +509,15 @@ def write_pins(dst, vendor):
     out += vendor.pin_names_h()
     out += ["", "#endif", ""]
     dst.write_text("\n".join(out))
+
+
+def pwm_block(vendor, node, info):
+    """&timersN with its pwm child switched on and labeled for the layer's PWM map."""
+    n = int(node.removeprefix("timers"))
+    pins = " ".join(f"&{p}" for p in info["pins"])
+    return (f"&{node} {{\n\tst,prescaler = <{vendor.timer_prescaler(n)}>;\n\tstatus = \"okay\";\n\n"
+            f"\t{pwm_label(node)}: pwm {{\n\t\tpinctrl-0 = <{pins}>;\n"
+            f"\t\tpinctrl-names = \"default\";\n\t\tstatus = \"okay\";\n\t}};\n}};")
 
 
 def node_block(fam, node, info, console_node=None):
@@ -552,7 +617,10 @@ def gen_stm32_board(entry, v, socks, values, nodes, per_socket, notes):
             f"\tahb-prescaler = <{ahb}>;\n\tapb1-prescaler = <{apb1}>;\n"
             f"\tapb2-prescaler = <{apb2}>;\n}};", ""]
     for node in sorted(nodes, key=lambda n: (nodes[n]["kind"], n)):
-        dts += [node_block(fam, node, nodes[node]), ""]
+        if nodes[node]["kind"] == "pwm":
+            dts += [pwm_block(v, node, nodes[node]), ""]
+        else:
+            dts += [node_block(fam, node, nodes[node]), ""]
     dts += ["&iwdg {\n\tstatus = \"okay\";\n};", ""]
     for s in socks:
         for kind in ("spi", "uart", "i2c"):
@@ -635,7 +703,17 @@ def gen_upstream_overlay(entry, v, nodes, maps, notes):
     for node in sorted(nodes, key=lambda n: (nodes[n]["kind"], n)):
         info = nodes[node]
         have = enabled_pinctrl(text, node)
-        if have is None:
+        if info["kind"] == "pwm" and have is None:
+            blocks.append(pwm_block(v, node, info))
+        elif info["kind"] == "pwm":
+            # The board runs this timer itself: keep its settings, map only pins it routes.
+            if set(info["pins"]) <= set(have):
+                blocks.append(f"&{node} {{\n\t{pwm_label(node)}: pwm {{}};\n}};")
+            else:
+                notes.append(f"{node} is used on other pins by the Zephyr board; "
+                             "its mikroBUS PWM mapping was dropped")
+                maps["pwm"] = [e for e in maps["pwm"] if e[1] != pwm_label(node)]
+        elif have is None:
             blocks.append(node_block(v.family, node, info))
         elif info["kind"] == "adc":
             missing = [p for p in info["pins"] if p not in have]
@@ -669,7 +747,7 @@ def write_boards_md(spec, results):
             plain.append(f"| {e['name']} | `{e.get('target', e['zephyr'])}` | {e['mcu']} |")
         elif e["kind"] in kinds and e["zephyr"] in results:
             maps, notes, n = results[e["zephyr"]]
-            have = [k.upper() for k in ("spi", "i2c", "uart", "adc") if maps[k]]
+            have = [k.upper() for k in ("spi", "i2c", "uart", "adc", "pwm") if maps[k]]
             target = e.get("target", e["zephyr"])
             rows.append(f"| {e['name']} | `{target}` | {e['mcu']} | {n} | GPIO, "
                         f"{', '.join(have) or '–'} | {kinds[e['kind']]} |")

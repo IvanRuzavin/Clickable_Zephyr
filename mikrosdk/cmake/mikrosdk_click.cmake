@@ -42,7 +42,8 @@ function(mikrosdk_click name)
   # legacy checks as warnings instead of errors, and silence noise.
   target_compile_options(click_${name} PRIVATE
     -Wno-unused-variable -Wno-unused-but-set-variable
-    -Wno-error=incompatible-pointer-types -Wno-error=int-conversion)
+    -Wno-error=incompatible-pointer-types -Wno-error=int-conversion
+    -Wno-error=implicit-function-declaration)
   target_link_libraries(app PRIVATE click_${name})
   # Zephyr's generated headers (devicetree, heap_constants.h, ...) must exist before the
   # library compiles; a plain add_library() does not wait for them on its own.
@@ -52,7 +53,7 @@ function(mikrosdk_click name)
     target_sources(app PRIVATE ${root}/example/main.c)
     # The example is NECTO-era code too: same relaxed checks as the library.
     set_source_files_properties(${root}/example/main.c PROPERTIES COMPILE_OPTIONS
-      "-Wno-error=incompatible-pointer-types;-Wno-error=int-conversion")
+      "-Wno-error=incompatible-pointer-types;-Wno-error=int-conversion;-Wno-error=implicit-function-declaration")
   endif()
   message(STATUS "mikroSDK: click '${name}' from ${root}")
 endfunction()

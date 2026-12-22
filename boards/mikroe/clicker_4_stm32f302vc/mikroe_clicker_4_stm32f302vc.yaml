@@ -9,6 +9,7 @@ flash: 256
 supported:
   - gpio
   - adc
+  - pwm
   - spi
   - uart
 vendor: mikroe

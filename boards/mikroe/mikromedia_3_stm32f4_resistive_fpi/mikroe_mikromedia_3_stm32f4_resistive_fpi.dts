@@ -107,6 +107,17 @@
 	status = "okay";
 };
 
+&timers4 {
+	st,prescaler = <9>;
+	status = "okay";
+
+	mikrosdk_pwm_tim4: pwm {
+		pinctrl-0 = <&tim4_ch4_pd15 &tim4_ch3_pd14>;
+		pinctrl-names = "default";
+		status = "okay";
+	};
+};
+
 &spi1 {
 	pinctrl-0 = <&spi1_sck_pa5 &spi1_miso_pa6 &spi1_mosi_pa7>;
 	pinctrl-names = "default";

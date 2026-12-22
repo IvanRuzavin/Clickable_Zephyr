@@ -5,7 +5,7 @@ menuconfig MIKROSDK
 	select GPIO
 	help
 	  Implements the mikroSDK 2.0 driver API (drv_digital_out, drv_spi_master,
-	  drv_i2c_master, drv_uart, drv_analog_in, delays, log) on top of Zephyr
+	  drv_i2c_master, drv_uart, drv_analog_in, drv_pwm, delays, log) on top of Zephyr
 	  drivers, so MIKROE Click libraries build unmodified.
 
 if MIKROSDK
@@ -36,11 +36,17 @@ config MIKROSDK_UART
 config MIKROSDK_UART_MAX_OBJECTS
 	int "Max open uart_t objects"
 	depends on MIKROSDK_UART
-	default 2
+	default 3
 
 config MIKROSDK_ADC
 	bool "Analog input support"
 	default y
 	select ADC
+
+config MIKROSDK_PWM
+	bool "PWM support"
+	default y
+	select PWM
+	select PINCTRL
 
 endif

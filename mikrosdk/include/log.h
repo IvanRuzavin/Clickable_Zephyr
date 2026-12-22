@@ -9,6 +9,9 @@
 
 #include <stdarg.h>
 #include "drv_name.h"
+#ifdef CONFIG_MIKROSDK_UART
+#include "drv_uart.h"
+#endif
 
 #ifdef __cplusplus
 extern "C" {
@@ -28,6 +31,11 @@ typedef enum {
 } log_level_t;
 
 typedef struct {
+#ifdef CONFIG_MIKROSDK_UART
+	/* The console UART, as in mikroSDK: examples bridge it with uart_read/uart_write
+	 * (&logger.uart). Opened by log_init when the console is an interrupt-driven UART. */
+	uart_t uart;
+#endif
 	log_level_t log_level;
 } log_t;
 

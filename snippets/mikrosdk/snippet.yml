@@ -21,6 +21,9 @@ boards:
   "/ek_ra8t2(/.*)?/":
     append:
       EXTRA_DTC_OVERLAY_FILE: boards/ek_ra8t2.overlay
+  "/mikroe_clicker_2(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/mikroe_clicker_2.overlay
   "/mikroe_quail(/.*)?/":
     append:
       EXTRA_DTC_OVERLAY_FILE: boards/mikroe_quail.overlay

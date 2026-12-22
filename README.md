@@ -317,8 +317,8 @@ ZEPHYR_SDK_INSTALL_DIR=~/zephyr-sdk-1.0.1 python scripts/release/check_packages.
 | `drv_uart` | ✅ (IRQ-driven RX ring buffer, synchronous TX) |
 | `drv_analog_in` | ✅ |
 | `delays.h`, `log.h`, `board.h`, `mikrobus.h` | ✅ |
-| `drv_pwm` (96 clicks) | ⏳ next: Zephyr PWM needs timer channels in devicetree |
-| `conversions.h` (174 clicks) | ⏳ next: build mikroSDK's portable `platform/conversions` |
+| `drv_pwm` (96 clicks) | ✅ STM32 boards: one timer channel per mikroBUS PWM pin (`MIKROSDK_PWM_MAP`). Other vendors: not mapped yet, `pwm_open` returns `PWM_ERROR` |
+| `conversions.h` (174 clicks) | ✅ mikroSDK's `platform/conversions` |
 | `drv_one_wire`, `drv_port`, CAN | ⏳ |
 
 Other ideas:

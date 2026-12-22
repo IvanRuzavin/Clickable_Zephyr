@@ -31,9 +31,29 @@ static void vout(const char *prefix, const char *f, va_list ap)
 		va_end(ap);                                           \
 	}
 
+#if defined(CONFIG_MIKROSDK_UART) && DT_HAS_CHOSEN(zephyr_console) && defined(CONFIG_UART_CONSOLE)
+#define LOG_HAS_UART 1
+#include "mikrosdk_internal.h"
+static uint8_t log_rx_ring[256];
+#endif
+
 log_err_t log_init(log_t *log, log_cfg_t *cfg)
 {
 	log->log_level = cfg->level;
+#ifdef LOG_HAS_UART
+	/* log->uart is the console UART: output still goes through printk, input arrives in
+	 * the ring. Its line settings stay the devicetree's, so the console keeps working. */
+	if (log->uart.handle == 0) {
+		uart_config_t uart_cfg;
+
+		uart_configure_default(&uart_cfg);
+		uart_cfg.baud = cfg->baud;
+		uart_cfg.rx_ring_size = sizeof(log_rx_ring);
+		log->uart.rx_ring_buffer = log_rx_ring;
+		(void)mikrosdk_uart_open_device(&log->uart, &uart_cfg,
+						DEVICE_DT_GET(DT_CHOSEN(zephyr_console)), false);
+	}
+#endif
 	return LOG_SUCCESS;
 }
 
@@ -70,6 +90,13 @@ void log_clear(log_t *log)
 
 int8_t log_read(log_t *log, uint8_t *rx_data_buf, uint8_t max_len)
 {
+#ifdef LOG_HAS_UART
+	if (log && log->uart.handle) {
+		err_t n = uart_read(&log->uart, rx_data_buf, max_len);
+
+		return n < 0 ? 0 : (int8_t)n;
+	}
+#endif
 	ARG_UNUSED(log);
 #if DT_HAS_CHOSEN(zephyr_console) && defined(CONFIG_UART_CONSOLE)
 	const struct device *dev = DEVICE_DT_GET(DT_CHOSEN(zephyr_console));

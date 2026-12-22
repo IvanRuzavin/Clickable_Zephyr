@@ -14,3 +14,14 @@
 	pinctrl-names = "default";
 	status = "okay";
 };
+
+&timers3 {
+	st,prescaler = <9>;
+	status = "okay";
+
+	mikrosdk_pwm_tim3: pwm {
+		pinctrl-0 = <&tim3_ch3_pb0>;
+		pinctrl-names = "default";
+		status = "okay";
+	};
+};

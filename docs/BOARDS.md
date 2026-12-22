@@ -29,7 +29,7 @@ Only `mikroe_clicker_4_stm32f407vg` has been tested on hardware. The others buil
 | Evaluation Kit for RA8T2 MCU Group | `ek_ra8t2/r7ka8t2lflcac/cm85` | R7KA8T2LFLCAC | 1 | GPIO, SPI, UART | Zephyr's own board + mikroSDK mapping |
 | Evaluation Kit for RX74M MCU Group | `ek_rx74m` | R5K574MCB4AE | 1 | GPIO, – | Zephyr's own board + mikroSDK mapping |
 | Evaluation Kit for RX74N MCU Group | `ek_rx74n` | R5K574NCB4AE | 1 | GPIO, – | Zephyr's own board + mikroSDK mapping |
-| FlowPaw Kit | `mikroe_flowpaw` | STM32F407VG | 4 | GPIO, SPI, I2C, UART, ADC | Zephyr board in this repo (generated) |
+| FlowPaw Kit | `mikroe_flowpaw` | STM32F407VG | 4 | GPIO, SPI, I2C, UART, ADC, PWM | Zephyr board in this repo (generated) |
 | Hexiwear Docking Station | `hexiwear/mk64f12` | MK64FN1M0VDC12 | 3 | GPIO, – | Zephyr's own board + mikroSDK mapping |
 | BG22 Bluetooth SoC Explorer Kit | `bg22_ek4108a` | EFR32BG22E224F512IM40 | 1 | GPIO, SPI, I2C, UART | Zephyr's own board + mikroSDK mapping |
 | BGM220 Bluetooth Module Explorer Kit | `bgm220_ek4314a` | BGM220PC22HNA | 1 | GPIO, SPI, I2C, UART | Zephyr's own board + mikroSDK mapping |
@@ -44,30 +44,30 @@ Only `mikroe_clicker_4_stm32f407vg` has been tested on hardware. The others buil
 | PIC32CX SG61 Curiosity Ultra Evaluation Board | `pic32cx_sg61_cult` | PIC32CX1025SG61128 | 1 | GPIO, SPI, I2C | Zephyr's own board + mikroSDK mapping |
 | PIC32CZ CA80 Evaluation Board | `pic32cz_ca80_cult` | PIC32CZ8110CA80208 | 1 | GPIO, – | Zephyr's own board + mikroSDK mapping |
 | PIC32CZ CA90 Evaluation Board | `pic32cz_ca90_cult` | PIC32CZ8110CA90208 | 1 | GPIO, – | Zephyr's own board + mikroSDK mapping |
-| Quail Board | `mikroe_quail` | STM32F427VI | 4 | GPIO, SPI, I2C, UART, ADC | Zephyr's own board + mikroSDK mapping |
+| Quail Board | `mikroe_quail` | STM32F427VI | 4 | GPIO, SPI, I2C, UART, ADC, PWM | Zephyr's own board + mikroSDK mapping |
 | SAM E70 XPLAINED ULTRA EVALUATION KIT | `sam_e70_xplained/same70q21b` | ATSAME70Q21B | 1 | GPIO, SPI, I2C | Zephyr's own board + mikroSDK mapping |
-| Clicker 2 for STM32 | `mikroe_clicker_2` | STM32F407VG | 2 | GPIO, SPI, I2C, UART, ADC | Zephyr's own board + mikroSDK mapping |
-| CLICKER 4 for STM32F767BI | `mikroe_clicker_4_stm32f767bi` | STM32F767BI | 4 | GPIO, SPI, I2C, UART, ADC | Zephyr board in this repo (generated) |
-| CLICKER 4 for STM32F302VC | `mikroe_clicker_4_stm32f302vc` | STM32F302VC | 4 | GPIO, SPI, UART, ADC | Zephyr board in this repo (generated) |
-| CLICKER 4 for STM32F407VG | `mikroe_clicker_4_stm32f407vg` | STM32F407VG | 4 | GPIO, SPI, I2C, UART, ADC | Zephyr board in this repo (hand-written, verified on hardware) |
-| CLICKER 4 for STM32F745VG | `mikroe_clicker_4_stm32f745vg` | STM32F745VG | 4 | GPIO, SPI, I2C, UART, ADC | Zephyr board in this repo (generated) |
-| CLICKER 4 for STM32G484VE | `mikroe_clicker_4_stm32g484ve` | STM32G484VE | 4 | GPIO, SPI, I2C, UART, ADC | Zephyr board in this repo (generated) |
-| CLICKER 4 for STM32L4A6VG | `mikroe_clicker_4_stm32l4a6vg` | STM32L4A6VG | 4 | GPIO, SPI, I2C, UART, ADC | Zephyr board in this repo (generated) |
-| CLICKER 4 for STM32L4R9VG | `mikroe_clicker_4_stm32l4r9vg` | STM32L4R9VG | 4 | GPIO, SPI, I2C, UART, ADC | Zephyr board in this repo (generated) |
+| Clicker 2 for STM32 | `mikroe_clicker_2` | STM32F407VG | 2 | GPIO, SPI, I2C, UART, ADC, PWM | Zephyr's own board + mikroSDK mapping |
+| CLICKER 4 for STM32F767BI | `mikroe_clicker_4_stm32f767bi` | STM32F767BI | 4 | GPIO, SPI, I2C, UART, ADC, PWM | Zephyr board in this repo (generated) |
+| CLICKER 4 for STM32F302VC | `mikroe_clicker_4_stm32f302vc` | STM32F302VC | 4 | GPIO, SPI, UART, ADC, PWM | Zephyr board in this repo (generated) |
+| CLICKER 4 for STM32F407VG | `mikroe_clicker_4_stm32f407vg` | STM32F407VG | 4 | GPIO, SPI, I2C, UART, ADC, PWM | Zephyr board in this repo (hand-written, verified on hardware) |
+| CLICKER 4 for STM32F745VG | `mikroe_clicker_4_stm32f745vg` | STM32F745VG | 4 | GPIO, SPI, I2C, UART, ADC, PWM | Zephyr board in this repo (generated) |
+| CLICKER 4 for STM32G484VE | `mikroe_clicker_4_stm32g484ve` | STM32G484VE | 4 | GPIO, SPI, I2C, UART, ADC, PWM | Zephyr board in this repo (generated) |
+| CLICKER 4 for STM32L4A6VG | `mikroe_clicker_4_stm32l4a6vg` | STM32L4A6VG | 4 | GPIO, SPI, I2C, UART, ADC, PWM | Zephyr board in this repo (generated) |
+| CLICKER 4 for STM32L4R9VG | `mikroe_clicker_4_stm32l4r9vg` | STM32L4R9VG | 4 | GPIO, SPI, I2C, UART, ADC, PWM | Zephyr board in this repo (generated) |
 | RA4M1 Clicker | `mikroe_clicker_ra4m1` | R7FA4M1AB3CFM | 1 | GPIO, SPI, I2C, UART | Zephyr's own board + mikroSDK mapping |
-| STM32 M4 clicker | `mikroe_stm32_m4_clicker` | STM32F415RG | 1 | GPIO, SPI, I2C, UART, ADC | Zephyr's own board + mikroSDK mapping |
-| Discovery kit with STM32L4R9AI MCU | `stm32l4r9i_disco` | STM32L4R9AI | 1 | GPIO, I2C, UART, ADC | Zephyr's own board + mikroSDK mapping |
-| Mikromedia 3 for STM32F2 Capacitive FPI with frame | `mikroe_mikromedia_3_stm32f2_capacitive_fpi` | STM32F207VG | 2 | GPIO, SPI, I2C, UART, ADC | Zephyr board in this repo (generated) |
-| Mikromedia 3 for STM32F4 Capacitive FPI with frame | `mikroe_mikromedia_3_stm32f4_capacitive_fpi` | STM32F407VG | 2 | GPIO, SPI, I2C, UART, ADC | Zephyr board in this repo (generated) |
-| Mikromedia 3 for STM32F4 Resistive FPI with frame | `mikroe_mikromedia_3_stm32f4_resistive_fpi` | STM32F407VG | 2 | GPIO, SPI, I2C, UART, ADC | Zephyr board in this repo (generated) |
-| Mikromedia 4 for STM32F2 Capacitive FPI with frame | `mikroe_mikromedia_4_stm32f2_capacitive_fpi` | STM32F207VG | 2 | GPIO, SPI, I2C, UART, ADC | Zephyr board in this repo (generated) |
-| Mikromedia 4 for STM32F2 Resistive FPI with frame | `mikroe_mikromedia_4_stm32f2_resistive_fpi` | STM32F207VG | 2 | GPIO, SPI, I2C, UART, ADC | Zephyr board in this repo (generated) |
-| Mikromedia 4 for STM32F4 Capacitive FPI with frame | `mikroe_mikromedia_4_stm32f4_capacitive_fpi` | STM32F407VG | 2 | GPIO, SPI, I2C, UART, ADC | Zephyr board in this repo (generated) |
-| Mikromedia 4 for STM32F4 Resistive FPI with frame | `mikroe_mikromedia_4_stm32f4_resistive_fpi` | STM32F407VG | 2 | GPIO, SPI, I2C, UART, ADC | Zephyr board in this repo (generated) |
-| Mikromedia 5 for STM32F4 Capacitive FPI with frame | `mikroe_mikromedia_5_stm32f4_capacitive_fpi` | STM32F407ZG | 3 | GPIO, SPI, I2C, UART, ADC | Zephyr board in this repo (generated) |
-| Mikromedia 5 for STM32F4 Resistive FPI with frame | `mikroe_mikromedia_5_stm32f4_resistive_fpi` | STM32F407ZG | 3 | GPIO, SPI, I2C, UART, ADC | Zephyr board in this repo (generated) |
-| Mikromedia 5 for STM32F7 Capacitive FPI with frame | `mikroe_mikromedia_5_stm32f7_capacitive_fpi` | STM32F746ZG | 3 | GPIO, SPI, I2C, UART, ADC | Zephyr board in this repo (generated) |
-| Mikromedia 5 for STM32F7 Resistive FPI with frame | `mikroe_mikromedia_5_stm32f7_resistive_fpi` | STM32F746ZG | 3 | GPIO, SPI, I2C, UART, ADC | Zephyr board in this repo (generated) |
+| STM32 M4 clicker | `mikroe_stm32_m4_clicker` | STM32F415RG | 1 | GPIO, SPI, I2C, UART, ADC, PWM | Zephyr's own board + mikroSDK mapping |
+| Discovery kit with STM32L4R9AI MCU | `stm32l4r9i_disco` | STM32L4R9AI | 1 | GPIO, I2C, UART, ADC, PWM | Zephyr's own board + mikroSDK mapping |
+| Mikromedia 3 for STM32F2 Capacitive FPI with frame | `mikroe_mikromedia_3_stm32f2_capacitive_fpi` | STM32F207VG | 2 | GPIO, SPI, I2C, UART, ADC, PWM | Zephyr board in this repo (generated) |
+| Mikromedia 3 for STM32F4 Capacitive FPI with frame | `mikroe_mikromedia_3_stm32f4_capacitive_fpi` | STM32F407VG | 2 | GPIO, SPI, I2C, UART, ADC, PWM | Zephyr board in this repo (generated) |
+| Mikromedia 3 for STM32F4 Resistive FPI with frame | `mikroe_mikromedia_3_stm32f4_resistive_fpi` | STM32F407VG | 2 | GPIO, SPI, I2C, UART, ADC, PWM | Zephyr board in this repo (generated) |
+| Mikromedia 4 for STM32F2 Capacitive FPI with frame | `mikroe_mikromedia_4_stm32f2_capacitive_fpi` | STM32F207VG | 2 | GPIO, SPI, I2C, UART, ADC, PWM | Zephyr board in this repo (generated) |
+| Mikromedia 4 for STM32F2 Resistive FPI with frame | `mikroe_mikromedia_4_stm32f2_resistive_fpi` | STM32F207VG | 2 | GPIO, SPI, I2C, UART, ADC, PWM | Zephyr board in this repo (generated) |
+| Mikromedia 4 for STM32F4 Capacitive FPI with frame | `mikroe_mikromedia_4_stm32f4_capacitive_fpi` | STM32F407VG | 2 | GPIO, SPI, I2C, UART, ADC, PWM | Zephyr board in this repo (generated) |
+| Mikromedia 4 for STM32F4 Resistive FPI with frame | `mikroe_mikromedia_4_stm32f4_resistive_fpi` | STM32F407VG | 2 | GPIO, SPI, I2C, UART, ADC, PWM | Zephyr board in this repo (generated) |
+| Mikromedia 5 for STM32F4 Capacitive FPI with frame | `mikroe_mikromedia_5_stm32f4_capacitive_fpi` | STM32F407ZG | 3 | GPIO, SPI, I2C, UART, ADC, PWM | Zephyr board in this repo (generated) |
+| Mikromedia 5 for STM32F4 Resistive FPI with frame | `mikroe_mikromedia_5_stm32f4_resistive_fpi` | STM32F407ZG | 3 | GPIO, SPI, I2C, UART, ADC, PWM | Zephyr board in this repo (generated) |
+| Mikromedia 5 for STM32F7 Capacitive FPI with frame | `mikroe_mikromedia_5_stm32f7_capacitive_fpi` | STM32F746ZG | 3 | GPIO, SPI, I2C, UART, ADC, PWM | Zephyr board in this repo (generated) |
+| Mikromedia 5 for STM32F7 Resistive FPI with frame | `mikroe_mikromedia_5_stm32f7_resistive_fpi` | STM32F746ZG | 3 | GPIO, SPI, I2C, UART, ADC, PWM | Zephyr board in this repo (generated) |
 
 Missing functions are listed by `python scripts/gen_boards.py --report`. On Zephyr's own boards they are usually pins that the board leaves without a peripheral.
 

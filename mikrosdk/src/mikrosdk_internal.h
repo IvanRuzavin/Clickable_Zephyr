@@ -24,4 +24,11 @@ struct mikrosdk_dev_map {
 const struct device *mikrosdk_map_lookup(const struct mikrosdk_dev_map *map, size_t n,
 					 pin_name_t key);
 
+#ifdef CONFIG_MIKROSDK_UART
+#include "drv_uart.h"
+/* uart_open on a given Zephyr UART (the log uses the console's); configure = apply line settings. */
+err_t mikrosdk_uart_open_device(uart_t *obj, uart_config_t *config, const struct device *dev,
+				bool configure);
+#endif
+
 #endif

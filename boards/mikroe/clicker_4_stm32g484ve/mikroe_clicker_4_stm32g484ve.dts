@@ -190,6 +190,50 @@
 	status = "okay";
 };
 
+&timers2 {
+	st,prescaler = <0>;
+	status = "okay";
+
+	mikrosdk_pwm_tim2: pwm {
+		pinctrl-0 = <&tim2_ch4_pb11>;
+		pinctrl-names = "default";
+		status = "okay";
+	};
+};
+
+&timers3 {
+	st,prescaler = <18>;
+	status = "okay";
+
+	mikrosdk_pwm_tim3: pwm {
+		pinctrl-0 = <&tim3_ch2_pc7>;
+		pinctrl-names = "default";
+		status = "okay";
+	};
+};
+
+&timers4 {
+	st,prescaler = <18>;
+	status = "okay";
+
+	mikrosdk_pwm_tim4: pwm {
+		pinctrl-0 = <&tim4_ch1_pd12>;
+		pinctrl-names = "default";
+		status = "okay";
+	};
+};
+
+&timers5 {
+	st,prescaler = <0>;
+	status = "okay";
+
+	mikrosdk_pwm_tim5: pwm {
+		pinctrl-0 = <&tim5_ch4_pe9>;
+		pinctrl-names = "default";
+		status = "okay";
+	};
+};
+
 &spi1 {
 	pinctrl-0 = <&spi1_sck_pa5 &spi1_miso_pa6 &spi1_mosi_pa7>;
 	pinctrl-names = "default";

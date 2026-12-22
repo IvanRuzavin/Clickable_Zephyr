@@ -73,6 +73,13 @@ err_t uart_open(uart_t *obj, uart_config_t *config)
 {
 	const struct device *dev = mikrosdk_map_lookup(uart_map, ARRAY_SIZE(uart_map),
 						       config->tx_pin);
+
+	return mikrosdk_uart_open_device(obj, config, dev, true);
+}
+
+err_t mikrosdk_uart_open_device(uart_t *obj, uart_config_t *config, const struct device *dev,
+				bool configure)
+{
 	struct uart_ctx *c = NULL;
 
 	if (dev == NULL || obj->rx_ring_buffer == NULL || config->rx_ring_size == 0) {
@@ -94,10 +101,14 @@ err_t uart_open(uart_t *obj, uart_config_t *config)
 	obj->config = *config;
 	obj->is_blocking = false;
 
-	if (apply_line_config(obj) != UART_SUCCESS) {
+	if (configure && apply_line_config(obj) != UART_SUCCESS) {
 		/* Some drivers lack runtime configure; devicetree settings still apply. */
 	}
-	uart_irq_callback_user_data_set(dev, uart_isr, c);
+	if (uart_irq_callback_user_data_set(dev, uart_isr, c) != 0) {
+		c->used = false;
+		obj->handle = 0;
+		return UART_ERROR;  /* no interrupt-driven API on this UART */
+	}
 	uart_irq_rx_enable(dev);
 	obj->is_rx_irq_enabled = true;
 	return UART_SUCCESS;

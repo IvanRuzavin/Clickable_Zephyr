@@ -133,6 +133,28 @@
 	status = "okay";
 };
 
+&timers11 {
+	st,prescaler = <20>;
+	status = "okay";
+
+	mikrosdk_pwm_tim11: pwm {
+		pinctrl-0 = <&tim11_ch1_pf7>;
+		pinctrl-names = "default";
+		status = "okay";
+	};
+};
+
+&timers4 {
+	st,prescaler = <9>;
+	status = "okay";
+
+	mikrosdk_pwm_tim4: pwm {
+		pinctrl-0 = <&tim4_ch4_pd15 &tim4_ch3_pd14>;
+		pinctrl-names = "default";
+		status = "okay";
+	};
+};
+
 &spi3 {
 	pinctrl-0 = <&spi3_sck_pc10 &spi3_miso_pc11 &spi3_mosi_pc12>;
 	pinctrl-names = "default";

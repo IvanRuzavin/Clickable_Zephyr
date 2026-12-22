@@ -14,6 +14,6 @@
 #define MIKROSDK_I2C_MAP(X) 
 #define MIKROSDK_UART_MAP(X) 
 #define MIKROSDK_ADC_MAP(X) 
-#define MIKROSDK_PWM_MAP(X) 
+#define MIKROSDK_PWM_MAP(X) X(GPIO_PA0, timer1_pwm, 1, 0)
 
 #endif

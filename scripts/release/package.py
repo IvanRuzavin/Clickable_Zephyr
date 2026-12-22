@@ -17,6 +17,7 @@ plain CMake + Ninja (no west): -DBOARD=<target> -DZEPHYR_MODULES=<modules>.
 import argparse
 import hashlib
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -59,6 +60,8 @@ SDK_TOOLCHAINS = {"riscv": "riscv64-zephyr-elf"}
 SDK_HOSTS = {"linux-x64": ("linux-x86_64", "tar.xz"), "linux-arm64": ("linux-aarch64", "tar.xz"),
              "darwin-arm64": ("macos-aarch64", "tar.xz"), "win32-x64": ("windows-x86_64", "7z")}
 
+EPOCH = 1577836800  # 2020-01-01, the date of every packed file
+
 
 def sha256(path):
     h = hashlib.sha256()
@@ -78,9 +81,23 @@ def copy_tree(src, dst, skip=()):
 
 
 def seven_zip(stage, archive):
+    """Pack a tree so that the same files always give the same archive: the extension offers an
+    update when an archive's sha256 changes. So no checkout dates, umask or directory order, and
+    a fixed thread count (it decides how LZMA2 splits the data)."""
     archive.unlink(missing_ok=True)
-    subprocess.run(["7z", "a", "-t7z", "-mx=7", "-mmt=on", "-bd", "-bso0", str(archive.resolve()), "."],
-                   cwd=stage, check=True)
+    names = []
+    for path in sorted(stage.rglob("*")):
+        if not path.is_symlink():
+            executable = path.is_dir() or path.stat().st_mode & 0o100
+            path.chmod(0o755 if executable else 0o644)
+        os.utime(path, (EPOCH, EPOCH), follow_symlinks=False)
+        if path.is_symlink() or not path.is_dir():
+            names.append(path.relative_to(stage).as_posix())
+    listing = archive.with_suffix(".list")
+    listing.write_text("\n".join(names) + "\n")
+    subprocess.run(["7z", "a", "-t7z", "-mx=7", "-mmt=4", "-bd", "-bso0", "-scsUTF-8", str(archive.resolve()),
+                    f"@{listing.resolve()}"], cwd=stage, check=True)
+    listing.unlink()
 
 
 def board_dirs():

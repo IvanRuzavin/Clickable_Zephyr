@@ -3,6 +3,7 @@
 #define _DRV_UART_H_
 
 #include "drv_name.h"
+#include "ring.h"
 /* Pull in the vendor HAL headers now, so the renames below cannot touch them. */
 #include <zephyr/kernel.h>
 
@@ -58,6 +59,8 @@ typedef struct {
 	uart_data_bits_t data_bits;
 	uart_parity_t parity;
 	uart_stop_bits_t stop_bits;
+	ring_buf8_t tx_buf;           /* always empty: TX is synchronous (Clicks wait on it) */
+	ring_buf8_t rx_buf;           /* not used: see uart_bytes_available() */
 	size_t tx_ring_size;
 	size_t rx_ring_size;
 	bool is_interrupt;

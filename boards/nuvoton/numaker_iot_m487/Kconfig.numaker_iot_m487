@@ -1,0 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
+
+config BOARD_NUMAKER_IOT_M487
+	select SOC_M487

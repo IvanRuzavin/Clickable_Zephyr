@@ -1,0 +1,16 @@
+identifier: mikroe_mikromedia_5_kinetis_resistive_fpi
+name: MIKROE Mikromedia 5 for Kinetis Resistive FPI with frame
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 1024
+supported:
+  - gpio
+  - adc
+  - i2c
+  - pwm
+  - spi
+  - uart
+vendor: mikroe

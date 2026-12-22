@@ -1,0 +1,6 @@
+board:
+  name: mikroe_clicker_2_kinetis
+  full_name: Clicker 2 for Kinetis
+  vendor: mikroe
+  socs:
+    - name: mk64f12

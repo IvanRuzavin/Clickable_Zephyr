@@ -13,12 +13,13 @@ zephyr_compile_definitions(MikroCCoreVersion=1)
 zephyr_compile_definitions(__CONVERSIONS_CHIPS_16BIT_32BIT__ __CONVERSIONS_SET__)
 
 zephyr_library_named(mikrosdk)
-zephyr_library_sources(src/pins.c src/gpio.c src/delays.c src/log.c src/conversions.c)
+zephyr_library_sources(src/pins.c src/gpio.c src/port.c src/one_wire.c src/delays.c src/log.c src/conversions.c)
 zephyr_library_sources_ifdef(CONFIG_MIKROSDK_SPI  src/spi.c)
 zephyr_library_sources_ifdef(CONFIG_MIKROSDK_I2C  src/i2c.c)
 zephyr_library_sources_ifdef(CONFIG_MIKROSDK_UART src/uart.c)
 zephyr_library_sources_ifdef(CONFIG_MIKROSDK_ADC  src/adc.c)
 zephyr_library_sources_ifdef(CONFIG_MIKROSDK_PWM  src/pwm.c)
+zephyr_library_sources_ifdef(CONFIG_MIKROSDK_CAN  src/can.c src/can_zephyr.c)
 # mikroSDK's own conversions.c, as NECTO ships it: GCC 14's stricter checks stay warnings.
 set_source_files_properties(src/conversions.c PROPERTIES COMPILE_OPTIONS
   "-Wno-incompatible-pointer-types;-Wno-int-conversion;-Wno-unused-variable;-Wno-maybe-uninitialized;-Wno-double-promotion")

@@ -1,0 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
+
+config BOARD_NUMAKER_X_M55M1D
+	select SOC_M55M1XXX

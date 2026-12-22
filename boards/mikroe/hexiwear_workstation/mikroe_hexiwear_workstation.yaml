@@ -1,0 +1,16 @@
+identifier: mikroe_hexiwear_workstation
+name: MIKROE Hexiwear Workstation
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 1024
+supported:
+  - gpio
+  - adc
+  - i2c
+  - pwm
+  - spi
+  - uart
+vendor: mikroe

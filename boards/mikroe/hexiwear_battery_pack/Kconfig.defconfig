@@ -1,0 +1,21 @@
+# SPDX-License-Identifier: Apache-2.0
+
+if BOARD_MIKROE_HEXIWEAR_BATTERY_PACK
+
+# As Zephyr's boards/mikroe/hexiwear.
+config OSC_XTAL0_FREQ
+	default 12000000
+
+config MCG_PRDIV0
+	default 0x02
+
+config MCG_VDIV0
+	default 0x06
+
+config MCG_FCRDIV
+	default 1
+
+config REGULATOR
+	default y if ADC || SENSOR
+
+endif # BOARD_MIKROE_HEXIWEAR_BATTERY_PACK

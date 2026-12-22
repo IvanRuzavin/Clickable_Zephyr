@@ -1,5 +1,5 @@
 {
- "comment": "mikroSDK 2.0 boards with mikroBUS -> Zephyr. kind: generated (full board in boards/mikroe), upstream (Zephyr board + extension overlay), manual (hand-written), later (possible, not done), unsupported (no Zephyr SoC). Regenerate with scripts/gen_boards.py.",
+ "comment": "mikroSDK 2.0 boards with mikroBUS -> Zephyr. kind: generated (full board in boards/<brand>, default mikroe), upstream (Zephyr board + extension overlay), manual (hand-written), later (possible, not done), unsupported (no Zephyr SoC). Keys: base = Zephyr DTS a generated board builds on, same_as = same board as another entry, take = enabled nodes whose pins mikroBUS may take, active = LED/button level. Regenerate with scripts/gen_boards.py.",
  "boards": [
   {
    "mikrosdk": "board_curiosity_hpc",
@@ -618,8 +618,15 @@
   {
    "mikrosdk": "board_hexiwear_battery_pack",
    "name": "Hexiwear Battery Pack",
-   "kind": "later",
-   "reason": "same MCU as hexiwear; one mikroSDK mapping per Zephyr board (docking station chosen)",
+   "kind": "generated",
+   "vendor": "nxp_kinetis",
+   "zephyr": "mikroe_hexiwear_battery_pack",
+   "dir": "hexiwear_battery_pack",
+   "base": "mikroe/hexiwear/hexiwear_mk64f12.dts",
+   "take": [
+    "i2c0"
+   ],
+   "note": "I2C0 moves from the on-board max30101 (off in Zephyr's DTS) to the mikroBUS pins.",
    "mcu": "MK64FN1M0VDC12",
    "codegrip": "MK64FN1M0VDC12",
    "necto": [
@@ -638,13 +645,23 @@
    "target": "hexiwear/mk64f12",
    "necto": [
     "HEXIWEAR_DOCKING_STATION"
+   ],
+   "take": [
+    "i2c0"
    ]
   },
   {
    "mikrosdk": "board_hexiwear_workstation",
    "name": "Hexiwear Workstation",
-   "kind": "later",
-   "reason": "same as above",
+   "kind": "generated",
+   "vendor": "nxp_kinetis",
+   "zephyr": "mikroe_hexiwear_workstation",
+   "dir": "hexiwear_workstation",
+   "base": "mikroe/hexiwear/hexiwear_mk64f12.dts",
+   "take": [
+    "i2c0"
+   ],
+   "note": "I2C0 moves from the on-board max30101 (off in Zephyr's DTS) to the mikroBUS pins.",
    "mcu": "MK64FN1M0VDC12",
    "codegrip": "MK64FN1M0VDC12",
    "necto": [
@@ -690,8 +707,10 @@
   {
    "mikrosdk": "board_kit_efr32xg22e_energy_harvesting_explorer",
    "name": "EFR32xG22E Energy Harvesting Explorer Kit",
-   "kind": "later",
-   "reason": "no upstream Zephyr board for this kit",
+   "kind": "upstream",
+   "vendor": "silabs",
+   "zephyr": "xg22_ek2710a",
+   "same_as": "board_kit_efr32xg22e_explorer",
    "mcu": "EFR32MG22E224F512IM40",
    "codegrip": "EFR32MG22E224F512IM40",
    "necto": [
@@ -749,8 +768,10 @@
   {
    "mikrosdk": "board_kit_explorer_for_amazon_sidewalk",
    "name": "Explorer Kit for Amazon Sidewalk",
-   "kind": "later",
-   "reason": "no upstream Zephyr board for this kit",
+   "kind": "upstream",
+   "vendor": "silabs",
+   "zephyr": "xg28_ek2705a",
+   "same_as": "board_kit_efr32xg28_explorer",
    "mcu": "EFR32ZG28B322F1024IM68",
    "codegrip": "EFR32ZG28B322F1024IM68",
    "necto": [
@@ -855,6 +876,9 @@
    "codegrip": "LPC55S04JBD64",
    "necto": [
     "BOARD_LPCXPRESSO_DEVELOPMENT_FOR_LPC55S0X_FAMILY_OF_MCUS"
+   ],
+   "take": [
+    "ctimer2"
    ]
   },
   {
@@ -881,8 +905,12 @@
   {
    "mikrosdk": "board_numaker_iot_m467",
    "name": "NuMaker IoT M467",
-   "kind": "later",
-   "reason": "M467 (generated board)",
+   "kind": "generated",
+   "vendor": "nuvoton",
+   "brand": "nuvoton",
+   "zephyr": "numaker_iot_m467",
+   "dir": "numaker_iot_m467",
+   "active": "low",
    "mcu": "M467HJHAN",
    "codegrip": "M467HJHAN",
    "necto": [
@@ -892,8 +920,12 @@
   {
    "mikrosdk": "board_numaker_iot_m487",
    "name": "NuMaker IoT M487",
-   "kind": "later",
-   "reason": "M487 (generated board)",
+   "kind": "generated",
+   "vendor": "nuvoton",
+   "brand": "nuvoton",
+   "zephyr": "numaker_iot_m487",
+   "dir": "numaker_iot_m487",
+   "active": "low",
    "mcu": "M487JIDAE",
    "codegrip": "M487JIDAE",
    "necto": [
@@ -915,8 +947,12 @@
   {
    "mikrosdk": "board_numaker_x_m55m1d",
    "name": "NuMaker X M55M1D",
-   "kind": "later",
-   "reason": "different PCB than numaker_m55m1",
+   "kind": "generated",
+   "vendor": "nuvoton",
+   "brand": "nuvoton",
+   "zephyr": "numaker_x_m55m1d",
+   "dir": "numaker_x_m55m1d",
+   "active": "low",
    "mcu": "M55M1H2LJAE",
    "codegrip": "M55M1H2LJAE",
    "necto": [
@@ -1118,8 +1154,12 @@
   {
    "mikrosdk": "board_sam_iot_wg",
    "name": "SAM IoT WG Development Board",
-   "kind": "later",
-   "reason": "SAMD21 (generated board)",
+   "kind": "generated",
+   "vendor": "atmel_sam0",
+   "brand": "microchip",
+   "zephyr": "sam_iot_wg",
+   "dir": "sam_iot_wg",
+   "active": "low",
    "mcu": "ATSAMD21G18A",
    "codegrip": "ATSAMD21G18A",
    "necto": [
@@ -1129,8 +1169,12 @@
   {
    "mikrosdk": "board_sam_iot_wx_v2",
    "name": "SAM IoT WX v2 Development Board",
-   "kind": "later",
-   "reason": "SAMD21 (generated board)",
+   "kind": "generated",
+   "vendor": "atmel_sam0",
+   "brand": "microchip",
+   "zephyr": "sam_iot_wx_v2",
+   "dir": "sam_iot_wx_v2",
+   "active": "low",
    "mcu": "ATSAMD21G18A",
    "codegrip": "ATSAMD21G18A",
    "necto": [
@@ -1186,8 +1230,10 @@
   {
    "mikrosdk": "clicker_2_for_kinetis",
    "name": "Clicker 2 for Kinetis",
-   "kind": "later",
-   "reason": "Kinetis K64 (generated board needs NXP pinctrl)",
+   "kind": "generated",
+   "vendor": "nxp_kinetis",
+   "zephyr": "mikroe_clicker_2_kinetis",
+   "dir": "clicker_2_kinetis",
    "mcu": "MK64FN1M0VDC12",
    "codegrip": "MK64FN1M0VDC12",
    "necto": [
@@ -1275,8 +1321,10 @@
   {
    "mikrosdk": "clicker_4_for_mk64fn1m0vll12",
    "name": "CLICKER 4 for MK64FN1M0VLL12",
-   "kind": "later",
-   "reason": "Kinetis K64",
+   "kind": "generated",
+   "vendor": "nxp_kinetis",
+   "zephyr": "mikroe_clicker_4_mk64fn1m0vll12",
+   "dir": "clicker_4_mk64fn1m0vll12",
    "mcu": "MK64FN1M0VLL12",
    "codegrip": "MK64FN1M0VLL12",
    "necto": [
@@ -1297,8 +1345,10 @@
   {
    "mikrosdk": "clicker_4_for_r7fa4m2a",
    "name": "CLICKER 4 for R7FA4M2A",
-   "kind": "later",
-   "reason": "RA4M2 (generated board needs RA pinctrl)",
+   "kind": "generated",
+   "vendor": "renesas_ra",
+   "zephyr": "mikroe_clicker_4_r7fa4m2a",
+   "dir": "clicker_4_r7fa4m2a",
    "mcu": "R7FA4M2AD3CFP",
    "codegrip": "R7FA4M2AD3CFP",
    "necto": [
@@ -1432,8 +1482,10 @@
   {
    "mikrosdk": "clicker_kinetis",
    "name": "Kinetis Clicker",
-   "kind": "later",
-   "reason": "Kinetis K22",
+   "kind": "generated",
+   "vendor": "nxp_kinetis",
+   "zephyr": "mikroe_clicker_kinetis",
+   "dir": "clicker_kinetis",
    "mcu": "MK22FN512VLH12",
    "codegrip": "MK22FN512VLH12",
    "necto": [
@@ -1533,8 +1585,10 @@
   {
    "mikrosdk": "mikromedia_3_kinetis_capacitive_fpi",
    "name": "Mikromedia 3 for Kinetis Capacitive FPI with frame",
-   "kind": "later",
-   "reason": "Kinetis K64",
+   "kind": "generated",
+   "vendor": "nxp_kinetis",
+   "zephyr": "mikroe_mikromedia_3_kinetis_capacitive_fpi",
+   "dir": "mikromedia_3_kinetis_capacitive_fpi",
    "mcu": "MK64FN1M0VDC12",
    "codegrip": "MK64FN1M0VDC12",
    "necto": [
@@ -1632,8 +1686,10 @@
   {
    "mikrosdk": "mikromedia_4_kinetis_capacitive_fpi",
    "name": "Mikromedia 4 for Kinetis Capacitive FPI with frame",
-   "kind": "later",
-   "reason": "Kinetis K66",
+   "kind": "generated",
+   "vendor": "nxp_kinetis",
+   "zephyr": "mikroe_mikromedia_4_kinetis_capacitive_fpi",
+   "dir": "mikromedia_4_kinetis_capacitive_fpi",
    "mcu": "MK66FX1M0VLQ18",
    "codegrip": "MK66FX1M0VLQ18",
    "necto": [
@@ -1644,8 +1700,10 @@
   {
    "mikrosdk": "mikromedia_4_kinetis_resistive_fpi",
    "name": "Mikromedia 4 for Kinetis Resistive FPI with frame",
-   "kind": "later",
-   "reason": "Kinetis K66",
+   "kind": "generated",
+   "vendor": "nxp_kinetis",
+   "zephyr": "mikroe_mikromedia_4_kinetis_resistive_fpi",
+   "dir": "mikromedia_4_kinetis_resistive_fpi",
    "mcu": "MK66FX1M0VLQ18",
    "codegrip": "MK66FX1M0VLQ18",
    "necto": [
@@ -1732,8 +1790,10 @@
   {
    "mikrosdk": "mikromedia_5_kinetis_capacitive_fpi",
    "name": "Mikromedia 5 for Kinetis Capacitive FPI with frame",
-   "kind": "later",
-   "reason": "Kinetis K66",
+   "kind": "generated",
+   "vendor": "nxp_kinetis",
+   "zephyr": "mikroe_mikromedia_5_kinetis_capacitive_fpi",
+   "dir": "mikromedia_5_kinetis_capacitive_fpi",
    "mcu": "MK66FX1M0VLQ18",
    "codegrip": "MK66FX1M0VLQ18",
    "necto": [
@@ -1744,8 +1804,10 @@
   {
    "mikrosdk": "mikromedia_5_kinetis_resistive_fpi",
    "name": "Mikromedia 5 for Kinetis Resistive FPI with frame",
-   "kind": "later",
-   "reason": "Kinetis K66",
+   "kind": "generated",
+   "vendor": "nxp_kinetis",
+   "zephyr": "mikroe_mikromedia_5_kinetis_resistive_fpi",
+   "dir": "mikromedia_5_kinetis_resistive_fpi",
    "mcu": "MK66FX1M0VLQ18",
    "codegrip": "MK66FX1M0VLQ18",
    "necto": [

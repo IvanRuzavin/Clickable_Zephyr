@@ -1,0 +1,6 @@
+board:
+  name: numaker_iot_m487
+  full_name: NuMaker IoT M487
+  vendor: nuvoton
+  socs:
+    - name: m487

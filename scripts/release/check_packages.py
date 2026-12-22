@@ -31,7 +31,8 @@ def extract(archive, dest):
 
 def plan(boards, which):
     jobs, seen, seen_click = [], set(), set()
-    for b in boards:
+    # Kits with the same pins share a target: build it once.
+    for b in {b["target"]: b for b in reversed(boards)}.values():
         key = (tuple(b["hals"]), b["arch"], b["kind"])
         if which == "all" or key not in seen:
             jobs.append((b, "hello_world"))

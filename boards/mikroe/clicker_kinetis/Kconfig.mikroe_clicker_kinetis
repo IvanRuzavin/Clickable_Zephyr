@@ -1,0 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+
+config BOARD_MIKROE_CLICKER_KINETIS
+	select SOC_MK22F51212
+	select SOC_PART_NUMBER_MK22FN512VLH12

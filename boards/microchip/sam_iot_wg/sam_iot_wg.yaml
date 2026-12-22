@@ -1,0 +1,15 @@
+identifier: sam_iot_wg
+name: Microchip SAM IoT WG Development Board
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 256
+supported:
+  - gpio
+  - i2c
+  - pwm
+  - spi
+  - uart
+vendor: microchip

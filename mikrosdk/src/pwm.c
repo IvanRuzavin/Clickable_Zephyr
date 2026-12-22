@@ -12,6 +12,10 @@
  */
 #include <zephyr/drivers/pwm.h>
 #include <zephyr/drivers/pinctrl.h>
+#include <zephyr/init.h>
+#ifdef CONFIG_PINCTRL_SILABS_DBUS
+#include <sl_hal_gpio.h>
+#endif
 #include "drv_pwm.h"
 #include "mikrosdk_internal.h"
 
@@ -24,6 +28,9 @@ struct pwm_entry {
 	const struct device *dev;
 	uint32_t channel;
 	int (*route)(void);
+#ifdef CONFIG_PINCTRL_SILABS_DBUS
+	int (*unroute)(void);
+#endif
 };
 
 /*
@@ -40,9 +47,41 @@ struct pwm_entry {
 	}
 MIKROSDK_PWM_MAP(PWM_ROUTE_FN)
 
+#ifdef CONFIG_PINCTRL_SILABS_DBUS
+/*
+ * Elsewhere configuring a pin as GPIO takes it from the timer. On Silicon Labs Series 2 the
+ * timer keeps the pin until its route is switched off, which is what a disabled pin mode does.
+ */
+#define PWM_UNROUTE_FN(_pin, _label, _ch, _idx)                                             \
+	static int pwm_unroute_##_label##_##_ch(void)                                      \
+	{                                                                                  \
+		pinctrl_soc_pin_t pins[] =                                                 \
+			Z_PINCTRL_STATE_PINS_INIT(DT_NODELABEL(_label), pinctrl_0);        \
+		pins[_idx].mode = SL_GPIO_MODE_DISABLED;                                        \
+		return pinctrl_configure_pins(&pins[_idx], 1, PINCTRL_REG_NONE);           \
+	}
+MIKROSDK_PWM_MAP(PWM_UNROUTE_FN)
+#define PWM_UNROUTE(_label, _ch) , pwm_unroute_##_label##_##_ch
+#else
+#define PWM_UNROUTE(_label, _ch)
+#endif
+
 #define PWM_ENTRY(_pin, _label, _ch, _idx)                                                  \
-	{ (_pin), DEVICE_DT_GET(DT_NODELABEL(_label)), (_ch), pwm_route_##_label##_##_ch },
+	{ (_pin), DEVICE_DT_GET(DT_NODELABEL(_label)), (_ch),                              \
+	  pwm_route_##_label##_##_ch PWM_UNROUTE(_label, _ch) },
 static const struct pwm_entry pwm_map[] = { MIKROSDK_PWM_MAP(PWM_ENTRY) };
+
+#ifdef CONFIG_PINCTRL_SILABS_DBUS
+/* The PWM driver routes its pins at boot: free them for Clicks that use PWM as GPIO. */
+static int pwm_free_pins(void)
+{
+	for (size_t i = 0; i < ARRAY_SIZE(pwm_map); i++) {
+		pwm_map[i].unroute();
+	}
+	return 0;
+}
+SYS_INIT(pwm_free_pins, APPLICATION, 0);
+#endif
 
 /* Per open object: duty in 1/10000 and whether it runs (mikroSDK keeps it in the HAL). */
 struct pwm_state {
@@ -152,6 +191,11 @@ err_t pwm_close(pwm_t *obj)
 	if (STATE(obj) && obj->config.freq_hz) {
 		pwm_stop(obj);
 	}
+#ifdef CONFIG_PINCTRL_SILABS_DBUS
+	if (STATE(obj)) {
+		STATE(obj)->entry->unroute();
+	}
+#endif
 	obj->handle = 0;
 	return PWM_SUCCESS;
 }

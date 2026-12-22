@@ -10,10 +10,10 @@
 #ifndef _MIKROSDK_BOARD_MAP_H_
 #define _MIKROSDK_BOARD_MAP_H_
 
-#define MIKROSDK_SPI_MAP(X) 
+#define MIKROSDK_SPI_MAP(X) X(GPIO_P508, spi2)
 #define MIKROSDK_I2C_MAP(X) X(GPIO_P400, iic1)
 #define MIKROSDK_UART_MAP(X) 
-#define MIKROSDK_ADC_MAP(X) 
-#define MIKROSDK_PWM_MAP(X) 
+#define MIKROSDK_ADC_MAP(X) X(GPIO_P000, adc0, 5)
+#define MIKROSDK_PWM_MAP(X) X(GPIO_P101, pwm5, 0, 0)
 
 #endif

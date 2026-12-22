@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mikromedia_3_kinetis_capacitive_fpi
+  full_name: Mikromedia 3 for Kinetis Capacitive FPI with frame
+  vendor: mikroe
+  socs:
+    - name: mk64f12

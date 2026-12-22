@@ -1,0 +1,6 @@
+board:
+  name: mikroe_hexiwear_battery_pack
+  full_name: Hexiwear Battery Pack
+  vendor: mikroe
+  socs:
+    - name: mk64f12

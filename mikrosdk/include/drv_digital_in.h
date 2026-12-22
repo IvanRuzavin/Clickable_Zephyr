@@ -3,6 +3,7 @@
 #define _DRV_DIGITAL_IN_H_
 
 #include "drv_name.h"
+#include "hal_gpio.h"
 
 #ifdef __cplusplus
 extern "C" {
@@ -14,9 +15,8 @@ typedef enum {
 } digital_in_err_t;
 
 typedef struct {
+	hal_gpio_pin_t pin;
 	pin_name_t name;
-	const struct device *port;
-	uint8_t pin;
 } digital_in_t;
 
 err_t   digital_in_init(digital_in_t *in, pin_name_t name);

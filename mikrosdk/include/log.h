@@ -9,6 +9,7 @@
 
 #include <stdarg.h>
 #include "drv_name.h"
+#include "generic_pointer.h"  /* examples use __generic_ptr with only log.h included */
 #ifdef CONFIG_MIKROSDK_UART
 #include "drv_uart.h"
 #endif

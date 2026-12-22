@@ -1,0 +1,6 @@
+board:
+  name: numaker_x_m55m1d
+  full_name: NuMaker X M55M1D
+  vendor: nuvoton
+  socs:
+    - name: m55m1xxx

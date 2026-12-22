@@ -9,9 +9,45 @@ boards:
   "/bgm220_ek4314a(/.*)?/":
     append:
       EXTRA_DTC_OVERLAY_FILE: boards/bgm220_ek4314a.overlay
+  "/ek_ra2l1(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/ek_ra2l1.overlay
+  "/ek_ra4c1(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/ek_ra4c1.overlay
+  "/ek_ra4e2(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/ek_ra4e2.overlay
+  "/ek_ra4l1(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/ek_ra4l1.overlay
+  "/ek_ra4m2(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/ek_ra4m2.overlay
+  "/ek_ra4m3(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/ek_ra4m3.overlay
+  "/ek_ra6e2(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/ek_ra6e2.overlay
+  "/ek_ra6m3(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/ek_ra6m3.overlay
+  "/ek_ra6m4(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/ek_ra6m4.overlay
+  "/ek_ra6m5(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/ek_ra6m5.overlay
+  "/ek_ra8d1(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/ek_ra8d1.overlay
   "/ek_ra8d2(/.*)?/":
     append:
       EXTRA_DTC_OVERLAY_FILE: boards/ek_ra8d2.overlay
+  "/ek_ra8m1(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/ek_ra8m1.overlay
   "/ek_ra8m2(/.*)?/":
     append:
       EXTRA_DTC_OVERLAY_FILE: boards/ek_ra8m2.overlay
@@ -21,27 +57,63 @@ boards:
   "/ek_ra8t2(/.*)?/":
     append:
       EXTRA_DTC_OVERLAY_FILE: boards/ek_ra8t2.overlay
+  "/ek_rx74m(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/ek_rx74m.overlay
+  "/ek_rx74n(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/ek_rx74n.overlay
+  "/hexiwear(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/hexiwear.overlay
+  "/lpcxpresso55s06(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/lpcxpresso55s06.overlay
   "/mikroe_clicker_2(/.*)?/":
     append:
       EXTRA_DTC_OVERLAY_FILE: boards/mikroe_clicker_2.overlay
+  "/mikroe_clicker_ra4m1(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/mikroe_clicker_ra4m1.overlay
   "/mikroe_quail(/.*)?/":
     append:
       EXTRA_DTC_OVERLAY_FILE: boards/mikroe_quail.overlay
   "/mikroe_stm32_m4_clicker(/.*)?/":
     append:
       EXTRA_DTC_OVERLAY_FILE: boards/mikroe_stm32_m4_clicker.overlay
+  "/numaker_m55m1(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/numaker_m55m1.overlay
   "/pg26_ek2711a(/.*)?/":
     append:
       EXTRA_DTC_OVERLAY_FILE: boards/pg26_ek2711a.overlay
+  "/pic32cx_sg41_cult(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/pic32cx_sg41_cult.overlay
   "/pic32cx_sg61_cult(/.*)?/":
     append:
       EXTRA_DTC_OVERLAY_FILE: boards/pic32cx_sg61_cult.overlay
+  "/pic32cz_ca80_cult(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/pic32cz_ca80_cult.overlay
+  "/pic32cz_ca90_cult(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/pic32cz_ca90_cult.overlay
+  "/sam_e54_cult(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/sam_e54_cult.overlay
   "/stm32l4r9i_disco(/.*)?/":
     append:
       EXTRA_DTC_OVERLAY_FILE: boards/stm32l4r9i_disco.overlay
   "/xg22_ek2710a(/.*)?/":
     append:
       EXTRA_DTC_OVERLAY_FILE: boards/xg22_ek2710a.overlay
+  "/xg24_ek2703a(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/xg24_ek2703a.overlay
   "/xg26_ek2709a(/.*)?/":
     append:
       EXTRA_DTC_OVERLAY_FILE: boards/xg26_ek2709a.overlay
+  "/xg28_ek2705a(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/xg28_ek2705a.overlay

@@ -27,6 +27,9 @@ extern "C" {
 #define MIKROBUS_1_TX GPIO_P1_11 /* shared with Arduino D1 */
 #define MIKROBUS_1_SCL GPIO_P0_25 /* via R80, shared with accelerometer I2C */
 #define MIKROBUS_1_SDA GPIO_P0_24 /* via R88, shared with accelerometer I2C / Arduino D9 */
+#define BUTTON1 GPIO_P0_28 /* SW1 WAKEUP, shared with mikroBUS INT */
+#define BUTTON3 GPIO_P1_9
+#define BUTTON4 GPIO_P0_5 /* SW4 ISP */
 #define LED_R GPIO_P0_21 /* shared with Arduino SCL */
 #define LED_G GPIO_P0_18 /* shared with Arduino D6 */
 #define LED_B GPIO_P0_22 /* shared with Arduino D4 */

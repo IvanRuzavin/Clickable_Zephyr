@@ -5,8 +5,8 @@ menuconfig MIKROSDK
 	select GPIO
 	help
 	  Implements the mikroSDK 2.0 driver API (drv_digital_out, drv_spi_master,
-	  drv_i2c_master, drv_uart, drv_analog_in, drv_pwm, delays, log) on top of Zephyr
-	  drivers, so MIKROE Click libraries build unmodified.
+	  drv_i2c_master, drv_uart, drv_analog_in, drv_pwm, drv_one_wire, drv_port, drv_can,
+	  delays, log) on top of Zephyr drivers, so MIKROE Click libraries build unmodified.
 
 if MIKROSDK
 
@@ -48,5 +48,12 @@ config MIKROSDK_PWM
 	default y
 	select PWM
 	select PINCTRL
+
+config MIKROSDK_CAN
+	bool "CAN support (drv_can)"
+	select CAN
+	help
+	  Off by default: no Click library uses drv_can. can_open works on boards whose
+	  mikrosdk_board_map.h has a MIKROSDK_CAN_MAP; elsewhere it returns CAN_ERROR.
 
 endif

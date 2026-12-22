@@ -27,6 +27,11 @@ extern "C" {
 #define MIKROBUS_1_TX GPIO_P302
 #define MIKROBUS_1_SCL GPIO_P400
 #define MIKROBUS_1_SDA GPIO_P401
+#define BUTTON1 GPIO_P513
+#define BUTTON2 GPIO_P105
+#define LED1 GPIO_P610
+#define LED2 GPIO_P407
+#define LED3 GPIO_P404
 #define USB_UART_TX HAL_PIN_NC /* no USB-UART on this board */
 #define USB_UART_RX HAL_PIN_NC /* no USB-UART on this board */
 

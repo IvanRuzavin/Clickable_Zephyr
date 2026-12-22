@@ -1,0 +1,16 @@
+identifier: numaker_x_m55m1d
+name: Nuvoton NuMaker X M55M1D
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 2048
+supported:
+  - gpio
+  - adc
+  - i2c
+  - pwm
+  - spi
+  - uart
+vendor: nuvoton

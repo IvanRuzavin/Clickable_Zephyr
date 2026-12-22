@@ -3,6 +3,7 @@
 #define _DRV_DIGITAL_OUT_H_
 
 #include "drv_name.h"
+#include "hal_gpio.h"
 
 #ifdef __cplusplus
 extern "C" {
@@ -14,9 +15,8 @@ typedef enum {
 } digital_out_err_t;
 
 typedef struct {
+	hal_gpio_pin_t pin;           /* Zephyr GPIO controller and bit */
 	pin_name_t name;              /* mikroSDK pin name */
-	const struct device *port;    /* Zephyr GPIO controller */
-	uint8_t pin;                  /* pin number on that controller */
 } digital_out_t;
 
 err_t   digital_out_init(digital_out_t *out, pin_name_t name);

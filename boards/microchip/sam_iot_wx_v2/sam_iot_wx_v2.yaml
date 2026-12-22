@@ -1,0 +1,14 @@
+identifier: sam_iot_wx_v2
+name: Microchip SAM IoT WX v2 Development Board
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 256
+supported:
+  - gpio
+  - i2c
+  - spi
+  - uart
+vendor: microchip

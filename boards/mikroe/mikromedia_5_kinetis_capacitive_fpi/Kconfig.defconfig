@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: Apache-2.0
+
+if BOARD_MIKROE_MIKROMEDIA_5_KINETIS_CAPACITIVE_FPI
+
+# Not used (see clock.c), but the SoC code needs a value.
+config OSC_XTAL0_FREQ
+	default 8000000
+
+config MCG_PRDIV0
+	default 3
+
+config MCG_VDIV0
+	default 14
+
+config MCG_FCRDIV
+	default 1
+
+endif # BOARD_MIKROE_MIKROMEDIA_5_KINETIS_CAPACITIVE_FPI

@@ -1,0 +1,16 @@
+identifier: mikroe_hexiwear_battery_pack
+name: MIKROE Hexiwear Battery Pack
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 1024
+supported:
+  - gpio
+  - adc
+  - i2c
+  - pwm
+  - spi
+  - uart
+vendor: mikroe

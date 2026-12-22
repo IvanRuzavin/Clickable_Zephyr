@@ -1,0 +1,16 @@
+identifier: numaker_iot_m467
+name: Nuvoton NuMaker IoT M467
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 1024
+supported:
+  - gpio
+  - adc
+  - i2c
+  - pwm
+  - spi
+  - uart
+vendor: nuvoton

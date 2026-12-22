@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mikromedia_4_kinetis_resistive_fpi
+  full_name: Mikromedia 4 for Kinetis Resistive FPI with frame
+  vendor: mikroe
+  socs:
+    - name: mk66f18

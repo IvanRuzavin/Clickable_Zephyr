@@ -1,0 +1,6 @@
+board:
+  name: sam_iot_wx_v2
+  full_name: SAM IoT WX v2 Development Board
+  vendor: microchip
+  socs:
+    - name: samd21g18a

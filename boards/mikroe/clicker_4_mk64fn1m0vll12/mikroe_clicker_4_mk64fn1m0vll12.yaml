@@ -1,0 +1,15 @@
+identifier: mikroe_clicker_4_mk64fn1m0vll12
+name: MIKROE CLICKER 4 for MK64FN1M0VLL12
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 1024
+supported:
+  - gpio
+  - i2c
+  - pwm
+  - spi
+  - uart
+vendor: mikroe

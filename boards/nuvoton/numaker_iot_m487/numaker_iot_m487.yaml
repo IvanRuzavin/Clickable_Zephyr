@@ -1,0 +1,12 @@
+identifier: numaker_iot_m487
+name: Nuvoton NuMaker IoT M487
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 512
+supported:
+  - gpio
+  - uart
+vendor: nuvoton

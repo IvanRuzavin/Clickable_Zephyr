@@ -1,0 +1,6 @@
+board:
+  name: mikroe_hexiwear_workstation
+  full_name: Hexiwear Workstation
+  vendor: mikroe
+  socs:
+    - name: mk64f12

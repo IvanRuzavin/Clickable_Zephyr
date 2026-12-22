@@ -15,7 +15,7 @@ typedef uintptr_t handle_t;
 
 typedef uint16_t hal_pin_name_t;
 typedef uint8_t  hal_port_name_t;
-typedef uint16_t hal_port_size_t;
+typedef uint32_t hal_port_size_t;  /* wide enough for every vendor's ports */
 
 /* From mikroSDK hal_target.h; a few click libraries compare against these. */
 typedef enum {

@@ -1,0 +1,6 @@
+board:
+  name: sam_iot_wg
+  full_name: SAM IoT WG Development Board
+  vendor: microchip
+  socs:
+    - name: samd21g18a

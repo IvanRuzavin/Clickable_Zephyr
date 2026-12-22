@@ -1,0 +1,16 @@
+identifier: mikroe_mikromedia_4_kinetis_capacitive_fpi
+name: MIKROE Mikromedia 4 for Kinetis Capacitive FPI with frame
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 1024
+supported:
+  - gpio
+  - adc
+  - i2c
+  - pwm
+  - spi
+  - uart
+vendor: mikroe

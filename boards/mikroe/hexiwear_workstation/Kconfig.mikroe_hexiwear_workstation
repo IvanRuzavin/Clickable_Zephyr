@@ -1,0 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+
+config BOARD_MIKROE_HEXIWEAR_WORKSTATION
+	select SOC_MK64F12
+	select SOC_PART_NUMBER_MK64FN1M0VDC12

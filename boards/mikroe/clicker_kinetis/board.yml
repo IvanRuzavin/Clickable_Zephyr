@@ -1,0 +1,6 @@
+board:
+  name: mikroe_clicker_kinetis
+  full_name: Kinetis Clicker
+  vendor: mikroe
+  socs:
+    - name: mk22f51212

@@ -27,6 +27,8 @@ extern "C" {
 #define MIKROBUS_1_TX GPIO_PG0
 #define MIKROBUS_1_SCL GPIO_PC12
 #define MIKROBUS_1_SDA GPIO_PC11
+#define BUTTON0 GPIO_PI11
+#define BUTTON1 GPIO_PH1
 #define LED_R GPIO_PH4
 #define LED_Y GPIO_PD6
 #define LED_G GPIO_PD5

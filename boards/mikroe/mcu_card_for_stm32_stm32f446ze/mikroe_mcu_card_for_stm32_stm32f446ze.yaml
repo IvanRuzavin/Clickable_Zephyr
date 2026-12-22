@@ -1,0 +1,11 @@
+identifier: mikroe_mcu_card_for_stm32_stm32f446ze
+name: MIKROE MCU CARD for STM32 STM32F446ZE
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 512
+supported:
+  - gpio
+vendor: mikroe

@@ -1,0 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
+
+config SHIELD_MIKROE_EASYMX_PRO_V7_FOR_STM32
+	def_bool $(shields_list_contains,mikroe_easymx_pro_v7_for_stm32)

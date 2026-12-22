@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mcu_card_3_for_stm32_stm32f091rc
+  full_name: MCU CARD 3 for STM32 STM32F091RC
+  vendor: mikroe
+  socs:
+    - name: stm32f091xc

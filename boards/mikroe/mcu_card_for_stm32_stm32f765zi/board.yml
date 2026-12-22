@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mcu_card_for_stm32_stm32f765zi
+  full_name: MCU CARD for STM32 STM32F765ZI
+  vendor: mikroe
+  socs:
+    - name: stm32f765xx

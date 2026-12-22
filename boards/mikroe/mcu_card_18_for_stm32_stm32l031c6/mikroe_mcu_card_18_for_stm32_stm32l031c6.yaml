@@ -1,0 +1,11 @@
+identifier: mikroe_mcu_card_18_for_stm32_stm32l031c6
+name: MIKROE MCU CARD 18 for STM32 STM32L031C6
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 32
+supported:
+  - gpio
+vendor: mikroe

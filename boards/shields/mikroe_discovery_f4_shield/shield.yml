@@ -1,0 +1,11 @@
+shield:
+  name: mikroe_discovery_f4_shield
+  full_name: STM32F4 Discovery Shield
+  vendor: mikroe
+  supported_features:
+    - gpio
+    - spi
+    - i2c
+    - uart
+    - adc
+    - pwm

@@ -1,0 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
+
+config SHIELD_MIKROE_MICROMOD_MIKROBUS_CARRIER
+	def_bool $(shields_list_contains,mikroe_micromod_mikrobus_carrier)

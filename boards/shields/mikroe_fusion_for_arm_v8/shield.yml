@@ -1,0 +1,11 @@
+shield:
+  name: mikroe_fusion_for_arm_v8
+  full_name: Fusion for ARM v8
+  vendor: mikroe
+  supported_features:
+    - gpio
+    - spi
+    - i2c
+    - uart
+    - adc
+    - pwm

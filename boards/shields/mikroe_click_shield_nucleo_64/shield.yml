@@ -1,0 +1,11 @@
+shield:
+  name: mikroe_click_shield_nucleo_64
+  full_name: Click Shield for Nucleo-64
+  vendor: mikroe
+  supported_features:
+    - gpio
+    - spi
+    - i2c
+    - uart
+    - adc
+    - pwm

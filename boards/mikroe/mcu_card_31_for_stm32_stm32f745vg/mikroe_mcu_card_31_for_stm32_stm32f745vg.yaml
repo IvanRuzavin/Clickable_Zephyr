@@ -1,0 +1,11 @@
+identifier: mikroe_mcu_card_31_for_stm32_stm32f745vg
+name: MIKROE MCU CARD 31 for STM32 STM32F745VG
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 1024
+supported:
+  - gpio
+vendor: mikroe

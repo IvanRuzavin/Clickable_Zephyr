@@ -1,0 +1,11 @@
+identifier: mikroe_mcu_card_13_for_stm32_stm32l4s5zi
+name: MIKROE MCU CARD 13 for STM32 STM32L4S5ZI
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 2048
+supported:
+  - gpio
+vendor: mikroe

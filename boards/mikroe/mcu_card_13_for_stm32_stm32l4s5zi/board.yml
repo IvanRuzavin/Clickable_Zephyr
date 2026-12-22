@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mcu_card_13_for_stm32_stm32l4s5zi
+  full_name: MCU CARD 13 for STM32 STM32L4S5ZI
+  vendor: mikroe
+  socs:
+    - name: stm32l4s5xx

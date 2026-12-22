@@ -9,7 +9,8 @@ builds with plain CMake + Ninja (no west, no workspace): ZEPHYR_BASE, -DBOARD an
 -DZEPHYR_MODULES. The toolchain is the Zephyr SDK (ZEPHYR_SDK_INSTALL_DIR).
 
   quick  hello_world once per (HALs, architecture, board kind), and a Click example
-         once per HAL set on boards with a mikroBUS mapping
+         once per HAL set on boards with a mikroBUS mapping, and once per click shield
+         and per board that takes MCU cards
   all    hello_world on every board
 """
 import argparse
@@ -35,11 +36,15 @@ def plan(boards, which):
     for b in {b["target"]: b for b in reversed(boards)}.values():
         key = (tuple(b["hals"]), b["arch"], b["kind"])
         if which == "all" or key not in seen:
-            jobs.append((b, "hello_world"))
+            jobs.append((b, "hello_world", None))
             seen.add(key)
         if which == "quick" and b["mikrobus"] and tuple(b["hals"]) not in seen_click:
-            jobs.append((b, "click_example"))
+            jobs.append((b, "click_example", None))
             seen_click.add(tuple(b["hals"]))
+        for s in b.get("shields", []) if which == "quick" else []:
+            if s["id"] not in seen_click:
+                jobs.append((b, "click_example", s["id"]))
+                seen_click.add(s["id"])
     return jobs
 
 
@@ -64,9 +69,9 @@ def main():
     env = dict(os.environ, ZEPHYR_BASE=str(zephyr_base), ZEPHYR_TOOLCHAIN_VARIANT="zephyr")
 
     def build(job):
-        board, app = job
+        board, app, shield = job
         modules = common + [str(work / h) for h in board["hals"]]
-        name = f"{board['target'].replace('/', '_')}-{app}"
+        name = f"{board['target'].replace('/', '_')}-{app}{'-' + shield if shield else ''}"
         out = work / "builds" / name
         src = zephyr_base / "samples" / "hello_world" if app == "hello_world" \
             else base / "clickable" / "samples" / "click_example"
@@ -74,13 +79,15 @@ def main():
                f"-DZEPHYR_MODULES={';'.join(modules)}", f"-DPython3_EXECUTABLE={sys.executable}"]
         if app == "click_example":
             cmd += [f"-DCLICK={CLICK}", f"-DMIKROSDK_CLICKS_DIR={clicks}"]
+        if shield:
+            cmd.append(f"-DSHIELD={shield}")
         log = work / "builds" / f"{name}.log"
         log.parent.mkdir(parents=True, exist_ok=True)
         with open(log, "w") as f:
             ok = subprocess.run(cmd, env=env, stdout=f, stderr=subprocess.STDOUT).returncode == 0 and \
                 subprocess.run(["cmake", "--build", str(out)], env=env, stdout=f, stderr=subprocess.STDOUT).returncode == 0
         shutil.rmtree(out, ignore_errors=True)
-        return board["target"], app, ok, log
+        return board["target"], f"{app} {shield or ''}".strip(), ok, log
 
     # Click sources are fetched once before parallel builds would race for them.
     subprocess.run([sys.executable, str(base / "clickable" / "scripts" / "fetch_click.py"), CLICK,

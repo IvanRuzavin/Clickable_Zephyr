@@ -1,0 +1,11 @@
+identifier: mikroe_sibrain_for_stm32l4r5zi
+name: MIKROE SIBRAIN for STM32L4R5ZI
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 2048
+supported:
+  - gpio
+vendor: mikroe

@@ -29,7 +29,8 @@ on:
       - "snippets/**"
       - "samples/**"
       - "zephyr/**"
-      - "scripts/boards/boards.json"
+      - "scripts/boards/*.json"
+      - "scripts/gen_*.py"
       - "scripts/release/**"
       - ".github/workflows/zephyr-packages.yml"
 

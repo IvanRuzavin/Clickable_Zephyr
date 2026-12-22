@@ -1,0 +1,6 @@
+board:
+  name: mikroe_sibrain_for_stm32h743zi
+  full_name: SIBRAIN for STM32H743ZI
+  vendor: mikroe
+  socs:
+    - name: stm32h743xx

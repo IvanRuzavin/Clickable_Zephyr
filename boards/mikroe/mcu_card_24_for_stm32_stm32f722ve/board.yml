@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mcu_card_24_for_stm32_stm32f722ve
+  full_name: MCU CARD 24 for STM32 STM32F722VE
+  vendor: mikroe
+  socs:
+    - name: stm32f722xx

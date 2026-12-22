@@ -1,0 +1,11 @@
+shield:
+  name: mikroe_micromod_mikrobus_carrier
+  full_name: Sparkfun MicroMod MikroBUS Carrier
+  vendor: mikroe
+  supported_features:
+    - gpio
+    - spi
+    - i2c
+    - uart
+    - adc
+    - pwm

@@ -1,0 +1,11 @@
+identifier: mikroe_mcu_card_7_for_stm32_stm32f030rc
+name: MIKROE MCU CARD 7 for STM32 STM32F030RC
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 256
+supported:
+  - gpio
+vendor: mikroe

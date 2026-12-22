@@ -139,10 +139,15 @@ def board_arch(directory, target, name):
 
 def boards_manifest():
     spec = json.loads(SPEC.read_text())["boards"]
+    # An MCU card is a board; the boards it plugs into are its shields, each with their own
+    # "necto" uids. A tool finds the card by "devices", then the shield by the board uid.
+    cards = json.loads((SPEC.parent / "cards.json").read_text())["cards"]
+    spec += [{**c, "kind": "card", "necto": [], "devices": [c["necto"]]} for c in cards]
+    shields = json.loads((SPEC.parent / "shields.json").read_text())
     dirs, vendors = board_dirs(), soc_vendors()
     out = []
     for e in spec:
-        if e["kind"] not in ("generated", "upstream", "manual", "zephyr"):
+        if e["kind"] not in ("generated", "upstream", "manual", "zephyr", "card"):
             continue
         name = e["zephyr"]
         target = e.get("target", name)
@@ -153,7 +158,9 @@ def boards_manifest():
         out.append({"target": target, "zephyr": name, "name": e["name"], "kind": e["kind"],
                     "mcu": e.get("mcu", ""), "socs": socs, "arch": board_arch(directory, target, name),
                     "hals": hals, "necto": e.get("necto", []),
-                    "mikrobus": e["kind"] != "zephyr"})
+                    **({"devices": e["devices"]} if "devices" in e else {}),
+                    "mikrobus": e["kind"] not in ("zephyr", "card") or name in shields["own_mikrobus"],
+                    "shields": shields["shields"].get(name, [])})
     return out
 
 

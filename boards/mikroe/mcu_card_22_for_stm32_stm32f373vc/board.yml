@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mcu_card_22_for_stm32_stm32f373vc
+  full_name: MCU CARD 22 for STM32 STM32F373VC
+  vendor: mikroe
+  socs:
+    - name: stm32f373xc

@@ -1,0 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
+
+config SHIELD_MIKROE_CLICK_SHIELD_NUCLEO_144
+	def_bool $(shields_list_contains,mikroe_click_shield_nucleo_144)

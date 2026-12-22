@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mcu_card_10_for_stm32_stm32f107vc
+  full_name: MCU CARD 10 for STM32 STM32F107VC
+  vendor: mikroe
+  socs:
+    - name: stm32f107xc

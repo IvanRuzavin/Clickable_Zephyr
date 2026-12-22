@@ -1,0 +1,11 @@
+identifier: mikroe_mcu_card_9_for_stm32_stm32f373rc
+name: MIKROE MCU CARD 9 for STM32 STM32F373RC
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 256
+supported:
+  - gpio
+vendor: mikroe

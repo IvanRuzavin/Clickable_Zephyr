@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mcu_card_for_stm32_stm32f746zg
+  full_name: MCU CARD for STM32 STM32F746ZG
+  vendor: mikroe
+  socs:
+    - name: stm32f746xx

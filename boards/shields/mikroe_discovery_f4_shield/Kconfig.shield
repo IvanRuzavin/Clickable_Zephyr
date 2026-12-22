@@ -1,0 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
+
+config SHIELD_MIKROE_DISCOVERY_F4_SHIELD
+	def_bool $(shields_list_contains,mikroe_discovery_f4_shield)

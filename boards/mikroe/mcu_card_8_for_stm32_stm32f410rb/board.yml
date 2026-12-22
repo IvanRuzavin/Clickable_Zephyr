@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mcu_card_8_for_stm32_stm32f410rb
+  full_name: MCU CARD 8 for STM32 STM32F410RB
+  vendor: mikroe
+  socs:
+    - name: stm32f410rx

@@ -1,0 +1,999 @@
+{
+ "cards": [
+  {
+   "mikrosdk": "easymx_pro_v7_for_stm32_mcucard_with_stm32f107vct6",
+   "name": "EasyMx PRO v7 for STM32 MCUcard with STM32F107VCT6",
+   "vendor": "stm32",
+   "mcu": "STM32F107VC",
+   "zephyr": "mikroe_easymx_pro_v7_for_stm32_mcucard_with_stm32f107vct6",
+   "dir": "easymx_pro_v7_for_stm32_mcucard_with_stm32f107vct6",
+   "necto": "EASYMX_PRO_V7_FOR_STM32_MCUCARD_WITH_STM32F107VCT6",
+   "bases": [
+    "mikroe_easymx_pro_v7_for_stm32"
+   ]
+  },
+  {
+   "mikrosdk": "easymx_pro_v7_for_stm32_mcucard_with_stm32f207vgt6",
+   "name": "EasyMx PRO v7 for STM32 MCUcard with STM32F207VGT6",
+   "vendor": "stm32",
+   "mcu": "STM32F207VG",
+   "zephyr": "mikroe_easymx_pro_v7_for_stm32_mcucard_with_stm32f207vgt6",
+   "dir": "easymx_pro_v7_for_stm32_mcucard_with_stm32f207vgt6",
+   "necto": "EASYMX_PRO_V7_FOR_STM32_MCUCARD_WITH_STM32F207VGT6",
+   "bases": [
+    "mikroe_easymx_pro_v7_for_stm32"
+   ]
+  },
+  {
+   "mikrosdk": "easymx_pro_v7_for_stm32_mcucard_with_stm32f407vgt6",
+   "name": "EasyMx PRO v7 for STM32 MCUcard with STM32F407VGT6",
+   "vendor": "stm32",
+   "mcu": "STM32F407VG",
+   "zephyr": "mikroe_easymx_pro_v7_for_stm32_mcucard_with_stm32f407vgt6",
+   "dir": "easymx_pro_v7_for_stm32_mcucard_with_stm32f407vgt6",
+   "necto": "EASYMX_PRO_V7_FOR_STM32_MCUCARD_WITH_STM32F407VGT6",
+   "bases": [
+    "mikroe_easymx_pro_v7_for_stm32"
+   ]
+  },
+  {
+   "mikrosdk": "easymx_pro_v7_for_stm32_mcucard_with_stm32f746vgt6",
+   "name": "EasyMx PRO v7 for STM32 MCUcard with STM32F746VGT6",
+   "vendor": "stm32",
+   "mcu": "STM32F746VG",
+   "zephyr": "mikroe_easymx_pro_v7_for_stm32_mcucard_with_stm32f746vgt6",
+   "dir": "easymx_pro_v7_for_stm32_mcucard_with_stm32f746vgt6",
+   "necto": "EASYMX_PRO_V7_FOR_STM32_MCUCARD_WITH_STM32F746VGT6",
+   "bases": [
+    "mikroe_easymx_pro_v7_for_stm32"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_10_for_stm32",
+   "name": "MCU CARD 10 for STM32 STM32F107VC",
+   "vendor": "stm32",
+   "mcu": "STM32F107VC",
+   "zephyr": "mikroe_mcu_card_10_for_stm32_stm32f107vc",
+   "dir": "mcu_card_10_for_stm32_stm32f107vc",
+   "necto": "MCU_CARD_10_FOR_STM32_STM32F107VC",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_11_for_stm32",
+   "name": "MCU CARD 11 for STM32 STM32F302VC",
+   "vendor": "stm32",
+   "mcu": "STM32F302VC",
+   "zephyr": "mikroe_mcu_card_11_for_stm32_stm32f302vc",
+   "dir": "mcu_card_11_for_stm32_stm32f302vc",
+   "necto": "MCU_CARD_11_FOR_STM32_STM32F302VC",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_11_for_stm32",
+   "name": "MCU CARD 11 for STM32 STM32F303VE",
+   "vendor": "stm32",
+   "mcu": "STM32F303VE",
+   "zephyr": "mikroe_mcu_card_11_for_stm32_stm32f303ve",
+   "dir": "mcu_card_11_for_stm32_stm32f303ve",
+   "necto": "MCU_CARD_11_FOR_STM32_STM32F303VE",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_13_for_stm32",
+   "name": "MCU CARD 13 for STM32 STM32F100ZE",
+   "vendor": "stm32",
+   "mcu": "STM32F100ZE",
+   "zephyr": "mikroe_mcu_card_13_for_stm32_stm32f100ze",
+   "dir": "mcu_card_13_for_stm32_stm32f100ze",
+   "necto": "MCU_CARD_13_FOR_STM32_STM32F100ZE",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker",
+    "mikroe_mikromedia_7_capacitive",
+    "mikroe_mikromedia_7_resistive",
+    "mikroe_mikromedia_7_resistive_fpi"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_13_for_stm32",
+   "name": "MCU CARD 13 for STM32 STM32L4S5ZI",
+   "vendor": "stm32",
+   "mcu": "STM32L4S5ZI",
+   "zephyr": "mikroe_mcu_card_13_for_stm32_stm32l4s5zi",
+   "dir": "mcu_card_13_for_stm32_stm32l4s5zi",
+   "necto": "MCU_CARD_13_FOR_STM32_STM32L4S5ZI",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker",
+    "mikroe_mikromedia_7_capacitive",
+    "mikroe_mikromedia_7_resistive",
+    "mikroe_mikromedia_7_resistive_fpi"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_15_for_stm32",
+   "name": "MCU CARD 15 for STM32 STM32F723ZE",
+   "vendor": "stm32",
+   "mcu": "STM32F723ZE",
+   "zephyr": "mikroe_mcu_card_15_for_stm32_stm32f723ze",
+   "dir": "mcu_card_15_for_stm32_stm32f723ze",
+   "necto": "MCU_CARD_15_FOR_STM32_STM32F723ZE",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker",
+    "mikroe_mikromedia_7_capacitive",
+    "mikroe_mikromedia_7_resistive",
+    "mikroe_mikromedia_7_resistive_fpi"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_16_for_stm32",
+   "name": "MCU CARD 16 for STM32 STM32L432KC",
+   "vendor": "stm32",
+   "mcu": "STM32L432KC",
+   "zephyr": "mikroe_mcu_card_16_for_stm32_stm32l432kc",
+   "dir": "mcu_card_16_for_stm32_stm32l432kc",
+   "necto": "MCU_CARD_16_FOR_STM32_STM32L432KC",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_18_for_stm32",
+   "name": "MCU CARD 18 for STM32 STM32L031C6",
+   "vendor": "stm32",
+   "mcu": "STM32L031C6",
+   "zephyr": "mikroe_mcu_card_18_for_stm32_stm32l031c6",
+   "dir": "mcu_card_18_for_stm32_stm32l031c6",
+   "necto": "MCU_CARD_18_FOR_STM32_STM32L031C6",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_19_for_stm32",
+   "name": "MCU CARD 19 for STM32 STM32F031C6",
+   "vendor": "stm32",
+   "mcu": "STM32F031C6",
+   "zephyr": "mikroe_mcu_card_19_for_stm32_stm32f031c6",
+   "dir": "mcu_card_19_for_stm32_stm32f031c6",
+   "necto": "MCU_CARD_19_FOR_STM32_STM32F031C6",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_22_for_stm32",
+   "name": "MCU CARD 22 for STM32 STM32F373VC",
+   "vendor": "stm32",
+   "mcu": "STM32F373VC",
+   "zephyr": "mikroe_mcu_card_22_for_stm32_stm32f373vc",
+   "dir": "mcu_card_22_for_stm32_stm32f373vc",
+   "necto": "MCU_CARD_22_FOR_STM32_STM32F373VC",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_23_for_stm32",
+   "name": "MCU CARD 23 for STM32 STM32F767BI",
+   "vendor": "stm32",
+   "mcu": "STM32F767BI",
+   "zephyr": "mikroe_mcu_card_23_for_stm32_stm32f767bi",
+   "dir": "mcu_card_23_for_stm32_stm32f767bi",
+   "necto": "MCU_CARD_23_FOR_STM32_STM32F767BI",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker",
+    "mikroe_mikromedia_7_capacitive",
+    "mikroe_mikromedia_7_resistive",
+    "mikroe_mikromedia_7_resistive_fpi"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_24_for_stm32",
+   "name": "MCU CARD 24 for STM32 STM32F722VE",
+   "vendor": "stm32",
+   "mcu": "STM32F722VE",
+   "zephyr": "mikroe_mcu_card_24_for_stm32_stm32f722ve",
+   "dir": "mcu_card_24_for_stm32_stm32f722ve",
+   "necto": "MCU_CARD_24_FOR_STM32_STM32F722VE",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_26_for_stm32",
+   "name": "MCU CARD 26 for STM32 STM32F469II",
+   "vendor": "stm32",
+   "mcu": "STM32F469II",
+   "zephyr": "mikroe_mcu_card_26_for_stm32_stm32f469ii",
+   "dir": "mcu_card_26_for_stm32_stm32f469ii",
+   "necto": "MCU_CARD_26_FOR_STM32_STM32F469II",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker",
+    "mikroe_mikromedia_7_capacitive",
+    "mikroe_mikromedia_7_resistive",
+    "mikroe_mikromedia_7_resistive_fpi"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_29_for_stm32",
+   "name": "MCU CARD 29 for STM32 STM32F401RB",
+   "vendor": "stm32",
+   "mcu": "STM32F401RB",
+   "zephyr": "mikroe_mcu_card_29_for_stm32_stm32f401rb",
+   "dir": "mcu_card_29_for_stm32_stm32f401rb",
+   "necto": "MCU_CARD_29_FOR_STM32_STM32F401RB",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_29_for_stm32",
+   "name": "MCU CARD 29 for STM32 STM32F405RG",
+   "vendor": "stm32",
+   "mcu": "STM32F405RG",
+   "zephyr": "mikroe_mcu_card_29_for_stm32_stm32f405rg",
+   "dir": "mcu_card_29_for_stm32_stm32f405rg",
+   "necto": "MCU_CARD_29_FOR_STM32_STM32F405RG",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_29_for_stm32",
+   "name": "MCU CARD 29 for STM32 STM32F411RE",
+   "vendor": "stm32",
+   "mcu": "STM32F411RE",
+   "zephyr": "mikroe_mcu_card_29_for_stm32_stm32f411re",
+   "dir": "mcu_card_29_for_stm32_stm32f411re",
+   "necto": "MCU_CARD_29_FOR_STM32_STM32F411RE",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_29_for_stm32",
+   "name": "MCU CARD 29 for STM32 STM32F412RE",
+   "vendor": "stm32",
+   "mcu": "STM32F412RE",
+   "zephyr": "mikroe_mcu_card_29_for_stm32_stm32f412re",
+   "dir": "mcu_card_29_for_stm32_stm32f412re",
+   "necto": "MCU_CARD_29_FOR_STM32_STM32F412RE",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_29_for_stm32",
+   "name": "MCU CARD 29 for STM32 STM32F413RH",
+   "vendor": "stm32",
+   "mcu": "STM32F413RH",
+   "zephyr": "mikroe_mcu_card_29_for_stm32_stm32f413rh",
+   "dir": "mcu_card_29_for_stm32_stm32f413rh",
+   "necto": "MCU_CARD_29_FOR_STM32_STM32F413RH",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_29_for_stm32",
+   "name": "MCU CARD 29 for STM32 STM32F423RH",
+   "vendor": "stm32",
+   "mcu": "STM32F423RH",
+   "zephyr": "mikroe_mcu_card_29_for_stm32_stm32f423rh",
+   "dir": "mcu_card_29_for_stm32_stm32f423rh",
+   "necto": "MCU_CARD_29_FOR_STM32_STM32F423RH",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_29_for_stm32",
+   "name": "MCU CARD 29 for STM32 STM32F446RE",
+   "vendor": "stm32",
+   "mcu": "STM32F446RE",
+   "zephyr": "mikroe_mcu_card_29_for_stm32_stm32f446re",
+   "dir": "mcu_card_29_for_stm32_stm32f446re",
+   "necto": "MCU_CARD_29_FOR_STM32_STM32F446RE",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_2_for_stm32",
+   "name": "MCU CARD 2 for STM32 STM32F042K6",
+   "vendor": "stm32",
+   "mcu": "STM32F042K6",
+   "zephyr": "mikroe_mcu_card_2_for_stm32_stm32f042k6",
+   "dir": "mcu_card_2_for_stm32_stm32f042k6",
+   "necto": "MCU_CARD_2_FOR_STM32_STM32F042K6",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_31_for_stm32",
+   "name": "MCU CARD 31 for STM32 STM32F745VG",
+   "vendor": "stm32",
+   "mcu": "STM32F745VG",
+   "zephyr": "mikroe_mcu_card_31_for_stm32_stm32f745vg",
+   "dir": "mcu_card_31_for_stm32_stm32f745vg",
+   "necto": "MCU_CARD_31_FOR_STM32_STM32F745VG",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_33_for_stm32",
+   "name": "MCU CARD 33 for STM32 STM32F103RC",
+   "vendor": "stm32",
+   "mcu": "STM32F103RC",
+   "zephyr": "mikroe_mcu_card_33_for_stm32_stm32f103rc",
+   "dir": "mcu_card_33_for_stm32_stm32f103rc",
+   "necto": "MCU_CARD_33_FOR_STM32_STM32F103RC",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_3_for_stm32",
+   "name": "MCU CARD 3 for STM32 STM32F091RC",
+   "vendor": "stm32",
+   "mcu": "STM32F091RC",
+   "zephyr": "mikroe_mcu_card_3_for_stm32_stm32f091rc",
+   "dir": "mcu_card_3_for_stm32_stm32f091rc",
+   "necto": "MCU_CARD_3_FOR_STM32_STM32F091RC",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_3_for_stm32",
+   "name": "MCU CARD 3 for STM32 STM32F303RC",
+   "vendor": "stm32",
+   "mcu": "STM32F303RC",
+   "zephyr": "mikroe_mcu_card_3_for_stm32_stm32f303rc",
+   "dir": "mcu_card_3_for_stm32_stm32f303rc",
+   "necto": "MCU_CARD_3_FOR_STM32_STM32F303RC",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_3_for_stm32",
+   "name": "MCU CARD 3 for STM32 STM32L073RZ",
+   "vendor": "stm32",
+   "mcu": "STM32L073RZ",
+   "zephyr": "mikroe_mcu_card_3_for_stm32_stm32l073rz",
+   "dir": "mcu_card_3_for_stm32_stm32l073rz",
+   "necto": "MCU_CARD_3_FOR_STM32_STM32L073RZ",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_3_for_stm32",
+   "name": "MCU CARD 3 for STM32 STM32L152RE",
+   "vendor": "stm32",
+   "mcu": "STM32L152RE",
+   "zephyr": "mikroe_mcu_card_3_for_stm32_stm32l152re",
+   "dir": "mcu_card_3_for_stm32_stm32l152re",
+   "necto": "MCU_CARD_3_FOR_STM32_STM32L152RE",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_3_for_stm32",
+   "name": "MCU CARD 3 for STM32 STM32L4A6RG",
+   "vendor": "stm32",
+   "mcu": "STM32L4A6RG",
+   "zephyr": "mikroe_mcu_card_3_for_stm32_stm32l4a6rg",
+   "dir": "mcu_card_3_for_stm32_stm32l4a6rg",
+   "necto": "MCU_CARD_3_FOR_STM32_STM32L4A6RG",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_4_for_stm32",
+   "name": "MCU CARD 4 for STM32 STM32F429NI",
+   "vendor": "stm32",
+   "mcu": "STM32F429NI",
+   "zephyr": "mikroe_mcu_card_4_for_stm32_stm32f429ni",
+   "dir": "mcu_card_4_for_stm32_stm32f429ni",
+   "necto": "MCU_CARD_4_FOR_STM32_STM32F429NI",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker",
+    "mikroe_mikromedia_7_capacitive",
+    "mikroe_mikromedia_7_resistive",
+    "mikroe_mikromedia_7_resistive_fpi"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_6_for_stm32",
+   "name": "MCU CARD 6 for STM32 STM32F042C6",
+   "vendor": "stm32",
+   "mcu": "STM32F042C6",
+   "zephyr": "mikroe_mcu_card_6_for_stm32_stm32f042c6",
+   "dir": "mcu_card_6_for_stm32_stm32f042c6",
+   "necto": "MCU_CARD_6_FOR_STM32_STM32F042C6",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_7_for_stm32",
+   "name": "MCU CARD 7 for STM32 STM32F030RC",
+   "vendor": "stm32",
+   "mcu": "STM32F030RC",
+   "zephyr": "mikroe_mcu_card_7_for_stm32_stm32f030rc",
+   "dir": "mcu_card_7_for_stm32_stm32f030rc",
+   "necto": "MCU_CARD_7_FOR_STM32_STM32F030RC",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_7_for_stm32",
+   "name": "MCU CARD 7 for STM32 STM32F334R8",
+   "vendor": "stm32",
+   "mcu": "STM32F334R8",
+   "zephyr": "mikroe_mcu_card_7_for_stm32_stm32f334r8",
+   "dir": "mcu_card_7_for_stm32_stm32f334r8",
+   "necto": "MCU_CARD_7_FOR_STM32_STM32F334R8",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_8_for_stm32",
+   "name": "MCU CARD 8 for STM32 STM32F410RB",
+   "vendor": "stm32",
+   "mcu": "STM32F410RB",
+   "zephyr": "mikroe_mcu_card_8_for_stm32_stm32f410rb",
+   "dir": "mcu_card_8_for_stm32_stm32f410rb",
+   "necto": "MCU_CARD_8_FOR_STM32_STM32F410RB",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_9_for_stm32",
+   "name": "MCU CARD 9 for STM32 STM32F373RC",
+   "vendor": "stm32",
+   "mcu": "STM32F373RC",
+   "zephyr": "mikroe_mcu_card_9_for_stm32_stm32f373rc",
+   "dir": "mcu_card_9_for_stm32_stm32f373rc",
+   "necto": "MCU_CARD_9_FOR_STM32_STM32F373RC",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_for_kinetis",
+   "name": "MCU CARD for Kinetis MK64FN1M0VDC12",
+   "vendor": "nxp_kinetis",
+   "mcu": "MK64FN1M0VDC12",
+   "zephyr": "mikroe_mcu_card_for_kinetis_mk64fn1m0vdc12",
+   "dir": "mcu_card_for_kinetis_mk64fn1m0vdc12",
+   "necto": "MCU_CARD_FOR_KINETIS_MK64FN1M0VDC12",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_kinetis_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_for_kinetis",
+   "name": "MCU CARD for Kinetis MK64FX512VDC12",
+   "vendor": "nxp_kinetis",
+   "mcu": "MK64FX512VDC12",
+   "zephyr": "mikroe_mcu_card_for_kinetis_mk64fx512vdc12",
+   "dir": "mcu_card_for_kinetis_mk64fx512vdc12",
+   "necto": "MCU_CARD_FOR_KINETIS_MK64FX512VDC12",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_kinetis_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_for_risc_v",
+   "name": "SIBRAIN for GD32VF103VBT6",
+   "vendor": "gigadevice",
+   "mcu": "GD32VF103VBT6",
+   "zephyr": "mikroe_mcu_card_for_risc_v_gd32vf103vbt6",
+   "dir": "mcu_card_for_risc_v_gd32vf103vbt6",
+   "necto": "MCU_CARD_FOR_RISC_V",
+   "bases": [
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_for_stm32",
+   "name": "MCU CARD for STM32 STM32F207ZG",
+   "vendor": "stm32",
+   "mcu": "STM32F207ZG",
+   "zephyr": "mikroe_mcu_card_for_stm32_stm32f207zg",
+   "dir": "mcu_card_for_stm32_stm32f207zg",
+   "necto": "MCU_CARD_FOR_STM32_STM32F207ZG",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker",
+    "mikroe_mikromedia_7_capacitive",
+    "mikroe_mikromedia_7_resistive",
+    "mikroe_mikromedia_7_resistive_fpi"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_for_stm32",
+   "name": "MCU CARD for STM32 STM32F405ZG",
+   "vendor": "stm32",
+   "mcu": "STM32F405ZG",
+   "zephyr": "mikroe_mcu_card_for_stm32_stm32f405zg",
+   "dir": "mcu_card_for_stm32_stm32f405zg",
+   "necto": "MCU_CARD_FOR_STM32_STM32F405ZG",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker",
+    "mikroe_mikromedia_7_capacitive",
+    "mikroe_mikromedia_7_resistive",
+    "mikroe_mikromedia_7_resistive_fpi"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_for_stm32",
+   "name": "MCU CARD for STM32 STM32F407ZG",
+   "vendor": "stm32",
+   "mcu": "STM32F407ZG",
+   "zephyr": "mikroe_mcu_card_for_stm32_stm32f407zg",
+   "dir": "mcu_card_for_stm32_stm32f407zg",
+   "necto": "MCU_CARD_FOR_STM32_STM32F407ZG",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker",
+    "mikroe_mikromedia_7_capacitive",
+    "mikroe_mikromedia_7_resistive",
+    "mikroe_mikromedia_7_resistive_fpi"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_for_stm32",
+   "name": "MCU CARD for STM32 STM32F417ZG",
+   "vendor": "stm32",
+   "mcu": "STM32F417ZG",
+   "zephyr": "mikroe_mcu_card_for_stm32_stm32f417zg",
+   "dir": "mcu_card_for_stm32_stm32f417zg",
+   "necto": "MCU_CARD_FOR_STM32_STM32F417ZG",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker",
+    "mikroe_mikromedia_7_capacitive",
+    "mikroe_mikromedia_7_resistive",
+    "mikroe_mikromedia_7_resistive_fpi"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_for_stm32",
+   "name": "MCU CARD for STM32 STM32F427ZI",
+   "vendor": "stm32",
+   "mcu": "STM32F427ZI",
+   "zephyr": "mikroe_mcu_card_for_stm32_stm32f427zi",
+   "dir": "mcu_card_for_stm32_stm32f427zi",
+   "necto": "MCU_CARD_FOR_STM32_STM32F427ZI",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker",
+    "mikroe_mikromedia_7_capacitive",
+    "mikroe_mikromedia_7_resistive",
+    "mikroe_mikromedia_7_resistive_fpi"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_for_stm32",
+   "name": "MCU CARD for STM32 STM32F429ZI",
+   "vendor": "stm32",
+   "mcu": "STM32F429ZI",
+   "zephyr": "mikroe_mcu_card_for_stm32_stm32f429zi",
+   "dir": "mcu_card_for_stm32_stm32f429zi",
+   "necto": "MCU_CARD_FOR_STM32_STM32F429ZI",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker",
+    "mikroe_mikromedia_7_capacitive",
+    "mikroe_mikromedia_7_resistive",
+    "mikroe_mikromedia_7_resistive_fpi"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_for_stm32",
+   "name": "MCU CARD for STM32 STM32F446ZE",
+   "vendor": "stm32",
+   "mcu": "STM32F446ZE",
+   "zephyr": "mikroe_mcu_card_for_stm32_stm32f446ze",
+   "dir": "mcu_card_for_stm32_stm32f446ze",
+   "necto": "MCU_CARD_FOR_STM32_STM32F446ZE",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker",
+    "mikroe_mikromedia_7_capacitive",
+    "mikroe_mikromedia_7_resistive",
+    "mikroe_mikromedia_7_resistive_fpi"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_for_stm32",
+   "name": "MCU CARD for STM32 STM32F745ZG",
+   "vendor": "stm32",
+   "mcu": "STM32F745ZG",
+   "zephyr": "mikroe_mcu_card_for_stm32_stm32f745zg",
+   "dir": "mcu_card_for_stm32_stm32f745zg",
+   "necto": "MCU_CARD_FOR_STM32_STM32F745ZG",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker",
+    "mikroe_mikromedia_7_capacitive",
+    "mikroe_mikromedia_7_resistive",
+    "mikroe_mikromedia_7_resistive_fpi"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_for_stm32",
+   "name": "MCU CARD for STM32 STM32F746ZG",
+   "vendor": "stm32",
+   "mcu": "STM32F746ZG",
+   "zephyr": "mikroe_mcu_card_for_stm32_stm32f746zg",
+   "dir": "mcu_card_for_stm32_stm32f746zg",
+   "necto": "MCU_CARD_FOR_STM32_STM32F746ZG",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker",
+    "mikroe_mikromedia_7_capacitive",
+    "mikroe_mikromedia_7_resistive",
+    "mikroe_mikromedia_7_resistive_fpi"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_for_stm32",
+   "name": "MCU CARD for STM32 STM32F756ZG",
+   "vendor": "stm32",
+   "mcu": "STM32F756ZG",
+   "zephyr": "mikroe_mcu_card_for_stm32_stm32f756zg",
+   "dir": "mcu_card_for_stm32_stm32f756zg",
+   "necto": "MCU_CARD_FOR_STM32_STM32F756ZG",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker",
+    "mikroe_mikromedia_7_capacitive",
+    "mikroe_mikromedia_7_resistive",
+    "mikroe_mikromedia_7_resistive_fpi"
+   ]
+  },
+  {
+   "mikrosdk": "mcu_card_for_stm32",
+   "name": "MCU CARD for STM32 STM32F765ZI",
+   "vendor": "stm32",
+   "mcu": "STM32F765ZI",
+   "zephyr": "mikroe_mcu_card_for_stm32_stm32f765zi",
+   "dir": "mcu_card_for_stm32_stm32f765zi",
+   "necto": "MCU_CARD_FOR_STM32_STM32F765ZI",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker",
+    "mikroe_mikromedia_7_capacitive",
+    "mikroe_mikromedia_7_resistive",
+    "mikroe_mikromedia_7_resistive_fpi"
+   ]
+  },
+  {
+   "mikrosdk": "micromod_stm32_processor_stm32f405rg",
+   "name": "Sparkfun MicroMod STM32 Processor Board with STM32F405RG",
+   "vendor": "stm32",
+   "mcu": "STM32F405RG",
+   "zephyr": "mikroe_micromod_stm32_processor_stm32f405rg",
+   "dir": "micromod_stm32_processor_stm32f405rg",
+   "necto": "SPARKFUN_MICROMOD_WITH_STM32F405RG",
+   "bases": [
+    "mikroe_micromod_mikrobus_carrier"
+   ]
+  },
+  {
+   "mikrosdk": "sibrain_for_stm32h743zi",
+   "name": "SIBRAIN for STM32H743ZI",
+   "vendor": "stm32",
+   "mcu": "STM32H743ZI",
+   "zephyr": "mikroe_sibrain_for_stm32h743zi",
+   "dir": "sibrain_for_stm32h743zi",
+   "necto": "SIBRAIN_FOR_STM32H743ZI",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker",
+    "mikroe_mikromedia_7_capacitive",
+    "mikroe_mikromedia_7_resistive",
+    "mikroe_mikromedia_7_resistive_fpi"
+   ]
+  },
+  {
+   "mikrosdk": "sibrain_for_stm32h753zi",
+   "name": "SIBRAIN for STM32H753ZI",
+   "vendor": "stm32",
+   "mcu": "STM32H753ZI",
+   "zephyr": "mikroe_sibrain_for_stm32h753zi",
+   "dir": "sibrain_for_stm32h753zi",
+   "necto": "SIBRAIN_FOR_STM32H753ZI",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker",
+    "mikroe_mikromedia_7_capacitive",
+    "mikroe_mikromedia_7_resistive",
+    "mikroe_mikromedia_7_resistive_fpi"
+   ]
+  },
+  {
+   "mikrosdk": "sibrain_for_stm32l4r5zi",
+   "name": "SIBRAIN for STM32L4R5ZI",
+   "vendor": "stm32",
+   "mcu": "STM32L4R5ZI",
+   "zephyr": "mikroe_sibrain_for_stm32l4r5zi",
+   "dir": "sibrain_for_stm32l4r5zi",
+   "necto": "SIBRAIN_FOR_STM32L4R5ZI",
+   "bases": [
+    "mikroe_fusion_for_arm_v8",
+    "mikroe_fusion_for_stm32_v8",
+    "mikroe_uni_ds_v8",
+    "mikroe_uni_clicker",
+    "mikroe_mikromedia_7_capacitive",
+    "mikroe_mikromedia_7_resistive",
+    "mikroe_mikromedia_7_resistive_fpi"
+   ]
+  }
+ ],
+ "later": [
+  {
+   "name": "MCU CARD 10 for Kinetis MK60DN512VLQ10",
+   "mcu": "MK60DN512VLQ10",
+   "reason": "Zephyr has no support for this Kinetis part"
+  },
+  {
+   "name": "MCU CARD 13 for STM32 STM32L151ZD",
+   "mcu": "STM32L151ZD",
+   "reason": "Zephyr has this STM32 line, but not with this flash size"
+  },
+  {
+   "name": "MCU CARD 13 for STM32 STM32L152ZD",
+   "mcu": "STM32L152ZD",
+   "reason": "Zephyr has this STM32 line, but not with this flash size"
+  },
+  {
+   "name": "MCU CARD 27 for STM32 STM32F071VB",
+   "mcu": "STM32F071VB",
+   "reason": "Zephyr has this STM32 line, but not with this flash size"
+  },
+  {
+   "name": "MCU CARD 29 for STM32 STM32F205RB",
+   "mcu": "STM32F205RB",
+   "reason": "Zephyr has this STM32 line, but not with this flash size"
+  },
+  {
+   "name": "MCU CARD 29 for STM32 STM32F415RG",
+   "mcu": "STM32F415RG",
+   "reason": "Zephyr has this STM32 line, but not with this flash size"
+  },
+  {
+   "name": "MCU CARD 2 for Kinetis MK20DN128VFM5",
+   "mcu": "MK20DN128VFM5",
+   "reason": "Zephyr has no support for this Kinetis part"
+  },
+  {
+   "name": "MCU CARD 2 for Kinetis MK20DX128VFM5",
+   "mcu": "MK20DX128VFM5",
+   "reason": "Zephyr has no support for this Kinetis part"
+  },
+  {
+   "name": "MCU CARD 3 for Kinetis MKV58F1M0VLQ24",
+   "mcu": "MKV58F1M0VLQ24",
+   "reason": "Zephyr has no support for this Kinetis part"
+  },
+  {
+   "name": "MCU CARD 4 for Kinetis MK51DN512CLQ10",
+   "mcu": "MK51DN512CLQ10",
+   "reason": "Zephyr has no support for this Kinetis part"
+  },
+  {
+   "name": "MCU CARD 5 for Kinetis MKV42F128VLH16",
+   "mcu": "MKV42F128VLH16",
+   "reason": "Zephyr has no support for this Kinetis part"
+  },
+  {
+   "name": "MCU CARD 5 for Kinetis MKV42F256VLH16",
+   "mcu": "MKV42F256VLH16",
+   "reason": "Zephyr has no support for this Kinetis part"
+  },
+  {
+   "name": "MCU CARD 5 for Kinetis MKV42F64VLH16",
+   "mcu": "MKV42F64VLH16",
+   "reason": "Zephyr has no support for this Kinetis part"
+  },
+  {
+   "name": "MCU CARD 5 for Kinetis MKV44F128VLH16",
+   "mcu": "MKV44F128VLH16",
+   "reason": "Zephyr has no support for this Kinetis part"
+  },
+  {
+   "name": "MCU CARD 5 for Kinetis MKV44F256VLH16",
+   "mcu": "MKV44F256VLH16",
+   "reason": "Zephyr has no support for this Kinetis part"
+  },
+  {
+   "name": "MCU CARD 5 for Kinetis MKV44F64VLH16",
+   "mcu": "MKV44F64VLH16",
+   "reason": "Zephyr has no support for this Kinetis part"
+  },
+  {
+   "name": "MCU CARD 5 for Kinetis MKV46F128VLH16",
+   "mcu": "MKV46F128VLH16",
+   "reason": "Zephyr has no support for this Kinetis part"
+  },
+  {
+   "name": "MCU CARD 5 for Kinetis MKV46F256VLH16",
+   "mcu": "MKV46F256VLH16",
+   "reason": "Zephyr has no support for this Kinetis part"
+  },
+  {
+   "name": "MCU CARD for STM32 STM32F415ZG",
+   "mcu": "STM32F415ZG",
+   "reason": "Zephyr has this STM32 line, but not with this flash size"
+  },
+  {
+   "name": "MCU CARD for STM32 STM32F437ZG",
+   "mcu": "STM32F437ZG",
+   "reason": "Zephyr has this STM32 line, but not with this flash size"
+  },
+  {
+   "name": "MCU CARD for STM32 STM32F439ZG",
+   "mcu": "STM32F439ZG",
+   "reason": "Zephyr has this STM32 line, but not with this flash size"
+  },
+  {
+   "name": "MCU CARD for STM32 STM32F767ZG",
+   "mcu": "STM32F767ZG",
+   "reason": "Zephyr has this STM32 line, but not with this flash size"
+  }
+ ]
+}

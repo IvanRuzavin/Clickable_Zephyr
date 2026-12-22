@@ -1,0 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
+
+config SHIELD_MIKROE_FUSION_FOR_STM32_V8
+	def_bool $(shields_list_contains,mikroe_fusion_for_stm32_v8)

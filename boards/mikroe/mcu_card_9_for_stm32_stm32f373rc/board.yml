@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mcu_card_9_for_stm32_stm32f373rc
+  full_name: MCU CARD 9 for STM32 STM32F373RC
+  vendor: mikroe
+  socs:
+    - name: stm32f373xc

@@ -63,12 +63,21 @@ boards:
   "/ek_rx74n(/.*)?/":
     append:
       EXTRA_DTC_OVERLAY_FILE: boards/ek_rx74n.overlay
+  "/frdm_mcxa153(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/frdm_mcxa153.overlay
   "/hexiwear(/.*)?/":
     append:
       EXTRA_DTC_OVERLAY_FILE: boards/hexiwear.overlay
   "/lpcxpresso55s06(/.*)?/":
     append:
       EXTRA_DTC_OVERLAY_FILE: boards/lpcxpresso55s06.overlay
+  "/lpcxpresso55s28(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/lpcxpresso55s28.overlay
+  "/lpcxpresso55s69(/.*)?/":
+    append:
+      EXTRA_DTC_OVERLAY_FILE: boards/lpcxpresso55s69.overlay
   "/mikroe_clicker_2(/.*)?/":
     append:
       EXTRA_DTC_OVERLAY_FILE: boards/mikroe_clicker_2.overlay

@@ -1,0 +1,11 @@
+identifier: mikroe_mcu_card_13_for_stm32_stm32f100ze
+name: MIKROE MCU CARD 13 for STM32 STM32F100ZE
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 512
+supported:
+  - gpio
+vendor: mikroe

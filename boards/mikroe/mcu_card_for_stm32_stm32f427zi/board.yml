@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mcu_card_for_stm32_stm32f427zi
+  full_name: MCU CARD for STM32 STM32F427ZI
+  vendor: mikroe
+  socs:
+    - name: stm32f427xx

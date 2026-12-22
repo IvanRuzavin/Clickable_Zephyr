@@ -1,0 +1,11 @@
+identifier: mikroe_mcu_card_24_for_stm32_stm32f722ve
+name: MIKROE MCU CARD 24 for STM32 STM32F722VE
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 512
+supported:
+  - gpio
+vendor: mikroe

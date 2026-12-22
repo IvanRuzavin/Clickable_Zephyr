@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: Apache-2.0
+
+if BOARD_MIKROE_MCU_CARD_3_FOR_STM32_STM32F303RC
+
+# The console UART is on the board the card is plugged into (its shield).
+DT_CHOSEN_Z_CONSOLE := zephyr,console
+
+config SERIAL
+	default y if $(dt_chosen_enabled,$(DT_CHOSEN_Z_CONSOLE))
+
+config CONSOLE
+	default y if $(dt_chosen_enabled,$(DT_CHOSEN_Z_CONSOLE))
+
+config UART_CONSOLE
+	default y if $(dt_chosen_enabled,$(DT_CHOSEN_Z_CONSOLE))
+
+endif # BOARD_MIKROE_MCU_CARD_3_FOR_STM32_STM32F303RC

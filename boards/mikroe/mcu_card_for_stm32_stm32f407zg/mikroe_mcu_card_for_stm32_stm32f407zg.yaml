@@ -1,0 +1,11 @@
+identifier: mikroe_mcu_card_for_stm32_stm32f407zg
+name: MIKROE MCU CARD for STM32 STM32F407ZG
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 1024
+supported:
+  - gpio
+vendor: mikroe

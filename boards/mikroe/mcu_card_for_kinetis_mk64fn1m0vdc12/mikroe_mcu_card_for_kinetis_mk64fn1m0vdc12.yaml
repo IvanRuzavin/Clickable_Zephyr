@@ -1,0 +1,11 @@
+identifier: mikroe_mcu_card_for_kinetis_mk64fn1m0vdc12
+name: MIKROE MCU CARD for Kinetis MK64FN1M0VDC12
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 1024
+supported:
+  - gpio
+vendor: mikroe

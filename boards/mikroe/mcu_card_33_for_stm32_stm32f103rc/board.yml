@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mcu_card_33_for_stm32_stm32f103rc
+  full_name: MCU CARD 33 for STM32 STM32F103RC
+  vendor: mikroe
+  socs:
+    - name: stm32f103xe

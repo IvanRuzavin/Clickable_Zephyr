@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mcu_card_19_for_stm32_stm32f031c6
+  full_name: MCU CARD 19 for STM32 STM32F031C6
+  vendor: mikroe
+  socs:
+    - name: stm32f031x6

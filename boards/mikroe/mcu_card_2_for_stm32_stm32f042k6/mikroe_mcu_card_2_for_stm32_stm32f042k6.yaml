@@ -1,0 +1,11 @@
+identifier: mikroe_mcu_card_2_for_stm32_stm32f042k6
+name: MIKROE MCU CARD 2 for STM32 STM32F042K6
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 32
+supported:
+  - gpio
+vendor: mikroe

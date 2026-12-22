@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mcu_card_4_for_stm32_stm32f429ni
+  full_name: MCU CARD 4 for STM32 STM32F429NI
+  vendor: mikroe
+  socs:
+    - name: stm32f429xx

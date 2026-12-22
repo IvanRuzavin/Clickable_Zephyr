@@ -9,6 +9,8 @@ each entry, the mikroSDK board.h. Writes:
                                                               other vendors in gen_socs.py)
   upstream boards    snippets/mikrosdk/boards/<board>.overlay   mikroBUS peripherals the Zephyr
                      snippets/mikrosdk/snippet.yml              board leaves off (-S mikrosdk)
+  MCU cards          boards/mikroe/<card>/..., boards/shields/<base board>/...  (gen_cards.py)
+  click shields      boards/shields/<shield>/...                                (gen_shields.py)
   every board        mikrosdk/boards/<board>/board.h            mikroSDK pin names per socket
                      mikrosdk/boards/<board>/mikrosdk_board_map.h  pin -> Zephyr peripheral
                      mikrosdk/boards/<board>/mikrosdk_pins.h    GPIO_xxx names + port list
@@ -28,6 +30,8 @@ import re
 import sys
 from pathlib import Path
 
+import gen_cards
+import gen_shields
 import gen_socs
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -163,11 +167,16 @@ class Stm32:
         exact = f"SOC_STM32{self.line.upper()}X{self.flash.upper()}"
         if re.search(rf"^config {exact}$", text, re.M):
             return exact
-        return f"SOC_STM32{self.line.upper()}XX"
+        family = f"SOC_STM32{self.line.upper()}XX"
+        return family if re.search(rf"^config {family}$", text, re.M) else f"SOC_{self.soc_name().upper()}"
 
     def soc_name(self):
         names = re.findall(r"- name: (stm32\w+)", (ZEPHYR / "soc/st/stm32/soc.yml").read_text())
-        for cand in (f"stm32{self.line}xx", f"stm32{self.line}x{self.flash}"):
+        # By line, flash size or package; a flash size without a name has the next larger one's.
+        order = "468bcdefghi"
+        larger = order[order.find(self.flash) + 1:]
+        for cand in (f"stm32{self.line}xx", f"stm32{self.line}x{self.flash}",
+                     f"stm32{self.line}{self.pins}x", *(f"stm32{self.line}x{c}" for c in larger)):
             if cand in names:
                 return cand
         raise SystemExit(f"no Zephyr SoC name for {self.mcu}")
@@ -279,6 +288,8 @@ class Upstream:
                        r"RX_PSEL\(\s*\w+\s*,\s*(\w+)\s*,\s*(\d+)\s*\)"),
         "silabs": ("gpio", "abcd", r"GPIO_P([A-D])(\d+)", "GPIO_P{P}{n}", r"_P([A-D])(\d+)\b"),
         "nxp_lpc": ("gpio", "01", r"GPIO_P(\d)_(\d+)", "GPIO_P{P}_{n}", r"PIO(\d)_(\d+)\b"),
+        "nxp_mcx": ("gpio", "01234", r"GPIO_P(\d)_(\d+)", "GPIO_P{P}_{n}", r"_P(\d)_(\d+)\b"),
+        "gigadevice": ("gpio", "abcde", r"GPIO_P([A-E])(\d+)", "GPIO_P{P}{n}", r"_P([A-E])(\d+)_"),
         "nxp_kinetis": ("gpio", "abcde", r"GPIO_P([A-E])(\d+)", "GPIO_P{P}{n}",
                         r"PT([A-E])(\d+)\b"),
         "nuvoton": ("gpio", "abcdefghij", r"GPIO_P([A-J])(\d+)", "GPIO_P{P}{n}",
@@ -492,10 +503,8 @@ class Upstream:
         return [f"&{p} {{\n\tstatus = \"okay\";\n}};" for p in sorted(ports)
                 if self.dts.node(p) is not None and not self.dts.okay(p)]
 
-    def overlay(self, entry, nodes, socks):
-        """Snippet overlay that switches on the disabled mikroBUS peripherals."""
-        ov = SNIPPET_DIR / "boards" / f"{entry['zephyr']}.overlay"
-        ov.parent.mkdir(parents=True, exist_ok=True)
+    def overlay_blocks(self, nodes, socks):
+        """Devicetree that switches on the disabled mikroBUS peripherals."""
         blocks = self.port_blocks(socks)
         for node, parent in sorted(self.enable.items()):
             if parent:
@@ -503,7 +512,13 @@ class Upstream:
             cells = "\t#address-cells = <1>;\n\t#size-cells = <0>;\n" \
                 if node in self.spi_nodes else ""
             blocks.append(f"&{node} {{\n{cells}\tstatus = \"okay\";\n}};")
-        blocks += self.spare_blocks(nodes)
+        return blocks + self.spare_blocks(nodes)
+
+    def overlay(self, entry, nodes, socks):
+        """Snippet overlay with them."""
+        ov = SNIPPET_DIR / "boards" / f"{entry['zephyr']}.overlay"
+        ov.parent.mkdir(parents=True, exist_ok=True)
+        blocks = self.overlay_blocks(nodes, socks)
         if blocks:
             ov.write_text(f"/*\n * mikroBUS peripherals of {entry['name']} that the Zephyr board\n"
                           f" * leaves off. {GENERATED}.\n * {HEADER}\n */"
@@ -519,7 +534,7 @@ class Generated(Upstream):
         common = {"generated": GENERATED, "header": HEADER}
         self.board = gen_socs.BOARDS[self.name](entry, common)
         self.source = "/dts-v1/;\n" * (not entry.get("base")) + \
-            "".join(f"#include <{i}>\n" for i in self.board.includes)
+            "".join(f"#include <{i}>\n" for i in self.board.includes) + self.board.soc_nodes
         self.dts = gen_socs.Dts(self.source)
         self.pins = gen_socs.PINS[self.name](self.dts, entry["mcu"], sdk)
         self.take, self.board_pwm, self.used = entry.get("take", []), {}, {}
@@ -543,7 +558,7 @@ class Generated(Upstream):
 
 
 FLASH_KB = {"4": 16, "6": 32, "8": 64, "b": 128, "c": 256, "d": 384, "e": 512, "f": 768,
-            "g": 1024, "h": 1536, "i": 2048}
+            "g": 1024, "h": 1536, "i": 2048, "z": 192}
 
 # HSI-based clock trees, so generated boards do not depend on the crystal fitted.
 STM32_CLOCKS = {
@@ -560,7 +575,48 @@ STM32_CLOCKS = {
     "g4": ("&pll {\n\tdiv-m = <4>;\n\tmul-n = <75>;\n\tdiv-p = <2>;\n\tdiv-q = <2>;\n"
            "\tdiv-r = <2>;\n\tclocks = <&clk_hsi>;\n\tstatus = \"okay\";\n};", 150, 1, 1, 1),
 }
-OPENOCD = {"f2": "stm32f2x", "f3": "stm32f3x", "f4": "stm32f4x", "f7": "stm32f7x",
+_PLL_84_96 = ("&pll {{\n\tdiv-m = <16>;\n\tmul-n = <{n}>;\n\tdiv-p = <4>;\n\tdiv-q = <{q}>;\n"
+              "\tclocks = <&clk_hsi>;\n\tstatus = \"okay\";\n}};")
+_PLL_MUL = ("&pll {{\n\t{div};\n\tmul = <{mul}>;\n\tclocks = <&clk_hsi>;\n\tstatus = \"okay\";\n}};")
+# Families and lines only MCU cards use. The multipliers of the F0, F1 and F3 start from HSI / 2.
+STM32_CLOCKS |= {
+    "f0": (_PLL_MUL.format(div="prediv = <2>", mul=12), 48, 1, 1, None),
+    "f100": (_PLL_MUL.format(div="prediv = <2>", mul=6), 24, 1, 1, 1),
+    "f103": ("&pll {\n\tmul = <16>;\n\tclocks = <&clk_hsi>;\n\tstatus = \"okay\";\n};", 64, 1, 2, 1),
+    "f107": (_PLL_MUL.format(div="prediv = <2>", mul=9), 36, 1, 1, 1),
+    "f401": (_PLL_84_96.format(n=336, q=7), 84, 1, 2, 1),
+    **{line: (_PLL_84_96.format(n=384, q=8), 96, 1, 2, 1)
+       for line in ("f410", "f411", "f412", "f413", "f423")},
+    "l0": (_PLL_MUL.format(div="div = <2>", mul=4), 32, 1, 1, 1),
+    "l1": (_PLL_MUL.format(div="div = <2>", mul=4), 32, 1, 1, 1),
+    # 400 MHz: every revision of the chip runs it.
+    "h7": ("&pll {\n\tdiv-m = <4>;\n\tmul-n = <50>;\n\tdiv-p = <2>;\n\tdiv-q = <4>;\n\tdiv-r = <2>;\n"
+           "\tclocks = <&clk_hsi>;\n\tstatus = \"okay\";\n};\n\n&pwr {\n\tpower-supply = \"ldo\";\n};",
+           400, 1, 2, 2),
+}
+HSI_MHZ = {"f0": 8, "f1": 8, "f3": 8, "h7": 64}
+NO_MPU = ("f0", "f1", "f334", "l031")
+
+
+def stm32_clock(v):
+    """(PLL devicetree, MHz, AHB, APB1, APB2 prescaler) of an MCU's line, else of its family."""
+    return STM32_CLOCKS.get(v.line) or STM32_CLOCKS[v.family]
+
+
+def stm32_rcc(v):
+    _, mhz, ahb, apb1, apb2 = stm32_clock(v)
+    if v.family == "h7":                                 # AHB and peripherals from half the core clock
+        body = [f"d1cpre = <{ahb}>;", "hpre = <2>;", "d1ppre = <2>;", f"d2ppre1 = <{apb1}>;",
+                f"d2ppre2 = <{apb2}>;", "d3ppre = <2>;"]
+    else:
+        body = [f"ahb-prescaler = <{ahb}>;", f"apb1-prescaler = <{apb1}>;"] + \
+            ([f"apb2-prescaler = <{apb2}>;"] if apb2 else [])
+    return (f"&rcc {{\n\tclocks = <&pll>;\n\tclock-frequency = <DT_FREQ_M({mhz})>;\n\t"
+            + "\n\t".join(body) + "\n};")
+
+
+OPENOCD = {"f0": "stm32f0x", "f1": "stm32f1x", "l0": "stm32l0", "l1": "stm32l1", "h7": "stm32h7x",
+           "f2": "stm32f2x", "f3": "stm32f3x", "f4": "stm32f4x", "f7": "stm32f7x",
            "l4": "stm32l4x", "g4": "stm32g4x"}
 ADC_COMMON = {"f2": "adc123_common", "f4": "adc123_common", "f7": "adc123_common",
               "f3": "adc12_common", "g4": "adc12_common", "l4": "adc123_common"}
@@ -701,6 +757,11 @@ def node_block(fam, node, info, console_node=None):
 # Devicetree parts every generated board has
 # ----------------------------------------------------------------------------------------
 
+def source_of(entry):
+    return f"bsp/board/include/mcu_cards/{entry['mikrosdk']}/mcu_card.h" if entry.get("card") else \
+        f"bsp/board/include/boards/{entry['mikrosdk']}/board.h"
+
+
 def leds_and_keys(v, values):
     """[(board.h name, pin)] of the board's LEDs and buttons."""
     return [[(k, pin_of(values, k)) for k in values if k.startswith(kind)
@@ -725,6 +786,8 @@ def io_nodes(v, leds, keys, socks, active="GPIO_ACTIVE_HIGH", why="not verified 
             dts.append(f'\t\t{n}: {n} {{ gpios = <{v.dt_gpio(p)} {active}>; '
                        f'label = "{k}"; zephyr,code = <INPUT_KEY_{min(j + 1, 9)}>; }};')
         dts.append("\t};")
+    if not socks:
+        return dts + [""]
     dts += ["", "\t/* mikroBUS sockets: index order AN RST CS SCK MISO MOSI PWM INT RX TX SCL SDA */"]
     for s in socks:
         cells = [f"<{j} 0 {v.dt_gpio(s[p])} 0>" for j, p in enumerate(SOCKET_PINS)
@@ -775,7 +838,7 @@ def gen_stm32_board(entry, v, socks, values, nodes, per_socket, notes):
     title = entry["name"]
     soc_inc, flash_kb = v.soc_dtsi()
     fam = v.family
-    pll, mhz, ahb, apb1, apb2 = STM32_CLOCKS[fam]
+    pll, mhz, *_ = stm32_clock(v)
 
     uarts = [per_socket[s["index"]].get("uart") for s in socks]
     usb_uart = v.find("uart", {"TX": pin_of(values, "USB_UART_TX"),
@@ -794,10 +857,13 @@ def gen_stm32_board(entry, v, socks, values, nodes, per_socket, notes):
 
     leds, keys = leds_and_keys(v, values)
 
-    dts = [f"/*\n * MIKROE {title}\n * {GENERATED}: bsp/board/include/boards/{entry['mikrosdk']}"
-           f"/board.h\n * Clock: HSI 16 MHz -> PLL -> {mhz} MHz (no crystal needed).\n"
+    dts = [f"/*\n * MIKROE {title}\n * {GENERATED}: {source_of(entry)}\n * Clock: HSI {HSI_MHZ.get(fam, 16)} MHz -> PLL -> {mhz} MHz (no crystal needed).\n"
            f" * Not verified on hardware yet.\n *\n * {HEADER}\n */", "",
            "/dts-v1/;", f"#include <{soc_inc}>",
+           *(["/* In the pin file, but not in Zephyr's stm32f1-afio.h: AFIO_MAPR2 bit 12. */",
+              "#define TIM12_REMAP0 STM32_REMAP(0U, 0x1U, 12U, STM32_AFIO_MAPR2)",
+              "#define TIM12_REMAP1 STM32_REMAP(1U, 0x1U, 12U, STM32_AFIO_MAPR2)"]
+             if v.line == "f100" else []),
            f"#include <st/{fam}/{v.pinctrl_file}>",
            "#include <zephyr/dt-bindings/input/input-event-codes.h>", "", "/ {",
            f'\tmodel = "MIKROE {title}";',
@@ -814,9 +880,9 @@ def gen_stm32_board(entry, v, socks, values, nodes, per_socket, notes):
     if flash_kb:
         dts += [f"&flash0 {{\n\treg = <0x08000000 DT_SIZE_K({flash_kb})>;\n}};", ""]
     dts += ["&clk_hsi {\n\tstatus = \"okay\";\n};", "", pll, "",
-            f"&rcc {{\n\tclocks = <&pll>;\n\tclock-frequency = <DT_FREQ_M({mhz})>;\n"
-            f"\tahb-prescaler = <{ahb}>;\n\tapb1-prescaler = <{apb1}>;\n"
-            f"\tapb2-prescaler = <{apb2}>;\n}};", ""]
+            stm32_rcc(v), ""]
+    if entry.get("card") and gen_cards.STM32_ADC_CLOCK.get(v.line):
+        dts += [gen_cards.STM32_ADC_CLOCK[v.line], ""]
     for node in sorted(nodes, key=lambda n: (nodes[n]["kind"], n)):
         if nodes[node]["kind"] == "pwm":
             dts += [pwm_block(v, node, nodes[node]), ""]
@@ -832,9 +898,12 @@ def gen_stm32_board(entry, v, socks, values, nodes, per_socket, notes):
     (d / f"Kconfig.{board}").write_text(
         f"# {HEADER}\n\nconfig BOARD_{board.upper()}\n\tselect {v.soc_kconfig()}\n")
     (d / f"{board}_defconfig").write_text(
-        f"# {HEADER}\nCONFIG_ARM_MPU=y\nCONFIG_HW_STACK_PROTECTION=y\n\n"
+        f"# {HEADER}\n" + ("" if v.family in NO_MPU or v.line in NO_MPU else
+                          "CONFIG_ARM_MPU=y\nCONFIG_HW_STACK_PROTECTION=y\n\n")
         + ("CONFIG_SERIAL=y\nCONFIG_CONSOLE=y\nCONFIG_UART_CONSOLE=y\n\n" if console else "")
         + "CONFIG_GPIO=y\n")
+    if entry.get("card"):
+        (d / "Kconfig.defconfig").write_text(gen_cards.kconfig_defaults(HEADER, board))
     supported = kind_list(nodes)
     (d / f"{board}.yaml").write_text(
         f"identifier: {board}\nname: MIKROE {title}\ntype: mcu\narch: arm\n"
@@ -890,7 +959,7 @@ def gen_soc_board(entry, v, socks, values, nodes, per_socket):
     low = entry.get("active") == "low"
     level = ("GPIO_ACTIVE_LOW", "low as on the vendor's other boards, not verified on hardware") \
         if low else ("GPIO_ACTIVE_HIGH", "not verified on hardware")
-    dts = [f"/*\n * {title}\n * {GENERATED}: bsp/board/include/boards/{entry['mikrosdk']}/board.h\n"
+    dts = [f"/*\n * {title}\n * {GENERATED}: {source_of(entry)}\n"
            f" * Clock: {b.clock}.\n * Builds; not run on hardware yet.\n"
            + (f" * {entry['note']}\n" if entry.get("note") else "") + f" *\n * {HEADER}\n */", ""]
     dts += v.source.rstrip().splitlines()
@@ -935,7 +1004,9 @@ def gen_soc_board(entry, v, socks, values, nodes, per_socket):
         "board.cmake": f"# {HEADER}\n# Flash/debug runners; west codegrip works as well.\n"
                        + "\n".join(b.runners) + "\n",
         **b.files}
-    if b.kconfig_defaults:
+    if entry.get("card"):
+        files["Kconfig.defconfig"] = gen_cards.kconfig_defaults(HEADER, board, b.kconfig_defaults)
+    elif b.kconfig_defaults:
         files["Kconfig.defconfig"] = f"# {HEADER}\n\nif {symbol}\n\n{b.kconfig_defaults}\n" \
                                      f"endif # {symbol}\n"
     for name, text in files.items():
@@ -1019,14 +1090,28 @@ def gen_upstream_overlay(entry, v, nodes, maps, notes):
         ov.unlink()
 
 
-def write_boards_md(spec, results):
+def write_boards_md(spec, results, shields, cards):
     """docs/BOARDS.md: every mikroSDK board with mikroBUS and what works on Zephyr."""
     kinds = {"manual": "Zephyr board in this repo (hand-written, verified on hardware)",
              "generated": "Zephyr board in this repo (generated; builds, not run on hardware)",
              "upstream": "Zephyr's own board + mikroSDK mapping"}
-    rows, later, unsupported, plain = [], [], [], []
+    rows, bases, unsupported, plain, shielded = [], [], [], [], []
     for e in spec["boards"]:
-        if e["kind"] == "zephyr":
+        if e["kind"] == "zephyr" and e["zephyr"] in shields.onboard:
+            maps, _, n = shields.onboard[e["zephyr"]]
+            have = [k.upper() for k in ("spi", "i2c", "uart", "adc", "pwm") if maps[k]]
+            rows.append(f"| {e['name']} | `{e.get('target', e['zephyr'])}` | {e['mcu']} | {n} | GPIO, "
+                        f"{', '.join(have)} | {kinds['upstream']} |")
+        elif e["kind"] == "base":
+            bases.append(f"| {e['name']}{' (' + e['hint'] + ')' if e.get('hint') else ''} | "
+                         f"`{e['shield']}` | {cards.sockets[e['shield']]} | "
+                         f"{sum(e['shield'] in c['bases'] for c in cards.cards)} |")
+        elif e["kind"] == "zephyr" and e["zephyr"] in shields.index:
+            for s in shields.index[e["zephyr"]]:
+                have = ", ".join(k.upper() for k in ("spi", "i2c", "uart", "adc", "pwm") if s["works"][k])
+                shielded.append(f"| {e['name']} | `{e.get('target', e['zephyr'])}` | `{s['id']}` | "
+                                f"{s['sockets']} | GPIO, {have} |")
+        elif e["kind"] == "zephyr":
             plain.append(f"| {e['name']} | `{e.get('target', e['zephyr'])}` | {e['mcu']} |")
         elif e["kind"] in kinds and e["zephyr"] in results:
             maps, notes, n = results[e["zephyr"]]
@@ -1034,8 +1119,6 @@ def write_boards_md(spec, results):
             target = e.get("target", e["zephyr"])
             rows.append(f"| {e['name']} | `{target}` | {e['mcu']} | {n} | GPIO, "
                         f"{', '.join(have) or '–'} | {kinds[e['kind']]} |")
-        elif e["kind"] == "later":
-            later.append(f"| {e['name']} | {e.get('mcu', '')} | {e['reason']} |")
         elif e["kind"] == "unsupported":
             unsupported.append(f"| {e['name']} | {e.get('mcu', '')} | {e['reason']} |")
     out = ["# mikroSDK boards on Zephyr", "",
@@ -1050,10 +1133,21 @@ def write_boards_md(spec, results):
            "|---|---|---|---|---|---|"] + rows
     out += ["", "Missing functions are listed by `python scripts/gen_boards.py --report`. On "
             "Zephyr's own boards they are pins that no free peripheral with a Zephyr driver reaches.",
-            "", f"## Possible, not done yet ({len(later)})", "", "| Board | MCU | Why not yet |",
-            "|---|---|---|"] + later
+            "", *cards.markdown(bases)]
+    mine = {b: items for b, items in shields.index.items() if b not in {c["zephyr"] for c in cards.cards}}
+    names = {s["id"]: s for items in mine.values() for s in items}
+    out += ["", f"## Zephyr boards that take a click shield ({len(mine)})", "",
+            "These have no mikroBUS socket of their own. With a click shield they get sockets: "
+            "`west build -b <board> --shield <shield>`. **Works** covers all sockets of the shield; "
+            "what a single socket misses is in the output of `scripts/gen_boards.py`. None has been "
+            "run on hardware.", "",
+            "| Shield | Name |", "|---|---|"] + \
+        [f"| `{s['id']}` | {s['name']}{' (' + s['hint'] + ')' if s.get('hint') else ''} |"
+         for s in names.values()] + \
+        ["", "| Board | `west build -b` | `--shield` | mikroBUS | Works |", "|---|---|---|---|---|"] + shielded
     out += ["", f"## Zephyr board without mikroBUS mapping ({len(plain)})", "",
-            "NECTO boards that Zephyr supports as they are (`scripts/boards/match_necto.py`). "
+            "NECTO boards that Zephyr supports as they are (`scripts/boards/match_necto.py`), and "
+            "that no click shield fits. "
             "Zephyr samples and your own apps build for them; Click drivers have no mikroBUS "
             "socket to map to.", "", "| Board | `west build -b` | MCU |", "|---|---|---|"] + plain
     out += ["", f"## Not possible ({len(unsupported)})", "", "| Board | MCU | Reason |",
@@ -1089,6 +1183,7 @@ def main():
     targets = {}
     report = []
     results = {}                                     # zephyr board -> (maps, notes, sockets)
+    shields = gen_shields.Generator(sys.modules[__name__], args.mikrosdk)
     for entry in spec["boards"]:
         if entry["kind"] == "zephyr":                # Zephyr's board as is, no mikroBUS map
             targets[entry.get("target", entry["zephyr"])] = entry["codegrip"]
@@ -1133,7 +1228,13 @@ def main():
         results[entry["zephyr"]] = (maps, notes, len(socks))
         report.append((entry["zephyr"], "ok" + ("; " + "; ".join(notes) if notes else "")))
     if not args.report and not args.only:
-        write_boards_md(spec, results)
+        shields.boards([e for e in spec["boards"] if e["kind"] == "zephyr"])
+        cards = gen_cards.Cards(shields, spec)
+        cards.boards()
+        targets.update({c["zephyr"]: c["mcu"] for c in cards.cards})
+        shields.finish()
+        report += shields.report
+        write_boards_md(spec, results, shields, cards)
     if not args.report:
         write_snippet()
         out = ROOT / "scripts/west_commands/codegrip_targets.json"

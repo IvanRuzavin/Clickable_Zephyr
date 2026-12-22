@@ -1,0 +1,11 @@
+identifier: mikroe_mcu_card_16_for_stm32_stm32l432kc
+name: MIKROE MCU CARD 16 for STM32 STM32L432KC
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 256
+supported:
+  - gpio
+vendor: mikroe

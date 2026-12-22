@@ -33,7 +33,7 @@ ROLES = {"spi": [("SCK", "sck"), ("MISO", "miso"), ("MOSI", "mosi")],
 def _cpp(source, *flags):
     """Run the C preprocessor on devicetree source with Zephyr's and the HALs' include paths."""
     dirs = [ZEPHYR / d for d in ("include", "include/zephyr", "dts/common", "dts/vendor",
-                                 "dts/arm", "dts/rx", "dts")]
+                                 "dts/arm", "dts/rx", "dts/riscv", "dts")]
     dirs += [d for hal in sorted(HAL.iterdir()) for d in (hal / "dts", hal / "include")]
     cmd = ["gcc", "-E", "-nostdinc", "-undef", "-D__DTS__", "-x", "assembler-with-cpp", *flags,
            *(f"-I{d}" for d in dirs if d.is_dir())]
@@ -49,8 +49,10 @@ def _cpp(source, *flags):
 class Dts:
     """A board's (or SoC's) devicetree: node lookup by label, and the macros it can use."""
 
-    def __init__(self, source):
+    def __init__(self, source, unused=False):
         text = _cpp(source, "-P")
+        if unused:                                       # STM32's pinctrl lists every pin
+            text = text.replace("/omit-if-no-ref/", "")
         with tempfile.NamedTemporaryFile("w", suffix=".dts") as f:
             f.write(text)
             f.flush()
@@ -426,7 +428,89 @@ class LpcPins(Pins):
         return ['compatible = "nxp,ctimer-pwm";', "#pwm-cells = <3>;"]
 
 
-PINS = {"renesas_ra": RaPins, "silabs": SilabsPins, "nxp_lpc": LpcPins, "nxp_kinetis": KinetisPins,
+class McxPins(Pins):
+    """MCX A (LPSPI1_SCK_P3_10, PWM0_A1_P3_8 = FlexPWM0 submodule 1 output A)."""
+    group_props = {"": ['drive-strength = "low"', 'slew-rate = "fast"'],
+                   "spi": ["input-enable"], "uart": ["input-enable"],
+                   "i2c": ["input-enable", "bias-pull-up", "drive-open-drain"]}
+    SIGNALS = {"LPSPI": {"SCK": "sck", "SDI": "miso", "SDO": "mosi"},
+               "LPI2C": {"SCL": "scl", "SDA": "sda"}, "LPUART": {"TXD": "tx", "RXD": "rx"}}
+    KINDS = {"LPSPI": "spi", "LPI2C": "i2c", "LPUART": "uart"}
+
+    def table(self):
+        for m in self.dts.macros:
+            f = re.fullmatch(r"([A-Z0-9]+?)(\d+)_([A-Z]+\d?)_P(\d)_(\d+)", m)
+            if not f:
+                continue
+            base, n, sig, pin = f[1], f[2], f[3], (f[4], int(f[5]))
+            if sig in self.SIGNALS.get(base, {}):
+                yield pin, self.KINDS[base], f"{base.lower()}{n}", self.SIGNALS[base][sig], m
+            elif base == "PWM" and (g := re.fullmatch(r"([AB])(\d)", sig)):
+                yield pin, "pwm", f"flexpwm{n}_pwm{g[2]}", str("AB".index(g[1])), m
+
+
+class Gd32vPins(Pins):
+    """GD32VF103: the pins are remapped per peripheral, so all of a node's use one remap."""
+    group = "group1"
+    adc_ok = ("gd,gd32-adc",)
+    KINDS = {"SPI": "spi", "I2C": "i2c", "USART": "uart", "UART": "uart"}
+    # Master and output variants; the driver reads MISO and RX through the same settings as
+    # Zephyr's own GD32VF103 boards.
+    NAME = re.compile(r"(SPI|I2C|USART|UART|TIMER|ADC)(\d+)_(SCK|MISO|MOSI|SCL|SDA|TX|RX|CH\d|IN\d+)"
+                      r"_P([A-E])(\d+)(_OUT)?(?:_(\w*RMP\d?|NORMP))?")
+
+    def __init__(self, dts, mcu, sdk=None):
+        self.remap = {}
+        super().__init__(dts, mcu, sdk)
+
+    def table(self):
+        for m in self.dts.macros:
+            f = self.NAME.fullmatch(m)
+            if not f:
+                continue
+            base, n, sig, port, num, out, remap = f.groups()
+            pin = (port.lower(), int(num))
+            if (base in ("SPI", "TIMER")) != bool(out):
+                continue                                 # the _INP variants are for slaves
+            self.remap[m] = remap
+            if base == "ADC":                            # ADC01_IN0: ADC0 and ADC1
+                for unit in n:
+                    yield pin, "adc", f"adc{unit}", sig[2:], m
+            elif base == "TIMER":
+                yield pin, "pwm", f"timer{n}", sig[2:], m
+            else:
+                yield pin, self.KINDS[base], f"{base.lower()}{n}", sig.lower(), m
+
+    def bus(self, kind, pins):
+        roles = [(pins[r], sig) for r, sig in ROLES[kind] if pins.get(r)]
+        if len(roles) < len(ROLES[kind]):
+            return []
+        per_role = [{(n, self.remap[m]): m for k, n, s, m in self.funcs.get(p, []) if k == kind and s == sig}
+                    for p, sig in roles]
+        return [(key[0], [r[key] for r in per_role], None) for key in sorted(per_role[0], key=str)
+                if all(key in r for r in per_role)]
+
+    def pwm_rank(self, node):
+        return node == "timer0"                          # the advanced timer last
+
+    def label(self, node, kind):
+        return f"mikrosdk_pwm_{node}" if kind == "pwm" else node
+
+    def block(self, node, kind, muxes, keep=()):
+        if kind != "pwm":
+            return super().block(node, kind, muxes, keep)
+        remaps = {self.remap[m] for m in muxes}
+        if len(remaps) > 1:
+            raise SystemExit(f"{node}: pins of several remaps: {muxes}")
+        return (self.pin_group(node, kind, muxes) + f"\n\n&{node} {{\n"
+                "\t/* About 8 MHz: 16-bit counter, 122 Hz and up. */\n\tprescaler = <13>;\n"
+                f"\tstatus = \"okay\";\n\n\t{self.label(node, kind)}: pwm {{\n"
+                f"\t\tpinctrl-0 = <&mikrosdk_{node}_default>;\n\t\tpinctrl-names = \"default\";\n"
+                "\t\tstatus = \"okay\";\n\t};\n};")
+
+
+PINS = {"gigadevice": Gd32vPins, "renesas_ra": RaPins, "silabs": SilabsPins, "nxp_lpc": LpcPins, "nxp_kinetis": KinetisPins,
+        "nxp_mcx": McxPins,
         "nuvoton": NuvotonPins, "microchip_pic32c": SamD5Pins, "atmel_sam": SamE70Pins,
         "atmel_sam0": SamD21Pins}
 
@@ -443,6 +527,7 @@ class Board:
     soc = compat = clock = ""                            # soc.yml name, compatible, DTS comment
     flash_kb = 0
     dts = ""                                             # clock tree, memories
+    soc_nodes = ""                                       # peripherals Zephyr's SoC dtsi lacks
     chosen = ["zephyr,sram = &sram0;", "zephyr,flash = &flash0;"]
     watchdog = None                                      # node to alias and enable
     defconfig = ["CONFIG_ARM_MPU=y", "CONFIG_HW_STACK_PROTECTION=y"]
@@ -504,6 +589,8 @@ class Kinetis(Board):
     PARTS = {
         "MK64FN1M0": ("mk64f12", "k6x/nxp_k6x.dtsi", 1024, 120, 15, 16, (2, 3, 5),
                       "48 MHz / 16 = 3 MHz, x 40 = 120 MHz"),
+        "MK64FX512": ("mk64f12", "k6x/nxp_k6x.dtsi", 512, 120, 15, 16, (2, 3, 5),
+                      "48 MHz / 16 = 3 MHz, x 40 = 120 MHz"),
         "MK66FX1M0": ("mk66f18", "k6x/nxp_k66.dtsi", 1024, 180, 3, 14, (3, 3, 7),
                       "48 MHz / 4 = 12 MHz, x 30 / 2 = 180 MHz (HSRUN)"),
         "MK22FN512": ("mk22f51212", "k2x/nxp_k22fn512.dtsi", 512, 80, 14, 1, (2, 3, 4),
@@ -520,6 +607,7 @@ class Kinetis(Board):
         self.kconfig = [self.SOC[self.soc]]
         self.watchdog = "wdog"
         jlink = {"MK64FN1M0": "MK64FN1M0xxx12", "MK66FX1M0": "MK66FX1M0xxx18",
+                 "MK64FX512": "MK64FX512xxx12",
                  "MK22FN512": "MK22FN512xxx12"}[part]
         pyocd = {"MK64FN1M0": "k64f", "MK22FN512": "k22f"}.get(part)
         self.runners = _runners([f'jlink "--device={jlink}"'] +
@@ -546,6 +634,9 @@ class Kinetis(Board):
                     f"\ter32k-select = <KINETIS_SIM_ER32KSEL_LPO1KHZ>;{clks}\n}};\n\n" + _timebase(mhz))
         if fam == "k6x":                                 # the K22 dtsi has no cpu0 label
             self.dts += f"\n\n&cpu0 {{\n\tclock-frequency = <DT_FREQ_M({mhz})>;\n}};"
+        if part == "MK64FX512":                          # the dtsi describes the FN1M0
+            self.dts += ("\n\n&flash0 {\n\treg = <0x00000000 DT_SIZE_K(512)>;\n};"
+                         "\n\n&sram0 {\n\treg = <0x20000000 DT_SIZE_K(128)>;\n};")
         if part == "MK66FX1M0":
             self.dts += "\n\n&flash0 {\n\treg = <0x00000000 DT_SIZE_M(1)>;\n};"
             # Zephyr lists only the 2 MB K66 parts; the NXP HAL knows this one.
@@ -642,4 +733,78 @@ class SamD21(Board):
         self.runners = _runners(['jlink "--device=ATSAMD21G18A"'], ["jlink"])
 
 
-BOARDS = {"nxp_kinetis": Kinetis, "renesas_ra": Ra, "nuvoton": Nuvoton, "atmel_sam0": SamD21}
+GD32V_CLOCK_C = """\
+/*
+ * System clock from the MCU's internal 8 MHz oscillator (IRC8M) through the PLL, so the board
+ * does not depend on the crystal fitted. Replaces the HAL's SystemInit(), which starts the PLL
+ * from the crystal oscillator (linked with --wrap). {generated}.
+ * {header}
+ */
+#include <gd32vf103.h>
+
+void __wrap_SystemInit(void)
+{{
+	/* Run from IRC8M, everything else off (a debugger or bootloader may have left the PLL on). */
+	RCU_CTL |= RCU_CTL_IRC8MEN;
+	while ((RCU_CTL & RCU_CTL_IRC8MSTB) == 0U) {{
+	}}
+	RCU_CFG0 &= ~RCU_CFG0_SCS;
+	while ((RCU_CFG0 & RCU_CFG0_SCSS) != RCU_SCSS_IRC8M) {{
+	}}
+	RCU_CTL &= ~(RCU_CTL_PLLEN | RCU_CTL_PLL1EN | RCU_CTL_PLL2EN | RCU_CTL_CKMEN | RCU_CTL_HXTALEN);
+	RCU_CTL &= ~RCU_CTL_HXTALBPS;
+	RCU_CFG0 = 0U;
+	RCU_CFG1 = 0U;
+	RCU_INT = 0x00FF0000U;
+
+	/* IRC8M / 2 x 27 = 108 MHz, APB1 at half of it, ADC clock / 8 (ADCPSC = 3). */
+	RCU_CFG0 = RCU_AHB_CKSYS_DIV1 | RCU_APB2_CKAHB_DIV1 | RCU_APB1_CKAHB_DIV2 | RCU_PLL_MUL27 |
+		   RCU_CFG0_ADCPSC;
+	RCU_CTL |= RCU_CTL_PLLEN;
+	while ((RCU_CTL & RCU_CTL_PLLSTB) == 0U) {{
+	}}
+	RCU_CFG0 |= RCU_CKSYSSRC_PLL;
+	while ((RCU_CFG0 & RCU_CFG0_SCSS) != RCU_SCSS_PLL) {{
+	}}
+}}
+"""
+
+
+class Gd32v(Board):
+    PARTS = {"GD32VF103VB": 128}                         # MCU prefix: flash KB
+    arch = "riscv"
+    soc, compat, kconfig = "gd32vf103", "gd,gd32vf103", ["SOC_GD32VF103"]
+    chosen = [*Board.chosen, "zephyr,flash-controller = &fmc;"]
+    watchdog = "fwdgt"
+    clock = "internal 8 MHz oscillator (IRC8M) -> PLL -> 108 MHz (no crystal needed)"
+    includes = ["gd/gd32vf103Xb.dtsi", "dt-bindings/pinctrl/gd32vf103v(b-8)xx-pinctrl.h"]
+    defconfig = []
+    soc_nodes = """\
+/ {
+	soc {
+		/* Not in Zephyr's gd32vf103.dtsi. */
+		spi2: spi@40003c00 {
+			compatible = "gd,gd32-spi";
+			reg = <0x40003c00 0x400>;
+			interrupts = <70 0>;
+			clocks = <&cctl GD32_CLOCK_SPI2>;
+			resets = <&rctl GD32_RESET_SPI2>;
+			status = "disabled";
+			#address-cells = <1>;
+			#size-cells = <0>;
+		};
+	};
+};
+"""
+    runners = _runners(['jlink "--device=GD32VF103VBT6" "--iface=jtag" "--tool-opt=-JTAGConf -1,-1"'],
+                       ["jlink"])
+
+    def __init__(self, entry, common):
+        self.flash_kb = next(v for k, v in self.PARTS.items() if entry["mcu"].startswith(k))
+        self.files = {"CMakeLists.txt": f"# {common['header']}\nzephyr_library()\n"
+                                        "zephyr_library_sources(clock.c)\n"
+                                        "zephyr_ld_options(-Wl,--wrap=SystemInit)\n",
+                      "clock.c": GD32V_CLOCK_C.format(**common)}
+
+
+BOARDS = {"gigadevice": Gd32v, "nxp_kinetis": Kinetis, "renesas_ra": Ra, "nuvoton": Nuvoton, "atmel_sam0": SamD21}

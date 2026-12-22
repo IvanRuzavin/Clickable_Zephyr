@@ -1,0 +1,11 @@
+identifier: mikroe_mcu_card_for_risc_v_gd32vf103vbt6
+name: MIKROE SIBRAIN for GD32VF103VBT6
+type: mcu
+arch: riscv
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 128
+supported:
+  - gpio
+vendor: mikroe

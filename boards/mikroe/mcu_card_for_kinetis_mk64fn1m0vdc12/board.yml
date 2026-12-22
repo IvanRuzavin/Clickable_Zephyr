@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mcu_card_for_kinetis_mk64fn1m0vdc12
+  full_name: MCU CARD for Kinetis MK64FN1M0VDC12
+  vendor: mikroe
+  socs:
+    - name: mk64f12

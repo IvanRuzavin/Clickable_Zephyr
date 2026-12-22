@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mcu_card_23_for_stm32_stm32f767bi
+  full_name: MCU CARD 23 for STM32 STM32F767BI
+  vendor: mikroe
+  socs:
+    - name: stm32f767xx

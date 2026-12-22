@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mcu_card_29_for_stm32_stm32f401rb
+  full_name: MCU CARD 29 for STM32 STM32F401RB
+  vendor: mikroe
+  socs:
+    - name: stm32f401xb

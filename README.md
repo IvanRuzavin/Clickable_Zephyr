@@ -23,9 +23,11 @@ mikroSDK API is a thin translation layer on top. Nearly all clicks build
 unmodified: on Clicker 4 for STM32F407VG a random sample of 150 all did, and
 24 of the 2,114 are known not to (most need Ethernet or MCU-specific code).
 
-**Supported boards:** 76 MIKROE and vendor boards with mikroBUS (Clicker 4, Clicker 2,
+**Supported boards:** 80 MIKROE and vendor boards with mikroBUS (Clicker 4, Clicker 2,
 mikromedia, Quail, FlowPaw, Renesas EK-RA/EK-RX, Silicon Labs explorer kits, Microchip
-Curiosity Ultra and SAM-IoT, NXP, Nuvoton NuMaker, Hexiwear…). The full list, with what works on each, is in
+Curiosity Ultra and SAM-IoT, NXP, Nuvoton NuMaker, Hexiwear…), and 88 boards such as Nucleo and Discovery with a
+[click shield](#click-shields-boards-without-mikrobus), and 56 [MCU cards](#mcu-cards-uni-ds-fusion-uni-clicker)
+on UNI-DS v8, Fusion v8, UNI Clicker and seven other boards that take them. The full list, with what works on each, is in
 **[docs/BOARDS.md](docs/BOARDS.md)**. They are generated from mikroSDK 2.0 by
 `scripts/gen_boards.py`.
 
@@ -94,14 +96,15 @@ Clickable_Zephyr/            ← git repo AND west workspace root
 ├── mikrosdk/                ← mikroSDK 2.0 API implemented on Zephyr
 │   ├── include/             ← drv_*.h, log.h, delays.h, … (same names as mikroSDK)
 │   ├── src/                 ← implementations on Zephyr drivers
-│   └── boards/<board>/      ← board.h (mikroBUS pins), peripheral map, pin names
+│   └── boards/<board>/      ← board.h (mikroBUS pins), peripheral map, pin names; shields/<shield>/
+├── boards/shields/          ← MIKROE click shields, and the boards MCU cards plug into
 ├── snippets/mikrosdk/       ← turns on mikroBUS peripherals Zephyr's own boards leave off
 ├── samples/
 │   ├── hello_world/         ← printk + LED chaser
 │   ├── zephyr_tour/         ← threads, msgq, timer, logging, shell, tracing
 │   └── click_example/       ← builds ANY click's official example
 ├── scripts/                 ← setup, fetch_click, `west codegrip`, gen_boards.py
-│   └── boards/boards.json   ← every mikroSDK board with mikroBUS → Zephyr board
+│   └── boards/              ← boards.json: every mikroSDK board with mikroBUS → Zephyr board; cards.json: MCU cards
 ├── clicks/                  ← (git-ignored) click sources fetched on demand
 └── deps/                    ← (git-ignored) zephyr + modules
 ```
@@ -236,9 +239,9 @@ If you already have a local clone of `mikrosdk_click_v2`, set
 
 ## 6. Boards
 
-[docs/BOARDS.md](docs/BOARDS.md) lists all 161 mikroSDK boards that have mikroBUS: the 76
-that work here, the ones that could and the ones Zephyr cannot run (8/16-bit PIC, dsPIC,
-PIC32MX/MZ, AVR, …). Any of the 76 builds the same way:
+[docs/BOARDS.md](docs/BOARDS.md) lists all 165 mikroSDK boards that have mikroBUS: the 80
+that work here, the 10 that take an MCU card, and the ones Zephyr cannot run (8/16-bit PIC, dsPIC,
+PIC32MX/MZ, AVR, …). Any of the 80 builds the same way:
 ```bash
 west build -b mikroe_mikromedia_5_stm32f7_capacitive_fpi samples/click_example -p -- -DCLICK=temphum5
 west build -b ek_ra6m4 samples/click_example -p -- -DCLICK=temphum5
@@ -276,11 +279,50 @@ Pin names follow the MCU vendor (`GPIO_PA5`, `GPIO_P205`, `GPIO_P0_16`, …). Ev
 encodes them as `port × 32 + pin`. `mikrosdk_pins.h` lists the Zephyr GPIO controllers in
 port order.
 
+### MCU cards: UNI-DS, Fusion, UNI Clicker
+On these boards the MCU is on a card, so the card is the Zephyr board and the board it plugs
+into is a shield:
+```bash
+west build -b mikroe_mcu_card_for_stm32_stm32f407zg --shield mikroe_uni_ds_v8 samples/click_example -p -- -DCLICK=temphum5
+```
+56 cards work: the 53 STM32 ones Zephyr has the exact chip for, two with Kinetis MK64 and the
+one with GD32VF103. The shields are `mikroe_uni_ds_v8`, `mikroe_uni_clicker`,
+`mikroe_fusion_for_arm_v8`, `_stm32_v8`, `_kinetis_v8`, `mikroe_easymx_pro_v7_for_stm32`,
+`mikroe_micromod_mikrobus_carrier` and three `mikroe_mikromedia_7_…` (mikroBUS sockets only, no
+display or touch). `docs/BOARDS.md` lists what fits where and which cards are left out.
+
+`scripts/gen_cards.py` (part of `gen_boards.py`) makes them from mikroSDK's `mcu_card.h` and
+`board.h`. The clock runs from the internal oscillator. The shield chooses the console: the
+board's USB-UART where the card reaches it, else a mikroBUS UART. Without a shield there is no
+console (or `-S rtt-console`). None of this has been run on hardware.
+
+`scripts/boards/cards.json` says which card fits which board. It comes from the NECTO database:
+`match_necto.py` (below) writes it.
+
+### Click shields: boards without mikroBUS
+Nucleo, Discovery, FPB, LPCXpresso, FRDM-MCXA and NuMaker boards have no mikroBUS socket (or
+only an Arduino connector). With a MIKROE click shield on top, they do:
+```bash
+west build -b nucleo_f446re --shield mikroe_click_shield_nucleo_64 samples/click_example -p -- -DCLICK=temphum5
+```
+`docs/BOARDS.md` lists which shields fit which board. A build without `--shield` stops and
+names them. The shields are `mikroe_click_shield_nucleo_64`, `_nucleo_144`, `_nucleo_32`,
+`mikroe_discovery_f4_shield` and two for Arduino connectors, which differ in wiring:
+`mikroe_click_shield_arduino_uno` has RST on D2 / D3, `mikroe_arduino_uno_click_shield` on
+A3 / A2. The second one has I2C on A4 / A5, which most boards other than an Arduino UNO do not
+connect to an I2C peripheral.
+
+They are ordinary Zephyr shields (`boards/shields/`), generated by `scripts/gen_shields.py` (part
+of `gen_boards.py`): one overlay per board, and the sockets' pin names in
+`mikrosdk/boards/<board>/shields/<shield>/`. The peripherals on the socket pins are taken from
+what the board leaves unused. On many Nucleo-64 boards the UART of socket 1 is also the ST-LINK
+console, so a UART Click there needs socket 2. None of this has been run on hardware.
+
 ### NECTO boards without mikroBUS
-148 more NECTO boards (Nucleo, Discovery, ST eval, EK-RA/FPB, GD32 eval/start, LPCXpresso,
+148 NECTO boards (Nucleo, Discovery, ST eval, EK-RA/FPB, GD32 eval/start, LPCXpresso,
 EFM32 STK, Xplained, NuMaker, FRDM-MCXA, MSPM0 LaunchPad, MAX32690) are Zephyr boards as they
 are: kind `zephyr` in `boards.json`, listed in docs/BOARDS.md. Samples and your own code build
-for them; Click drivers have nothing to map to. `scripts/boards/match_necto.py --db
+for them; Click drivers need a click shield (above). `scripts/boards/match_necto.py --db
 <necto_db.db> --mikrosdk <mikrosdk_v2>` links every entry to its NECTO board uids (`necto`)
 and adds such boards. It matches by MCU plus per-family naming rules, never by name alone.
 Multi-core boards get their main core as `target` (e.g. `nucleo_h745zi_q/stm32h745xx/m7`).
@@ -330,6 +372,7 @@ ZEPHYR_SDK_INSTALL_DIR=~/zephyr-sdk-1.0.1 python scripts/release/check_packages.
 | Ethernet and file system middleware (ETH clicks, microSD) | ⏳ |
 
 Other ideas:
-- Boards with MCU cards (Fusion v8, UNI-DS v8, Clicker UNI, mikromedia 7): one Zephyr board per card
+- The MCU cards whose flash size Zephyr has no SoC file for (9 STM32), and the 13 other Kinetis cards
+- Display and touch of the mikromedia 7 boards
 - CI that builds every click example against every board (the package workflow builds one per HAL)
 - Upstream the Clicker 4 board to Zephyr

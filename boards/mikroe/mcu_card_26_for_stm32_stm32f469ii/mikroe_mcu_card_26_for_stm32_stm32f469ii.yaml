@@ -1,0 +1,11 @@
+identifier: mikroe_mcu_card_26_for_stm32_stm32f469ii
+name: MIKROE MCU CARD 26 for STM32 STM32F469II
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 2048
+supported:
+  - gpio
+vendor: mikroe

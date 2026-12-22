@@ -1,0 +1,11 @@
+shield:
+  name: mikroe_uni_ds_v8
+  full_name: UNI-DS v8
+  vendor: mikroe
+  supported_features:
+    - gpio
+    - spi
+    - i2c
+    - uart
+    - adc
+    - pwm

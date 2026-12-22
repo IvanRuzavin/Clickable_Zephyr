@@ -1,0 +1,6 @@
+/*
+ * STM32F4 Discovery Shield: 4 mikroBUS sockets for Click boards.
+ * Which MCU pins they are depends on the board: see boards/ and, for the mikroSDK
+ * layer, mikrosdk/boards/<board>/shields/.
+ * SPDX-License-Identifier: Apache-2.0
+ */

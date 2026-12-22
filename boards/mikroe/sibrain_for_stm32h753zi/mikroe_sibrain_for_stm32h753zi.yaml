@@ -1,0 +1,11 @@
+identifier: mikroe_sibrain_for_stm32h753zi
+name: MIKROE SIBRAIN for STM32H753ZI
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 2048
+supported:
+  - gpio
+vendor: mikroe

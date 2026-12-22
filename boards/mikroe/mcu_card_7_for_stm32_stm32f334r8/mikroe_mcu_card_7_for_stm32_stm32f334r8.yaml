@@ -1,0 +1,11 @@
+identifier: mikroe_mcu_card_7_for_stm32_stm32f334r8
+name: MIKROE MCU CARD 7 for STM32 STM32F334R8
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 64
+supported:
+  - gpio
+vendor: mikroe

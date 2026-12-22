@@ -1,0 +1,11 @@
+identifier: mikroe_mcu_card_29_for_stm32_stm32f412re
+name: MIKROE MCU CARD 29 for STM32 STM32F412RE
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 512
+supported:
+  - gpio
+vendor: mikroe

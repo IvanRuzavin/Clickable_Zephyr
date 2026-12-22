@@ -1,0 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
+
+config BOARD_MIKROE_MCU_CARD_19_FOR_STM32_STM32F031C6
+	select SOC_STM32F031X6

@@ -8,6 +8,10 @@ mikroBUS mapping are added as kind "zephyr" (Zephyr's board as is, no Click mapp
 
   python scripts/boards/match_necto.py --db <necto_db.db>
 
+Boards that take MCU cards (kind "base") become Zephyr shields, and every card + MCU that Zephyr
+has the exact chip for becomes a Zephyr board: scripts/boards/cards.json lists them with their
+NECTO device uid and the bases they fit ("cards"), and the ones left out with the reason ("later").
+
 Matching is by MCU plus a per-family naming rule (Nucleo, Discovery, ST eval, EK-RA, FPB,
 GD32 eval/start, LPCXpresso, Silicon Labs STK, Xplained, NuMaker, FRDM...), never by name
 similarity alone: two boards with the same MCU are often different PCBs.
@@ -16,6 +20,7 @@ import argparse
 import json
 import re
 import sqlite3
+import sys
 from pathlib import Path
 
 import yaml
@@ -23,6 +28,9 @@ import yaml
 ROOT = Path(__file__).resolve().parents[2]
 ZEPHYR = ROOT / "deps" / "zephyr"
 SPEC = ROOT / "scripts" / "boards" / "boards.json"
+CARDS = ROOT / "scripts" / "boards" / "cards.json"
+sys.path.insert(0, str(ROOT / "scripts"))
+import gen_socs  # noqa: E402
 
 
 def zephyr_boards():
@@ -149,6 +157,52 @@ def rule_target(name, dev, zb):
     return None
 
 
+def card_support(mcu):
+    """(gen_boards vendor, '') for an MCU Zephyr has the exact chip for, else (None, why not)."""
+    m = mcu.lower()
+    if m.startswith("stm32"):
+        files = {f.name.lower() for f in (ZEPHYR / "dts/arm/st" / m[5:7]).glob("*.dtsi")}
+        if len(m) > 10 and f"{m[:9]}x{m[10]}.dtsi" in files:
+            return "stm32", ""
+        if any(f.startswith(m[:9]) for f in files):
+            return None, "Zephyr has this STM32 line, but not with this flash size"
+    for vendor in ("nxp_kinetis", "gigadevice"):
+        if any(mcu.startswith(p) for p in gen_socs.BOARDS[vendor].PARTS):
+            return vendor, ""
+    if m.startswith("mk"):
+        return None, "Zephyr has no support for this Kinetis part"
+    return None, None
+
+
+def write_cards(db, spec):
+    """cards.json: MCU cards of the base boards."""
+    cards, later = {}, {}
+    for base in (e for e in spec["boards"] if e["kind"] == "base"):
+        for uid in base["necto"]:
+            for device, name, cfg in db.execute(
+                    "select d.uid, d.name, d.sdk_config from BoardToDevice b join Devices d "
+                    "on d.uid = b.device_uid where b.board_uid = ?", (uid,)):
+                cfg = json.loads(cfg or "{}")
+                card, mcu = cfg.get("_MSDK_MCU_CARD_NAME_", "").lower(), cfg.get("MCU_NAME", "")
+                if not card or not mcu:
+                    continue
+                vendor, why = card_support(mcu)
+                if not vendor:
+                    if why:
+                        later[device] = {"name": name, "mcu": mcu, "reason": why}
+                    continue
+                ident = card if mcu.lower() in card else f"{card}_{mcu.lower()}"
+                item = cards.setdefault(device, {
+                    "mikrosdk": card, "name": name, "vendor": vendor, "mcu": mcu,
+                    "zephyr": f"mikroe_{ident}", "dir": ident, "necto": device, "bases": []})
+                if base["shield"] not in item["bases"]:
+                    item["bases"].append(base["shield"])
+    out = {"cards": sorted(cards.values(), key=lambda c: c["zephyr"]),
+           "later": [later[d] for d in sorted(later)]}
+    CARDS.write_text(json.dumps(out, indent=1) + "\n")
+    print(f"{len(out['cards'])} MCU cards on {sum(len(c['bases']) for c in out['cards'])} base boards")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
     ap.add_argument("--db", required=True, type=Path, help="NECTO necto_db.db")
@@ -197,6 +251,7 @@ def main():
             if target != entry["zephyr"]:
                 entry["target"] = target
     SPEC.write_text(json.dumps(spec, indent=1) + "\n")
+    write_cards(db, spec)
     linked = sum(1 for e in spec["boards"] if e.get("necto"))
     print(f"{added} Zephyr-only boards added; {linked} entries linked to NECTO boards")
 

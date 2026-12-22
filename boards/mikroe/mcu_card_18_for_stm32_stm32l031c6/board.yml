@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mcu_card_18_for_stm32_stm32l031c6
+  full_name: MCU CARD 18 for STM32 STM32L031C6
+  vendor: mikroe
+  socs:
+    - name: stm32l031xx

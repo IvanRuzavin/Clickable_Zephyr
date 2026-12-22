@@ -1,0 +1,11 @@
+shield:
+  name: mikroe_click_shield_arduino_uno
+  full_name: Click Shield for Arduino UNO
+  vendor: mikroe
+  supported_features:
+    - gpio
+    - spi
+    - i2c
+    - uart
+    - adc
+    - pwm

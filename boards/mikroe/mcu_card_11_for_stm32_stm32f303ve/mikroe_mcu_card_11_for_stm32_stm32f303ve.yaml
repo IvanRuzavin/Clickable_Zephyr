@@ -1,0 +1,11 @@
+identifier: mikroe_mcu_card_11_for_stm32_stm32f303ve
+name: MIKROE MCU CARD 11 for STM32 STM32F303VE
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 512
+supported:
+  - gpio
+vendor: mikroe

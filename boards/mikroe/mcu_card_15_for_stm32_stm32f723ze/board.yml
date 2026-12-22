@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mcu_card_15_for_stm32_stm32f723ze
+  full_name: MCU CARD 15 for STM32 STM32F723ZE
+  vendor: mikroe
+  socs:
+    - name: stm32f723xx

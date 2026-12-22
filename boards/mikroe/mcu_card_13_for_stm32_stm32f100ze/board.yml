@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mcu_card_13_for_stm32_stm32f100ze
+  full_name: MCU CARD 13 for STM32 STM32F100ZE
+  vendor: mikroe
+  socs:
+    - name: stm32f100xe

@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mcu_card_for_risc_v_gd32vf103vbt6
+  full_name: SIBRAIN for GD32VF103VBT6
+  vendor: mikroe
+  socs:
+    - name: gd32vf103

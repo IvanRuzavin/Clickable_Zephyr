@@ -1,0 +1,30 @@
+# SPDX-License-Identifier: Apache-2.0
+
+if BOARD_MIKROE_MCU_CARD_FOR_KINETIS_MK64FX512VDC12
+
+# Not used (see clock.c), but the SoC code needs a value.
+config OSC_XTAL0_FREQ
+	default 8000000
+
+config MCG_PRDIV0
+	default 15
+
+config MCG_VDIV0
+	default 16
+
+config MCG_FCRDIV
+	default 1
+
+# The console UART is on the board the card is plugged into (its shield).
+DT_CHOSEN_Z_CONSOLE := zephyr,console
+
+config SERIAL
+	default y if $(dt_chosen_enabled,$(DT_CHOSEN_Z_CONSOLE))
+
+config CONSOLE
+	default y if $(dt_chosen_enabled,$(DT_CHOSEN_Z_CONSOLE))
+
+config UART_CONSOLE
+	default y if $(dt_chosen_enabled,$(DT_CHOSEN_Z_CONSOLE))
+
+endif # BOARD_MIKROE_MCU_CARD_FOR_KINETIS_MK64FX512VDC12

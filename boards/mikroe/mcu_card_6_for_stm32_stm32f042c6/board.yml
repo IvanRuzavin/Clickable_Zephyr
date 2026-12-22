@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mcu_card_6_for_stm32_stm32f042c6
+  full_name: MCU CARD 6 for STM32 STM32F042C6
+  vendor: mikroe
+  socs:
+    - name: stm32f042x6

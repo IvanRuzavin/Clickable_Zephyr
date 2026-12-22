@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mcu_card_31_for_stm32_stm32f745vg
+  full_name: MCU CARD 31 for STM32 STM32F745VG
+  vendor: mikroe
+  socs:
+    - name: stm32f745xx

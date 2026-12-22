@@ -1,0 +1,11 @@
+identifier: mikroe_mcu_card_15_for_stm32_stm32f723ze
+name: MIKROE MCU CARD 15 for STM32 STM32F723ZE
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 512
+supported:
+  - gpio
+vendor: mikroe

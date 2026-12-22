@@ -1,0 +1,3964 @@
+{
+ "shields": {
+  "disco_l475_iot1": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "ek_ra4w1": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   }
+  ],
+  "fpb_ra4e1": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   }
+  ],
+  "fpb_ra6e1": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   }
+  ],
+  "fpb_ra6e2": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "fpb_ra8e1": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "frdm_mcxa156": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   }
+  ],
+  "frdm_mcxa266": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "frdm_mcxa344": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "frdm_mcxa346": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "frdm_mcxa366": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "frdm_mcxa577": [
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "lpcxpresso11u68": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   }
+  ],
+  "lpcxpresso54114": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "lpcxpresso54628": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   }
+  ],
+  "mikroe_easymx_pro_v7_for_stm32_mcucard_with_stm32f107vct6": [
+   {
+    "id": "mikroe_easymx_pro_v7_for_stm32",
+    "name": "EasyMx PRO v7 for STM32",
+    "sockets": 2,
+    "necto": [
+     "EASYMX_PRO_V7_FOR_STM32",
+     "EASYMX_PRO_V7A_FOR_STM32"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_easymx_pro_v7_for_stm32_mcucard_with_stm32f207vgt6": [
+   {
+    "id": "mikroe_easymx_pro_v7_for_stm32",
+    "name": "EasyMx PRO v7 for STM32",
+    "sockets": 2,
+    "necto": [
+     "EASYMX_PRO_V7_FOR_STM32",
+     "EASYMX_PRO_V7A_FOR_STM32"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_easymx_pro_v7_for_stm32_mcucard_with_stm32f407vgt6": [
+   {
+    "id": "mikroe_easymx_pro_v7_for_stm32",
+    "name": "EasyMx PRO v7 for STM32",
+    "sockets": 2,
+    "necto": [
+     "EASYMX_PRO_V7_FOR_STM32",
+     "EASYMX_PRO_V7A_FOR_STM32"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_easymx_pro_v7_for_stm32_mcucard_with_stm32f746vgt6": [
+   {
+    "id": "mikroe_easymx_pro_v7_for_stm32",
+    "name": "EasyMx PRO v7 for STM32",
+    "sockets": 2,
+    "necto": [
+     "EASYMX_PRO_V7_FOR_STM32",
+     "EASYMX_PRO_V7A_FOR_STM32"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_10_for_stm32_stm32f107vc": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_11_for_stm32_stm32f302vc": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_11_for_stm32_stm32f303ve": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_13_for_stm32_stm32f100ze": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_capacitive",
+    "name": "Mikromedia 7 Capacitive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_CAPACITIVE",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_FRAME",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_BEZEL"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive",
+    "name": "Mikromedia 7 Resistive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive_fpi",
+    "name": "Mikromedia 7 Resistive FPI with frame",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE_FPI_FRAME"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_13_for_stm32_stm32l4s5zi": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_capacitive",
+    "name": "Mikromedia 7 Capacitive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_CAPACITIVE",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_FRAME",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_BEZEL"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive",
+    "name": "Mikromedia 7 Resistive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive_fpi",
+    "name": "Mikromedia 7 Resistive FPI with frame",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE_FPI_FRAME"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_15_for_stm32_stm32f723ze": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_capacitive",
+    "name": "Mikromedia 7 Capacitive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_CAPACITIVE",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_FRAME",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_BEZEL"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive",
+    "name": "Mikromedia 7 Resistive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive_fpi",
+    "name": "Mikromedia 7 Resistive FPI with frame",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE_FPI_FRAME"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_16_for_stm32_stm32l432kc": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_18_for_stm32_stm32l031c6": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_19_for_stm32_stm32f031c6": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_22_for_stm32_stm32f373vc": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_23_for_stm32_stm32f767bi": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_capacitive",
+    "name": "Mikromedia 7 Capacitive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_CAPACITIVE",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_FRAME",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_BEZEL"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive",
+    "name": "Mikromedia 7 Resistive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive_fpi",
+    "name": "Mikromedia 7 Resistive FPI with frame",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE_FPI_FRAME"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_24_for_stm32_stm32f722ve": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_26_for_stm32_stm32f469ii": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_capacitive",
+    "name": "Mikromedia 7 Capacitive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_CAPACITIVE",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_FRAME",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_BEZEL"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive",
+    "name": "Mikromedia 7 Resistive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive_fpi",
+    "name": "Mikromedia 7 Resistive FPI with frame",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE_FPI_FRAME"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_29_for_stm32_stm32f401rb": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_29_for_stm32_stm32f405rg": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_29_for_stm32_stm32f411re": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_29_for_stm32_stm32f412re": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_29_for_stm32_stm32f413rh": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_29_for_stm32_stm32f423rh": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_29_for_stm32_stm32f446re": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_2_for_stm32_stm32f042k6": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_31_for_stm32_stm32f745vg": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_33_for_stm32_stm32f103rc": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_3_for_stm32_stm32f091rc": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_3_for_stm32_stm32f303rc": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_3_for_stm32_stm32l073rz": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_3_for_stm32_stm32l152re": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_3_for_stm32_stm32l4a6rg": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_4_for_stm32_stm32f429ni": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_capacitive",
+    "name": "Mikromedia 7 Capacitive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_CAPACITIVE",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_FRAME",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_BEZEL"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive",
+    "name": "Mikromedia 7 Resistive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive_fpi",
+    "name": "Mikromedia 7 Resistive FPI with frame",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE_FPI_FRAME"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_6_for_stm32_stm32f042c6": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_7_for_stm32_stm32f030rc": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_7_for_stm32_stm32f334r8": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_8_for_stm32_stm32f410rb": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_9_for_stm32_stm32f373rc": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_for_kinetis_mk64fn1m0vdc12": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_kinetis_v8",
+    "name": "Fusion for Kinetis v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_KINETIS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_for_kinetis_mk64fx512vdc12": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_kinetis_v8",
+    "name": "Fusion for Kinetis v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_KINETIS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_for_risc_v_gd32vf103vbt6": [
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_for_stm32_stm32f207zg": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_capacitive",
+    "name": "Mikromedia 7 Capacitive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_CAPACITIVE",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_FRAME",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_BEZEL"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive",
+    "name": "Mikromedia 7 Resistive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive_fpi",
+    "name": "Mikromedia 7 Resistive FPI with frame",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE_FPI_FRAME"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_for_stm32_stm32f405zg": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_capacitive",
+    "name": "Mikromedia 7 Capacitive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_CAPACITIVE",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_FRAME",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_BEZEL"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive",
+    "name": "Mikromedia 7 Resistive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive_fpi",
+    "name": "Mikromedia 7 Resistive FPI with frame",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE_FPI_FRAME"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_for_stm32_stm32f407zg": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_capacitive",
+    "name": "Mikromedia 7 Capacitive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_CAPACITIVE",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_FRAME",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_BEZEL"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive",
+    "name": "Mikromedia 7 Resistive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive_fpi",
+    "name": "Mikromedia 7 Resistive FPI with frame",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE_FPI_FRAME"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_for_stm32_stm32f417zg": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_capacitive",
+    "name": "Mikromedia 7 Capacitive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_CAPACITIVE",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_FRAME",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_BEZEL"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive",
+    "name": "Mikromedia 7 Resistive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive_fpi",
+    "name": "Mikromedia 7 Resistive FPI with frame",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE_FPI_FRAME"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_for_stm32_stm32f427zi": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_capacitive",
+    "name": "Mikromedia 7 Capacitive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_CAPACITIVE",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_FRAME",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_BEZEL"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive",
+    "name": "Mikromedia 7 Resistive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive_fpi",
+    "name": "Mikromedia 7 Resistive FPI with frame",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE_FPI_FRAME"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_for_stm32_stm32f429zi": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_capacitive",
+    "name": "Mikromedia 7 Capacitive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_CAPACITIVE",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_FRAME",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_BEZEL"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive",
+    "name": "Mikromedia 7 Resistive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive_fpi",
+    "name": "Mikromedia 7 Resistive FPI with frame",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE_FPI_FRAME"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_for_stm32_stm32f446ze": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_capacitive",
+    "name": "Mikromedia 7 Capacitive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_CAPACITIVE",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_FRAME",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_BEZEL"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive",
+    "name": "Mikromedia 7 Resistive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive_fpi",
+    "name": "Mikromedia 7 Resistive FPI with frame",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE_FPI_FRAME"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_for_stm32_stm32f745zg": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_capacitive",
+    "name": "Mikromedia 7 Capacitive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_CAPACITIVE",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_FRAME",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_BEZEL"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive",
+    "name": "Mikromedia 7 Resistive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive_fpi",
+    "name": "Mikromedia 7 Resistive FPI with frame",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE_FPI_FRAME"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_for_stm32_stm32f746zg": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_capacitive",
+    "name": "Mikromedia 7 Capacitive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_CAPACITIVE",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_FRAME",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_BEZEL"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive",
+    "name": "Mikromedia 7 Resistive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive_fpi",
+    "name": "Mikromedia 7 Resistive FPI with frame",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE_FPI_FRAME"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_for_stm32_stm32f756zg": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_capacitive",
+    "name": "Mikromedia 7 Capacitive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_CAPACITIVE",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_FRAME",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_BEZEL"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive",
+    "name": "Mikromedia 7 Resistive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive_fpi",
+    "name": "Mikromedia 7 Resistive FPI with frame",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE_FPI_FRAME"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   }
+  ],
+  "mikroe_mcu_card_for_stm32_stm32f765zi": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_capacitive",
+    "name": "Mikromedia 7 Capacitive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_CAPACITIVE",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_FRAME",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_BEZEL"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive",
+    "name": "Mikromedia 7 Resistive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive_fpi",
+    "name": "Mikromedia 7 Resistive FPI with frame",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE_FPI_FRAME"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   }
+  ],
+  "mikroe_micromod_stm32_processor_stm32f405rg": [
+   {
+    "id": "mikroe_micromod_mikrobus_carrier",
+    "name": "Sparkfun MicroMod MikroBUS Carrier",
+    "sockets": 1,
+    "necto": [
+     "SPARKFUN_MICROMOD_MIKROBUS_CARRIER"
+    ],
+    "base": true
+   }
+  ],
+  "mikroe_sibrain_for_stm32h743zi": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_capacitive",
+    "name": "Mikromedia 7 Capacitive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_CAPACITIVE",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_FRAME",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_BEZEL"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive",
+    "name": "Mikromedia 7 Resistive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive_fpi",
+    "name": "Mikromedia 7 Resistive FPI with frame",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE_FPI_FRAME"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   }
+  ],
+  "mikroe_sibrain_for_stm32h753zi": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_capacitive",
+    "name": "Mikromedia 7 Capacitive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_CAPACITIVE",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_FRAME",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_BEZEL"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive",
+    "name": "Mikromedia 7 Resistive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive_fpi",
+    "name": "Mikromedia 7 Resistive FPI with frame",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE_FPI_FRAME"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   }
+  ],
+  "mikroe_sibrain_for_stm32l4r5zi": [
+   {
+    "id": "mikroe_fusion_for_arm_v8",
+    "name": "Fusion for ARM v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_ARM_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_fusion_for_stm32_v8",
+    "name": "Fusion for STM32 v8",
+    "sockets": 5,
+    "necto": [
+     "FUSION_FOR_STM32_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_ds_v8",
+    "name": "UNI-DS v8",
+    "sockets": 5,
+    "necto": [
+     "UNI_DS_V8"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_uni_clicker",
+    "name": "UNI Clicker",
+    "sockets": 4,
+    "necto": [
+     "UNI_CLICKER"
+    ],
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_capacitive",
+    "name": "Mikromedia 7 Capacitive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_CAPACITIVE",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_FRAME",
+     "MIKROMEDIA_7_CAPACITIVE_FPI_BEZEL"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive",
+    "name": "Mikromedia 7 Resistive",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   },
+   {
+    "id": "mikroe_mikromedia_7_resistive_fpi",
+    "name": "Mikromedia 7 Resistive FPI with frame",
+    "sockets": 5,
+    "necto": [
+     "MIKROMEDIA_7_RESISTIVE_FPI_FRAME"
+    ],
+    "hint": "mikroBUS sockets only: no display or touch",
+    "base": true
+   }
+  ],
+  "nucleo_c031c6": [
+   {
+    "id": "mikroe_click_shield_nucleo_64",
+    "name": "Click Shield for Nucleo-64",
+    "sockets": 2
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_f030r8": [
+   {
+    "id": "mikroe_click_shield_nucleo_64",
+    "name": "Click Shield for Nucleo-64",
+    "sockets": 2
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_f031k6": [
+   {
+    "id": "mikroe_click_shield_nucleo_32",
+    "name": "Click Shield for Nucleo-32",
+    "sockets": 2
+   }
+  ],
+  "nucleo_f042k6": [
+   {
+    "id": "mikroe_click_shield_nucleo_32",
+    "name": "Click Shield for Nucleo-32",
+    "sockets": 2
+   }
+  ],
+  "nucleo_f070rb": [
+   {
+    "id": "mikroe_click_shield_nucleo_64",
+    "name": "Click Shield for Nucleo-64",
+    "sockets": 2
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_f072rb": [
+   {
+    "id": "mikroe_click_shield_nucleo_64",
+    "name": "Click Shield for Nucleo-64",
+    "sockets": 2
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_f091rc": [
+   {
+    "id": "mikroe_click_shield_nucleo_64",
+    "name": "Click Shield for Nucleo-64",
+    "sockets": 2
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_f103rb": [
+   {
+    "id": "mikroe_click_shield_nucleo_64",
+    "name": "Click Shield for Nucleo-64",
+    "sockets": 2
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_f207zg": [
+   {
+    "id": "mikroe_click_shield_nucleo_144",
+    "name": "Click Shield for Nucleo-144",
+    "sockets": 4
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_f302r8": [
+   {
+    "id": "mikroe_click_shield_nucleo_64",
+    "name": "Click Shield for Nucleo-64",
+    "sockets": 2
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_f303k8": [
+   {
+    "id": "mikroe_click_shield_nucleo_32",
+    "name": "Click Shield for Nucleo-32",
+    "sockets": 2
+   }
+  ],
+  "nucleo_f303re": [
+   {
+    "id": "mikroe_click_shield_nucleo_64",
+    "name": "Click Shield for Nucleo-64",
+    "sockets": 2
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_f334r8": [
+   {
+    "id": "mikroe_click_shield_nucleo_64",
+    "name": "Click Shield for Nucleo-64",
+    "sockets": 2
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_f401re": [
+   {
+    "id": "mikroe_click_shield_nucleo_64",
+    "name": "Click Shield for Nucleo-64",
+    "sockets": 2
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_f410rb": [
+   {
+    "id": "mikroe_click_shield_nucleo_64",
+    "name": "Click Shield for Nucleo-64",
+    "sockets": 2
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_f411re": [
+   {
+    "id": "mikroe_click_shield_nucleo_64",
+    "name": "Click Shield for Nucleo-64",
+    "sockets": 2
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_f412zg": [
+   {
+    "id": "mikroe_click_shield_nucleo_144",
+    "name": "Click Shield for Nucleo-144",
+    "sockets": 4
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_f413zh": [
+   {
+    "id": "mikroe_click_shield_nucleo_144",
+    "name": "Click Shield for Nucleo-144",
+    "sockets": 4
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_f429zi": [
+   {
+    "id": "mikroe_click_shield_nucleo_144",
+    "name": "Click Shield for Nucleo-144",
+    "sockets": 4
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_f439zi": [
+   {
+    "id": "mikroe_click_shield_nucleo_144",
+    "name": "Click Shield for Nucleo-144",
+    "sockets": 4
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_f446re": [
+   {
+    "id": "mikroe_click_shield_nucleo_64",
+    "name": "Click Shield for Nucleo-64",
+    "sockets": 2
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_f446ze": [
+   {
+    "id": "mikroe_click_shield_nucleo_144",
+    "name": "Click Shield for Nucleo-144",
+    "sockets": 4
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_f722ze": [
+   {
+    "id": "mikroe_click_shield_nucleo_144",
+    "name": "Click Shield for Nucleo-144",
+    "sockets": 4
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_f746zg": [
+   {
+    "id": "mikroe_click_shield_nucleo_144",
+    "name": "Click Shield for Nucleo-144",
+    "sockets": 4
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_f756zg": [
+   {
+    "id": "mikroe_click_shield_nucleo_144",
+    "name": "Click Shield for Nucleo-144",
+    "sockets": 4
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_f767zi": [
+   {
+    "id": "mikroe_click_shield_nucleo_144",
+    "name": "Click Shield for Nucleo-144",
+    "sockets": 4
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_g031k8": [
+   {
+    "id": "mikroe_click_shield_nucleo_32",
+    "name": "Click Shield for Nucleo-32",
+    "sockets": 2
+   }
+  ],
+  "nucleo_g070rb": [
+   {
+    "id": "mikroe_click_shield_nucleo_64",
+    "name": "Click Shield for Nucleo-64",
+    "sockets": 2
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_g071rb": [
+   {
+    "id": "mikroe_click_shield_nucleo_64",
+    "name": "Click Shield for Nucleo-64",
+    "sockets": 2
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_g0b1re": [
+   {
+    "id": "mikroe_click_shield_nucleo_64",
+    "name": "Click Shield for Nucleo-64",
+    "sockets": 2
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_g431rb": [
+   {
+    "id": "mikroe_click_shield_nucleo_64",
+    "name": "Click Shield for Nucleo-64",
+    "sockets": 2
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_g474re": [
+   {
+    "id": "mikroe_click_shield_nucleo_64",
+    "name": "Click Shield for Nucleo-64",
+    "sockets": 2
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_g491re": [
+   {
+    "id": "mikroe_click_shield_nucleo_64",
+    "name": "Click Shield for Nucleo-64",
+    "sockets": 2
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_h503rb": [
+   {
+    "id": "mikroe_click_shield_nucleo_64",
+    "name": "Click Shield for Nucleo-64",
+    "sockets": 2
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_h563zi": [
+   {
+    "id": "mikroe_click_shield_nucleo_144",
+    "name": "Click Shield for Nucleo-144",
+    "sockets": 4
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_h723zg": [
+   {
+    "id": "mikroe_click_shield_nucleo_144",
+    "name": "Click Shield for Nucleo-144",
+    "sockets": 4
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_h743zi": [
+   {
+    "id": "mikroe_click_shield_nucleo_144",
+    "name": "Click Shield for Nucleo-144",
+    "sockets": 4
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_h745zi_q": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_h753zi": [
+   {
+    "id": "mikroe_click_shield_nucleo_144",
+    "name": "Click Shield for Nucleo-144",
+    "sockets": 4
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_h755zi_q": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_l031k6": [
+   {
+    "id": "mikroe_click_shield_nucleo_32",
+    "name": "Click Shield for Nucleo-32",
+    "sockets": 2
+   }
+  ],
+  "nucleo_l053r8": [
+   {
+    "id": "mikroe_click_shield_nucleo_64",
+    "name": "Click Shield for Nucleo-64",
+    "sockets": 2
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_l073rz": [
+   {
+    "id": "mikroe_click_shield_nucleo_64",
+    "name": "Click Shield for Nucleo-64",
+    "sockets": 2
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_l152re": [
+   {
+    "id": "mikroe_click_shield_nucleo_64",
+    "name": "Click Shield for Nucleo-64",
+    "sockets": 2
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_l412rb_p": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_l432kc": [
+   {
+    "id": "mikroe_click_shield_nucleo_32",
+    "name": "Click Shield for Nucleo-32",
+    "sockets": 2
+   }
+  ],
+  "nucleo_l433rc_p": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_l452re": [
+   {
+    "id": "mikroe_click_shield_nucleo_64",
+    "name": "Click Shield for Nucleo-64",
+    "sockets": 2
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_l476rg": [
+   {
+    "id": "mikroe_click_shield_nucleo_64",
+    "name": "Click Shield for Nucleo-64",
+    "sockets": 2
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_l496zg": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_l4a6zg": [
+   {
+    "id": "mikroe_click_shield_nucleo_144",
+    "name": "Click Shield for Nucleo-144",
+    "sockets": 4
+   },
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_l4r5zi": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_l552ze_q": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_u545re_q": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "nucleo_u5a5zj_q": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "numaker_m2l31ki": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "numaker_m3334ki": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "numaker_m3351ki": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "stm32f412g_disco": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "stm32f413h_disco": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "stm32f469i_disco": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "stm32f4_disco": [
+   {
+    "id": "mikroe_discovery_f4_shield",
+    "name": "STM32F4 Discovery Shield",
+    "sockets": 4
+   }
+  ],
+  "stm32f723e_disco": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "stm32f746g_disco": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "stm32f7508_dk": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "stm32f769i_disco": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "stm32h573i_dk": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "stm32h735g_disco": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   }
+  ],
+  "stm32h745i_disco": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "stm32h747i_disco": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "stm32h750b_dk": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "stm32l496g_disco": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ],
+  "stm32l562e_dk": [
+   {
+    "id": "mikroe_click_shield_arduino_uno",
+    "name": "Click Shield for Arduino UNO",
+    "sockets": 2,
+    "hint": "RST on D2 and D3"
+   },
+   {
+    "id": "mikroe_arduino_uno_click_shield",
+    "name": "Arduino UNO Click Shield",
+    "sockets": 2,
+    "hint": "RST on A3 and A2"
+   }
+  ]
+ },
+ "own_mikrobus": [
+  "frdm_mcxa153",
+  "lpcxpresso55s16",
+  "lpcxpresso55s28",
+  "lpcxpresso55s69"
+ ]
+}

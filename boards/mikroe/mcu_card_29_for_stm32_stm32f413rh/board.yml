@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mcu_card_29_for_stm32_stm32f413rh
+  full_name: MCU CARD 29 for STM32 STM32F413RH
+  vendor: mikroe
+  socs:
+    - name: stm32f413xx

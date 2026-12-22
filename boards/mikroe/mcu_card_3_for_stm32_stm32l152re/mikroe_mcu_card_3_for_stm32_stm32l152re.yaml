@@ -1,0 +1,11 @@
+identifier: mikroe_mcu_card_3_for_stm32_stm32l152re
+name: MIKROE MCU CARD 3 for STM32 STM32L152RE
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 512
+supported:
+  - gpio
+vendor: mikroe

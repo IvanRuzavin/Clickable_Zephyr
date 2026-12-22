@@ -1,0 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
+
+config BOARD_MIKROE_MCU_CARD_22_FOR_STM32_STM32F373VC
+	select SOC_STM32F373XC

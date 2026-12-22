@@ -1,0 +1,11 @@
+identifier: mikroe_mcu_card_10_for_stm32_stm32f107vc
+name: MIKROE MCU CARD 10 for STM32 STM32F107VC
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 256
+supported:
+  - gpio
+vendor: mikroe

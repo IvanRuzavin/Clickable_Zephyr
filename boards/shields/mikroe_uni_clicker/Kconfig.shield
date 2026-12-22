@@ -1,0 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
+
+config SHIELD_MIKROE_UNI_CLICKER
+	def_bool $(shields_list_contains,mikroe_uni_clicker)

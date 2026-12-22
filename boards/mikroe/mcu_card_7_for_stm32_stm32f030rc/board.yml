@@ -1,0 +1,6 @@
+board:
+  name: mikroe_mcu_card_7_for_stm32_stm32f030rc
+  full_name: MCU CARD 7 for STM32 STM32F030RC
+  vendor: mikroe
+  socs:
+    - name: stm32f030xc

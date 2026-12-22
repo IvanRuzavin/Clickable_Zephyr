@@ -1,0 +1,11 @@
+shield:
+  name: mikroe_mikromedia_7_resistive_fpi
+  full_name: Mikromedia 7 Resistive FPI with frame
+  vendor: mikroe
+  supported_features:
+    - gpio
+    - spi
+    - i2c
+    - uart
+    - adc
+    - pwm

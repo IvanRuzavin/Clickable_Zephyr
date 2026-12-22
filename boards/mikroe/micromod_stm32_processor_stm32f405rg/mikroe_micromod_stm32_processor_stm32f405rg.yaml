@@ -1,0 +1,11 @@
+identifier: mikroe_micromod_stm32_processor_stm32f405rg
+name: MIKROE Sparkfun MicroMod STM32 Processor Board with STM32F405RG
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 1024
+supported:
+  - gpio
+vendor: mikroe

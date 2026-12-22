@@ -1,0 +1,11 @@
+shield:
+  name: mikroe_mikromedia_7_capacitive
+  full_name: Mikromedia 7 Capacitive
+  vendor: mikroe
+  supported_features:
+    - gpio
+    - spi
+    - i2c
+    - uart
+    - adc
+    - pwm

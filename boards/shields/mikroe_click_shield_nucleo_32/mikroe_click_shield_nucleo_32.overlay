@@ -1,0 +1,6 @@
+/*
+ * Click Shield for Nucleo-32: 2 mikroBUS sockets for Click boards.
+ * Which MCU pins they are depends on the board: see boards/ and, for the mikroSDK
+ * layer, mikrosdk/boards/<board>/shields/.
+ * SPDX-License-Identifier: Apache-2.0
+ */

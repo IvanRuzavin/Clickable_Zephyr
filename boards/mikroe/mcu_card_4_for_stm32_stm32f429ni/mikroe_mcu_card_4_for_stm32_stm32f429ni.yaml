@@ -1,0 +1,11 @@
+identifier: mikroe_mcu_card_4_for_stm32_stm32f429ni
+name: MIKROE MCU CARD 4 for STM32 STM32F429NI
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 2048
+supported:
+  - gpio
+vendor: mikroe

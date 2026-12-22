@@ -1,0 +1,11 @@
+identifier: mikroe_mcu_card_for_stm32_stm32f765zi
+name: MIKROE MCU CARD for STM32 STM32F765ZI
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 2048
+supported:
+  - gpio
+vendor: mikroe

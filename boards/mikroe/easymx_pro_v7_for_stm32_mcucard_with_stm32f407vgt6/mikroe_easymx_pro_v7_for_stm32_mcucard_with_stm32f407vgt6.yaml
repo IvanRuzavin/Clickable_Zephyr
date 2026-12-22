@@ -1,0 +1,11 @@
+identifier: mikroe_easymx_pro_v7_for_stm32_mcucard_with_stm32f407vgt6
+name: MIKROE EasyMx PRO v7 for STM32 MCUcard with STM32F407VGT6
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+flash: 1024
+supported:
+  - gpio
+vendor: mikroe

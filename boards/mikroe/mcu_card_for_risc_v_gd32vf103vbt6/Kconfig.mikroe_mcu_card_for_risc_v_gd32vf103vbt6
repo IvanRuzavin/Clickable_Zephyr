@@ -1,0 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
+
+config BOARD_MIKROE_MCU_CARD_FOR_RISC_V_GD32VF103VBT6
+	select SOC_GD32VF103

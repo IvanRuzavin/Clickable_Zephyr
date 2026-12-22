@@ -1,5 +1,5 @@
 {
- "comment": "mikroSDK 2.0 boards with mikroBUS -> Zephyr. kind: generated (full board in boards/<brand>, default mikroe), upstream (Zephyr board + extension overlay), manual (hand-written), later (possible, not done), unsupported (no Zephyr SoC). Keys: base = Zephyr DTS a generated board builds on, same_as = same board as another entry, take = enabled nodes whose pins mikroBUS may take, active = LED/button level. Regenerate with scripts/gen_boards.py.",
+ "comment": "mikroSDK 2.0 boards with mikroBUS -> Zephyr. kind: generated (full board in boards/<brand>, default mikroe), upstream (Zephyr board + extension overlay), manual (hand-written), base (takes MCU cards: a shield, the cards are in cards.json), unsupported (no Zephyr SoC). Keys: shield = Zephyr shield of a base, base = Zephyr DTS a generated board builds on, same_as = same board as another entry, take = enabled nodes whose pins mikroBUS may take, active = LED/button level. Regenerate with scripts/gen_boards.py.",
  "boards": [
   {
    "mikrosdk": "board_curiosity_hpc",
@@ -71,8 +71,8 @@
   {
    "mikrosdk": "board_easyavr_pro_v8",
    "name": "EasyAVR PRO v8",
-   "kind": "later",
-   "reason": "MCU card board: needs one Zephyr board per card",
+   "kind": "unsupported",
+   "reason": "Takes only MCU cards with PIC, dsPIC, AVR or TM4C MCUs, which Zephyr does not support",
    "cards": 4,
    "necto": [
     "EASYAVR_PRO_V8"
@@ -103,19 +103,19 @@
   {
    "mikrosdk": "board_easymx_pro_v7_for_stm32",
    "name": "EasyMx PRO v7 for STM32",
-   "kind": "later",
-   "reason": "MCU card board: needs one Zephyr board per card",
+   "kind": "base",
    "cards": 4,
    "necto": [
     "EASYMX_PRO_V7_FOR_STM32",
     "EASYMX_PRO_V7A_FOR_STM32"
-   ]
+   ],
+   "shield": "mikroe_easymx_pro_v7_for_stm32"
   },
   {
    "mikrosdk": "board_easymx_pro_v7_for_tiva",
    "name": "EasyMx PRO v7 for Tiva",
-   "kind": "later",
-   "reason": "MCU card board: needs one Zephyr board per card",
+   "kind": "unsupported",
+   "reason": "Takes only MCU cards with PIC, dsPIC, AVR or TM4C MCUs, which Zephyr does not support",
    "cards": 3,
    "necto": [
     "EASYMX_PRO_V7_FOR_TIVA"
@@ -124,8 +124,8 @@
   {
    "mikrosdk": "board_easypic_fusion_v7",
    "name": "EasyPIC Fusion v7",
-   "kind": "later",
-   "reason": "MCU card board: needs one Zephyr board per card",
+   "kind": "unsupported",
+   "reason": "Takes only MCU cards with PIC, dsPIC, AVR or TM4C MCUs, which Zephyr does not support",
    "cards": 7,
    "necto": [
     "EASYPIC_FUSION_V7"
@@ -134,8 +134,8 @@
   {
    "mikrosdk": "board_easypic_pro_v7",
    "name": "EasyPIC PRO v7",
-   "kind": "later",
-   "reason": "MCU card board: needs one Zephyr board per card",
+   "kind": "unsupported",
+   "reason": "Takes only MCU cards with PIC, dsPIC, AVR or TM4C MCUs, which Zephyr does not support",
    "cards": 5,
    "necto": [
     "EASYPIC_PRO_V7",
@@ -145,8 +145,8 @@
   {
    "mikrosdk": "board_easypic_pro_v8",
    "name": "EasyPIC PRO v8",
-   "kind": "later",
-   "reason": "MCU card board: needs one Zephyr board per card",
+   "kind": "unsupported",
+   "reason": "Takes only MCU cards with PIC, dsPIC, AVR or TM4C MCUs, which Zephyr does not support",
    "cards": 27,
    "necto": [
     "EASYPIC_PRO_V8"
@@ -558,28 +558,28 @@
   {
    "mikrosdk": "board_fusion_for_arm_v8",
    "name": "Fusion for ARM v8",
-   "kind": "later",
-   "reason": "MCU card board: needs one Zephyr board per card",
+   "kind": "base",
    "cards": 95,
    "necto": [
     "FUSION_FOR_ARM_V8"
-   ]
+   ],
+   "shield": "mikroe_fusion_for_arm_v8"
   },
   {
    "mikrosdk": "board_fusion_for_kinetis_v8",
    "name": "Fusion for Kinetis v8",
-   "kind": "later",
-   "reason": "MCU card board: needs one Zephyr board per card",
+   "kind": "base",
    "cards": 15,
    "necto": [
     "FUSION_FOR_KINETIS_V8"
-   ]
+   ],
+   "shield": "mikroe_fusion_for_kinetis_v8"
   },
   {
    "mikrosdk": "board_fusion_for_pic32_v8",
    "name": "Fusion for PIC32 v8",
-   "kind": "later",
-   "reason": "MCU card board: needs one Zephyr board per card",
+   "kind": "unsupported",
+   "reason": "Takes only MCU cards with PIC, dsPIC, AVR or TM4C MCUs, which Zephyr does not support",
    "cards": 10,
    "necto": [
     "FUSION_FOR_PIC32_V8"
@@ -588,8 +588,8 @@
   {
    "mikrosdk": "board_fusion_for_pic_v8",
    "name": "Fusion for PIC v8",
-   "kind": "later",
-   "reason": "MCU card board: needs one Zephyr board per card",
+   "kind": "unsupported",
+   "reason": "Takes only MCU cards with PIC, dsPIC, AVR or TM4C MCUs, which Zephyr does not support",
    "cards": 41,
    "necto": [
     "FUSION_FOR_PIC_V8"
@@ -598,18 +598,18 @@
   {
    "mikrosdk": "board_fusion_for_stm32_v8",
    "name": "Fusion for STM32 v8",
-   "kind": "later",
-   "reason": "MCU card board: needs one Zephyr board per card",
+   "kind": "base",
    "cards": 67,
    "necto": [
     "FUSION_FOR_STM32_V8"
-   ]
+   ],
+   "shield": "mikroe_fusion_for_stm32_v8"
   },
   {
    "mikrosdk": "board_fusion_for_tiva_v8",
    "name": "Fusion for Tiva v8",
-   "kind": "later",
-   "reason": "MCU card board: needs one Zephyr board per card",
+   "kind": "unsupported",
+   "reason": "Takes only MCU cards with PIC, dsPIC, AVR or TM4C MCUs, which Zephyr does not support",
    "cards": 13,
    "necto": [
     "FUSION_FOR_TIVA_V8"
@@ -884,12 +884,12 @@
   {
    "mikrosdk": "board_micromod_mikrobus_carrier",
    "name": "Sparkfun MicroMod MikroBUS Carrier",
-   "kind": "later",
-   "reason": "MCU card board: needs one Zephyr board per card",
+   "kind": "base",
    "cards": 1,
    "necto": [
     "SPARKFUN_MICROMOD_MIKROBUS_CARRIER"
-   ]
+   ],
+   "shield": "mikroe_micromod_mikrobus_carrier"
   },
   {
    "mikrosdk": "board_numaker_iot_m2354",
@@ -1209,12 +1209,12 @@
   {
    "mikrosdk": "board_uni_ds_v8",
    "name": "UNI-DS v8",
-   "kind": "later",
-   "reason": "MCU card board: needs one Zephyr board per card",
+   "kind": "base",
    "cards": 141,
    "necto": [
     "UNI_DS_V8"
-   ]
+   ],
+   "shield": "mikroe_uni_ds_v8"
   },
   {
    "mikrosdk": "clicker_2_for_dspic33",
@@ -1552,12 +1552,12 @@
   {
    "mikrosdk": "clicker_uni",
    "name": "UNI Clicker",
-   "kind": "later",
-   "reason": "MCU card board: needs one Zephyr board per card",
+   "kind": "base",
    "cards": 141,
    "necto": [
     "UNI_CLICKER"
-   ]
+   ],
+   "shield": "mikroe_uni_clicker"
   },
   {
    "mikrosdk": "flip_and_click_pic32mz",
@@ -1894,34 +1894,37 @@
   {
    "mikrosdk": "mikromedia_7_capacitive",
    "name": "Mikromedia 7 Capacitive",
-   "kind": "later",
-   "reason": "MCU card board: needs one Zephyr board per card",
+   "kind": "base",
    "cards": 46,
    "necto": [
     "MIKROMEDIA_7_CAPACITIVE",
     "MIKROMEDIA_7_CAPACITIVE_FPI_FRAME",
     "MIKROMEDIA_7_CAPACITIVE_FPI_BEZEL"
-   ]
+   ],
+   "shield": "mikroe_mikromedia_7_capacitive",
+   "hint": "mikroBUS sockets only: no display or touch"
   },
   {
    "mikrosdk": "mikromedia_7_resistive",
    "name": "Mikromedia 7 Resistive",
-   "kind": "later",
-   "reason": "MCU card board: needs one Zephyr board per card",
+   "kind": "base",
    "cards": 46,
    "necto": [
     "MIKROMEDIA_7_RESISTIVE"
-   ]
+   ],
+   "shield": "mikroe_mikromedia_7_resistive",
+   "hint": "mikroBUS sockets only: no display or touch"
   },
   {
    "mikrosdk": "mikromedia_7_resistive_fpi",
    "name": "Mikromedia 7 Resistive FPI with frame",
-   "kind": "later",
-   "reason": "MCU card board: needs one Zephyr board per card",
+   "kind": "base",
    "cards": 46,
    "necto": [
     "MIKROMEDIA_7_RESISTIVE_FPI_FRAME"
-   ]
+   ],
+   "shield": "mikroe_mikromedia_7_resistive_fpi",
+   "hint": "mikroBUS sockets only: no display or touch"
   },
   {
    "mikrosdk": "board_nucleo_144_with_stm32f413zh",

@@ -1,0 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
+
+config SHIELD_MIKROE_UNI_DS_V8
+	def_bool $(shields_list_contains,mikroe_uni_ds_v8)
